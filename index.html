@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<title>PMHNP Practice Exams</title>
+<style>
+:root{--blue:#00a0df;--navy:#0b3a6e;--gray:#d9d9d9;--text:#111;--muted:#555;--line:#c9c9c9;--good:#2e7d32;--bad:#9b2f2f;--soft:#e8f6fd;--card:#fff;--bg:#fff;--accent:#0b5c94;
+  --font:"Gotham","Montserrat","Helvetica Neue",Helvetica,Arial,sans-serif;--round:var(--font)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#fff;color:var(--text);font:18px/1.4 var(--font);min-width:900px}
+[hidden]{display:none!important}
+button{font:inherit;cursor:pointer}
+a{color:var(--accent)}
+
+/* ---------- exam screen (laid out like the ANCC/ANA practice quiz) ---------- */
+.quiz{display:grid;grid-template-columns:1fr 27%;height:100vh;min-height:560px}
+.qmain{position:relative;padding:18px 28px 60px 22px;overflow:auto}
+.stem{margin:0;font-size:clamp(22px,2.15vw,40px);line-height:1.27;font-weight:400;max-width:1200px}
+.opts{margin:clamp(40px,10vh,170px) 0 0 22px;padding:0;border:0}
+.opt{display:flex;align-items:center;gap:8px;margin:0 0 clamp(10px,2.2vh,26px);font-size:clamp(19px,1.9vw,36px);cursor:pointer;width:max-content;max-width:100%}
+.opt input{width:clamp(18px,1.3vw,25px);height:clamp(18px,1.3vw,25px);margin:0;flex:none;accent-color:#0a88c9;cursor:pointer}
+.opt.locked{cursor:default}.opt.locked input{cursor:default}
+.left{position:absolute;left:34px;bottom:8px;font-size:clamp(13px,1vw,19px)}
+.side{display:flex;flex-direction:column;background:#fff;min-height:0}
+.side.done{background:var(--gray)}
+.qhead{background:var(--blue);color:#fff;text-align:center;padding:12px 12px 0;height:clamp(170px,22vh,236px);flex:none}
+.exitq{background:linear-gradient(#f4f4f4,#cfcfcf);border:1px solid #9a9a9a;border-radius:2px;color:#111;padding:2px 0;width:52%;font-size:clamp(15px,1.4vw,27px);box-shadow:0 2px 2px #0003}
+.qhead h2{margin:.25em 0 0;font-size:clamp(30px,2.8vw,52px);line-height:1.1;font-weight:700}
+.qhead p{margin:.1em 0 0;font-size:clamp(15px,1.4vw,27px)}
+.fb{flex:1;display:flex;flex-direction:column;padding:12px 14px 0;min-height:0}
+.verdict{display:flex;align-items:center;gap:22px;margin:0 0 14px 28px}
+.mark{flex:none;width:clamp(64px,5vw,96px);height:clamp(64px,5vw,96px);border-radius:50%;background:#fff;border:1px solid #bbb;display:grid;place-items:center}
+.mark svg{width:62%;height:62%}
+.vlabel{flex:1;background:#fff;text-align:center;font-weight:700;color:#555;font-size:clamp(20px,1.75vw,34px);padding:16px 8px}
+.why{flex:1;background:#fff;padding:6px 10px;font-size:clamp(15px,1.35vw,26px);line-height:1.33;color:#555;overflow:auto;min-height:120px}
+.why small{display:block;margin-top:.8em;font-size:.75em;color:#777}
+.actions{flex:none;display:flex;justify-content:center;padding:clamp(14px,4vh,100px) 0 16px}
+.go{background:var(--navy);color:#fff;border:0;border-radius:2px;width:66%;font-size:clamp(22px,2.2vw,42px);padding:4px 0;box-shadow:0 1px 2px #0005}
+.go:disabled{opacity:.45;cursor:default}
+
+/* ---------- home and results ---------- */
+.page{max-width:980px;margin:0 auto;padding:28px 28px 60px}
+.page h1{margin:0;font-size:34px;font-weight:700}
+.page .sub{margin:6px 0 0;color:var(--muted)}
+.band{background:var(--blue);color:#fff;padding:22px 28px}
+.band .page{padding:0}
+.band h1{color:#fff}.band .sub{color:#e9f7fd}
+.links{display:flex;gap:18px;flex-wrap:wrap;margin-top:12px;font-size:15px}
+.links a,.links button{color:#fff;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:24px}
+.tile{border:1px solid var(--line);border-radius:6px;padding:18px;display:flex;flex-direction:column;gap:6px;background:#fff}
+.tile h3{margin:0;font-size:21px}
+.tile p{margin:0;color:var(--muted);font-size:15px}
+.tile .score{color:var(--text);font-weight:600}
+.tile button{margin-top:auto;align-self:flex-start;background:var(--navy);color:#fff;border:0;border-radius:2px;padding:8px 18px;font-size:16px}
+.tile button.sec{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.tile .row{display:flex;gap:8px;margin-top:auto}
+.tile.soon{opacity:.55}
+.note{margin-top:26px;font-size:14px;color:var(--muted)}
+.big{font-size:64px;font-weight:700;margin:16px 0 0;line-height:1}
+table{border-collapse:collapse;width:100%;margin-top:18px;font-size:16px}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line)}
+th{background:#f3f3f3}
+td.n{text-align:right;font-variant-numeric:tabular-nums}
+.rv{border:1px solid var(--line);border-radius:6px;padding:14px 16px;margin-top:12px}
+.rv h4{margin:0 0 6px;font-size:16px}
+.rv .ok{color:var(--good)}.rv .no{color:var(--bad)}
+.rv p{margin:4px 0;font-size:15px}
+.btnrow{display:flex;gap:12px;margin-top:22px}
+.btnrow button{background:var(--navy);color:#fff;border:0;border-radius:2px;padding:9px 20px;font-size:17px}
+.btnrow button.sec{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+.terms h3:first-child{margin-top:0}
+.tstat{margin:12px 0 0;font-weight:700;color:var(--good)}
+body.gated{overflow:hidden}
+.tgate{position:fixed;inset:0;z-index:300;display:flex;justify-content:center;align-items:flex-start;overflow:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:color-mix(in srgb,var(--bg) 55%,#000a);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);padding:max(14px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(14px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+.tgbox{width:100%;max-width:560px;margin:auto 0;background:var(--card);border:1px solid var(--line);border-radius:18px;box-shadow:0 18px 44px #0005;padding:18px 16px 16px}
+.tgbox h2{margin:0 0 4px;font:800 21px/1.25 var(--round);outline:none}
+.tglead{margin:0 0 12px;font-size:14px;line-height:1.45;color:var(--muted)}
+.tsum{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.tsum li{display:flex;gap:9px;font-size:14px;line-height:1.42}
+.tsum li>i{flex:none;width:1.4em;font-style:normal;text-align:center}
+.tgfull{margin:12px 0 0;border:1px solid var(--line);border-radius:12px;padding:0 12px}
+.tgfull summary{min-height:44px;display:flex;align-items:center;list-style:none;font-weight:700;color:var(--accent);cursor:pointer}
+.tgfull summary::-webkit-details-marker{display:none}
+.tgfull summary::after{content:"";width:7px;height:7px;margin:0 4px 0 auto;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg)}
+.tgfull[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.tgfull .terms{padding-bottom:6px}
+.tgchk{display:flex;gap:11px;align-items:flex-start;margin:12px 0;padding:11px 12px;border-radius:12px;background:var(--soft);font-size:14.5px;line-height:1.42;cursor:pointer}
+.tgchk input{flex:none;width:24px;height:24px;margin:0;padding:0;accent-color:var(--accent);cursor:pointer}
+#tgGo{width:100%;font-size:16px}
+.terms h3{margin:14px 0 4px;font:800 14.5px/1.3 var(--round)}
+.terms p,.terms li{font-size:13.5px;line-height:1.5}
+.terms p{margin:0 0 7px}
+.terms ul{margin:0 0 7px;padding-left:18px}
+.terms li{margin:0 0 4px}
+.terms h3:first-child{margin-top:0}
+.tstat{margin:10px 2px 0;font-size:13.5px;font-weight:700;color:var(--good)}
+.linkbtn{min-height:0;padding:0;border:0;border-radius:0;background:none;color:var(--accent);font:inherit;text-decoration:underline;text-underline-offset:2px}
+.tgchk input{min-height:0}
+#tgGo{background:var(--navy);color:#fff;border:0;border-radius:6px;padding:12px}
+#tgGo:disabled{opacity:.45}
+.tgbox{font-size:16px}
+.links .linkbtn{color:#fff}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<template id="termsSum"><ul class="tsum">
+<li><i>📚</i><span><b>For study and exam review only.</b> The questions are practice items written for study, not real exam questions and not medical advice, and they do not replace your clinical judgment, current guidelines, official prescribing information or your workplace’s policies.</span></li>
+<li><i>⚠️</i><span><b>It may contain mistakes or be out of date.</b> It is provided “as is,” with no warranty of any kind. Check anything important against a primary source before you rely on it.</span></li>
+<li><i>🏷️</i><span><b>An independent, unofficial study aid.</b> It is not connected with or endorsed by ANCC, ANA, APNA or any textbook author or publisher. It holds no real exam questions and can’t promise a passing score.</span></li>
+<li><i>🚑</i><span><b>Not for emergencies.</b> In the US, call 911, or call or text 988 for a mental health crisis.</span></li>
+<li><i>🔒</i><span><b>Your progress stays on your device.</b> No account, no ads, no tracking. Never enter patient information.</span></li>
+</ul></template>
+<template id="termsFull"><h3>1. Agreeing to these terms</h3>
+<p>By using this site (“the app”) you agree to these Terms of Use. If you don’t agree, please don’t use the app. You are asked to agree once, and your answer is saved on your device. These terms may change; the date at the top shows the latest version. Using the app after a change means you accept the new version, and an important change may ask you to agree again.</p>
+<h3>2. Education only, not medical advice</h3>
+<p>The app is a study aid for nurses, nurse practitioners and other clinicians reviewing for board certification. Its practice questions, answer choices and rationales give general information. They are not advice about the diagnosis or treatment of any person.</p>
+<p>Patients in the questions are fictional. A practice score does not predict your score on the real exam.</p>
+<p>You are responsible for your own clinical decisions. Base them on your training and judgment, current guidelines, the official prescribing information for each drug, and your organization’s policies. If you are a patient or family member, talk with your own clinician, and never delay or stop care because of something you read here.</p>
+<h3>3. No clinician–patient relationship</h3>
+<p>Using the app does not create a clinician–patient relationship, or any other professional relationship, between you and the person who made it.</p>
+<h3>4. Emergencies</h3>
+<p>Nobody monitors the app, and it can’t respond to anyone. In an emergency, call 911 (in the US) or go to the nearest emergency department. For a mental health or suicidal crisis in the US, call or text 988.</p>
+<h3>5. Accuracy and no warranties</h3>
+<p>The content was written by an individual while studying, and it may contain errors, omissions or outdated information. Memory cues and mnemonics simplify on purpose. Doses, lab ranges, cutoffs and guidelines differ between sources and change over time.</p>
+<p>The app and all of its content are provided “as is” and “as available,” without warranties of any kind, express or implied. This includes any warranty of accuracy, completeness, timeliness, merchantability, fitness for a particular purpose or non-infringement. There is also no promise that the app will be available, error-free or free of harmful components.</p>
+<h3>6. Exam prep and no affiliation</h3>
+<p>The app is independent and unofficial. It is not affiliated with, sponsored by or endorsed by the American Nurses Credentialing Center (ANCC), the American Nurses Association (ANA), the American Psychiatric Nurses Association (APNA), the authors or publishers of any book or manual it mentions, or any drug maker. It does not contain actual exam questions. Page references are there so you can check the original source yourself. Nothing here guarantees any result on any exam.</p>
+<p>Exam names, book titles, organization names and drug brand names belong to their owners. Mentioning them does not imply endorsement.</p>
+<h3>7. Limitation of liability</h3>
+<p>To the fullest extent the law allows, the person who made the app, and anyone who helped, will not be liable for any damages of any kind. This includes direct, indirect, incidental, special or consequential damages, personal injury, harm to a patient, exam results or lost data. It applies to anything that comes from using the app, being unable to use it, or relying on its content, even if the possibility of such damages was known. You use the app at your own risk.</p>
+<h3>8. Indemnity</h3>
+<p>You agree to hold harmless the person who made the app from any claim that comes from your use of the app or your breaking these terms.</p>
+<h3>9. Links and outside content</h3>
+<p>Links to guidelines, articles and other sites are a convenience only. Those sites are not controlled or endorsed here, and there is no responsibility for their content, accuracy or availability.</p>
+<h3>10. Your data and privacy</h3>
+<ul>
+<li>There are no accounts, ads or analytics.</li>
+<li>Your progress (your latest score on each exam and an exam you are partway through) and your agreement to these terms are saved in cookies and browser storage on your device. They are not sent anywhere. “Clear saved progress” erases your progress but keeps your agreement. Clearing your browser’s site data erases both.</li>
+<li>The site is hosted on GitHub Pages. Like any web host, GitHub may log technical details such as your IP address.</li>
+<li>Never type patient information anywhere in the app.</li>
+</ul>
+<h3>11. Fair use of the app</h3>
+<p>Use the app for your own personal, non-commercial study. Please don’t sell the content or republish it as your own.</p>
+<h3>12. Changes and availability</h3>
+<p>The app and its content may be changed, updated or removed, or the app taken offline, at any time and without notice.</p>
+<h3>13. General</h3>
+<p>If any part of these terms can’t be enforced, the rest still applies. Choosing not to enforce a term once does not waive it. These terms are the whole agreement about your use of the app. The disclaimers and limits of liability continue to apply after you stop using it.</p></template>
+<div id="termsGate" class="tgate" role="dialog" aria-modal="true" aria-labelledby="tgTitle" hidden>
+<div class="tgbox">
+<h2 id="tgTitle" tabindex="-1">Before you start</h2>
+<p class="tglead">This free study app comes with a few terms. Please read them and agree once. Your answer is saved on this device, so you won’t be asked again.</p>
+<div id="tgSum"></div>
+<details class="tgfull"><summary>Read the full Terms of Use</summary><div id="tgText" class="terms"></div></details>
+<label class="tgchk"><input type="checkbox" id="tgAgree"><span>I have read and agree to the Terms of Use. I understand this app is for education only and is not medical advice.</span></label>
+<button id="tgGo" type="button" disabled>Agree and continue</button>
+</div>
+</div>
+<script src="bank.js?v=1"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const app=$("app");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const byId=new Map(BANK.map(q=>[q.id,q]));
+const LINKS={board:"https://mjweiss1936-design.github.io/german-emoji-flashcards/pmhnp/",cases:"https://mjweiss1936-design.github.io/cantmiss/"};
+
+/* ---------- storage: cookie first, localStorage as a backup copy ---------- */
+const PATH=location.pathname.replace(/[^/]*$/,"")||"/";
+function cookieAttrs(age){return "; Max-Age="+age+"; Path="+PATH+"; SameSite=Lax"+(location.protocol==="https:"?"; Secure":"")}
+function getCookie(n){const m=document.cookie.match(new RegExp("(?:^|; )"+n+"=([^;]*)"));return m?decodeURIComponent(m[1]):null}
+function setCookie(n,v){try{document.cookie=n+"="+encodeURIComponent(v)+cookieAttrs(34560000);return getCookie(n)===v}catch(e){return false}}
+function delCookie(n){try{document.cookie=n+"="+cookieAttrs(0)}catch(e){}}
+function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function lsSet(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}
+function lsDel(k){try{localStorage.removeItem(k)}catch(e){}}
+/* Latest result per exam: "examId:right/total:YYYY-MM-DD", comma-separated. */
+const RK="pexam_results", RLS="pexam-results-v1", RUN="pexam-run-v1";
+function loadResults(){const r={};for(const part of (getCookie(RK)||lsGet(RLS)||"").split(",")){const m=part.match(/^(\d+):(\d+)\/(\d+):([\d-]*)$/);if(m)r[m[1]]={right:+m[2],total:+m[3],day:m[4]}}return r}
+function saveResult(id,right,total){const r=loadResults(),t=new Date(),z=n=>String(n).padStart(2,"0");r[id]={right,total,day:`${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}`};
+  const v=Object.entries(r).map(([k,x])=>`${k}:${x.right}/${x.total}:${x.day}`).join(",");setCookie(RK,v);lsSet(RLS,v)}
+/* The exam you're partway through, so a reload doesn't lose it. */
+function saveRun(){if(run)lsSet(RUN,JSON.stringify({exam:run.exam.id,i:run.i,picks:run.picks,sub:run.submitted}));}
+function loadRun(){try{const o=JSON.parse(lsGet(RUN)||"null");const ex=o&&EXAMS.find(e=>e.id===o.exam);if(!ex||!ex.q.length)return null;return {exam:ex,qs:ex.q.map(i=>byId.get(i)).filter(Boolean),i:o.i|0,picks:o.picks||{},submitted:!!o.sub}}catch(e){return null}}
+const pct=(a,b)=>b?Math.round(100*a/b)+"%":"–";
+const fmtDay=d=>{const t=new Date(d+"T12:00:00");return isNaN(t)?"":t.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})};
+
+/* ---------- home ---------- */
+let run=null;
+function renderHome(){
+  run=null;document.title="PMHNP Practice Exams";
+  const res=loadResults(), saved=loadRun();
+  app.innerHTML=`<div class="band"><div class="page"><h1>📝 PMHNP Practice Exams</h1>
+    <p class="sub">Six untimed practice exams, 30 questions each, spread across the ANCC domains. Pick one and take it in one sitting or come back later.</p>
+    <div class="links"><a href="${LINKS.board}">🧠 Board Review App</a><a href="${LINKS.cases}">🚨 Cases Practice App</a><button type="button" class="linkbtn" id="terms">📜 Terms of use</button></div></div></div>
+  <div class="page"><div class="grid">${EXAMS.map(e=>{
+    const n=e.q.length, r=res[e.id], mid=saved&&saved.exam.id===e.id;
+    if(!n)return `<div class="tile soon"><h3>${esc(e.title)}</h3><p>Coming soon</p></div>`;
+    return `<div class="tile"><h3>${esc(e.title)}</h3><p>${n} question${n===1?"":"s"} · untimed</p>
+      <p class="score">${mid?`⏸ In progress · question ${saved.i+1} of ${n}`:r?`Last score: ${r.right} of ${r.total} (${pct(r.right,r.total)})${r.day?" · "+fmtDay(r.day):""}`:"Not taken yet"}</p>
+      <div class="row">${mid?`<button type="button" data-resume="${e.id}">Resume</button><button type="button" class="sec" data-start="${e.id}">Start over</button>`:`<button type="button" data-start="${e.id}">${r?"Retake":"Start"}</button>`}</div></div>`}).join("")}</div>
+  <p class="note">Each exam follows the ANCC PMHNP-BC test content outline: ${Object.values(DOMAINS).map(d=>`${esc(d.name)} ${d.n}`).join(" · ")}. You'll see right or wrong and a rationale after each answer, and a score by domain at the end. This exam screen is built for a computer or tablet.</p></div>`;
+  scrollTo(0,0);
+}
+
+/* ---------- exam ---------- */
+function startExam(id,resume){
+  const ex=EXAMS.find(e=>e.id===id);if(!ex)return;
+  run=resume?loadRun():{exam:ex,qs:ex.q.map(i=>byId.get(i)).filter(Boolean),i:0,picks:{},submitted:false};
+  if(!run||!run.qs.length)return renderHome();
+  saveRun();renderQ();
+}
+const XSVG='<svg viewBox="0 0 40 40"><path d="M6 6L34 34M34 6L6 34" stroke="#9b2f2f" stroke-width="3.4" stroke-linecap="round"/></svg>';
+const OKSVG='<svg viewBox="0 0 40 40"><path d="M6 21l9 9L35 9" fill="none" stroke="#2e7d32" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+function renderQ(){
+  const q=run.qs[run.i], n=run.qs.length, pick=run.picks[q.id], done=run.submitted, right=done&&pick===q.ans;
+  document.title=`${run.exam.title} · Question ${run.i+1} of ${n}`;
+  app.innerHTML=`<div class="quiz">
+  <div class="qmain">
+    <h1 class="stem" id="stem">${esc(q.stem)}</h1>
+    <fieldset class="opts" aria-labelledby="stem">${q.opts.map((o,k)=>`<label class="opt${done?" locked":""}"><input type="radio" name="opt" value="${k}"${pick===k?" checked":""}${done?" disabled":""}>${esc(o)}</label>`).join("")}</fieldset>
+    <div class="left">${n-run.i} of ${n} questions remaining</div>
+  </div>
+  <aside class="side${done?" done":""}">
+    <div class="qhead"><button class="exitq" id="exit" type="button">Exit Quiz</button><h2>Multiple Choice</h2><p>(Only 1 correct answer)</p></div>
+    ${done?`<div class="fb"><div class="verdict"><span class="mark">${right?OKSVG:XSVG}</span><span class="vlabel">${right?"Correct":"Incorrect"}</span></div>
+      <div class="why">${esc(q.why)}${q.ref?`<small>${esc(q.ref)}</small>`:""}</div>
+      <div class="actions"><button class="go" id="cont" type="button">Continue</button></div></div>`
+    :`<div class="fb"><div style="flex:1"></div><div class="actions"><button class="go" id="submit" type="button"${pick==null?" disabled":""}>Submit</button></div></div>`}
+  </aside></div>`;
+  (done?$("cont"):$("submit")).focus({preventScroll:true});
+}
+function submit(){const q=run.qs[run.i];if(run.picks[q.id]==null)return;run.submitted=true;saveRun();renderQ()}
+function next(){
+  run.submitted=false;
+  if(run.i<run.qs.length-1){run.i++;saveRun();renderQ();return}
+  const right=run.qs.filter(q=>run.picks[q.id]===q.ans).length;
+  saveResult(run.exam.id,right,run.qs.length);lsDel(RUN);renderResults();
+}
+
+/* ---------- results ---------- */
+function renderResults(){
+  const qs=run.qs, right=qs.filter(q=>run.picks[q.id]===q.ans).length;
+  document.title=`${run.exam.title} · Results`;
+  const rows=Object.entries(DOMAINS).map(([k,d])=>{const mine=qs.filter(q=>q.d===k),r=mine.filter(q=>run.picks[q.id]===q.ans).length;return mine.length?`<tr><td>${esc(d.name)}</td><td class="n">${r} of ${mine.length}</td><td class="n">${pct(r,mine.length)}</td></tr>`:""}).join("");
+  app.innerHTML=`<div class="band"><div class="page"><h1>${esc(run.exam.title)} · Results</h1><p class="sub">Untimed practice. Your latest score is saved on this device.</p></div></div>
+  <div class="page"><p class="big">${pct(right,qs.length)}</p><p>${right} of ${qs.length} correct</p>
+  <table><thead><tr><th>Domain</th><th class="n">Correct</th><th class="n">Score</th></tr></thead><tbody>${rows}</tbody></table>
+  <div class="btnrow"><button type="button" data-start="${run.exam.id}">Retake this exam</button><button type="button" class="sec" id="home">Back to all exams</button></div>
+  <h2 style="margin-top:34px">Review</h2>
+  ${qs.map((q,k)=>{const p=run.picks[q.id],ok=p===q.ans;return `<div class="rv"><h4><span class="${ok?"ok":"no"}">${ok?"✓":"✕"}</span> ${k+1}. ${esc(q.stem)}</h4>
+    <p>Your answer: <b class="${ok?"ok":"no"}">${esc(q.opts[p]??"—")}</b>${ok?"":` · Correct answer: <b class="ok">${esc(q.opts[q.ans])}</b>`}</p><p>${esc(q.why)}</p><p style="color:#777;font-size:13px">${esc(DOMAINS[q.d]?.name||"")}${q.ref?" · "+esc(q.ref):""}</p></div>`}).join("")}
+  </div>`;
+  scrollTo(0,0);
+}
+
+/* ---------- terms of use: agree once; kept in its own cookie ---------- */
+const TERMS_V="2026-12-15", TERMS_DATE="December 15, 2026", TCK="pexam_terms", TLS="pexam-terms-v1";
+function termsDay(){const [v,d]=(getCookie(TCK)||lsGet(TLS)||"").split("|");return v===TERMS_V?(d||v):null}
+function termsKeep(day){const v=TERMS_V+"|"+day;setCookie(TCK,v);lsSet(TLS,v)}
+function renderTerms(){
+  run=null;const d=termsDay();
+  app.innerHTML=`<div class="band"><div class="page"><h1>📜 Terms of use</h1><p class="sub">Last updated ${TERMS_DATE}</p></div></div>
+  <div class="page">${d?`<p class="tstat">✓ You agreed to these terms on ${esc(fmtDay(d))}.</p>`:""}
+  <div class="rv">${$("termsSum").innerHTML}</div><div class="rv terms">${$("termsFull").innerHTML}</div>
+  <div class="btnrow"><button type="button" id="home">‹ Back to the exams</button></div></div>`;
+  scrollTo(0,0);
+}
+function termsGate(){
+  const day=termsDay();
+  /* Safari can expire cookies set by a page after 7 days, so each visit saves the agreement again. */
+  if(day){termsKeep(day);return}
+  $("tgSum").innerHTML=$("termsSum").innerHTML;$("tgText").innerHTML=$("termsFull").innerHTML;
+  const g=$("termsGate"),box=$("tgAgree"),go=$("tgGo");
+  g.hidden=false;document.body.classList.add("gated");app.inert=true;app.setAttribute("aria-hidden","true");
+  box.checked=false;go.disabled=true;box.onchange=()=>{go.disabled=!box.checked};
+  go.onclick=()=>{if(!box.checked)return;const t=new Date(),z=n=>String(n).padStart(2,"0");termsKeep(`${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}`);
+    g.hidden=true;document.body.classList.remove("gated");app.inert=false;app.removeAttribute("aria-hidden")};
+  $("tgTitle").focus({preventScroll:true});
+}
+
+/* ---------- events ---------- */
+app.addEventListener("change",e=>{if(e.target.name==="opt"&&run&&!run.submitted){run.picks[run.qs[run.i].id]=+e.target.value;saveRun();const s=$("submit");if(s)s.disabled=false}});
+app.addEventListener("click",e=>{
+  const t=e.target.closest("button");if(!t)return;
+  if(t.dataset.start)return startExam(+t.dataset.start,false);
+  if(t.dataset.resume)return startExam(+t.dataset.resume,true);
+  if(t.id==="submit")return submit();
+  if(t.id==="cont")return next();
+  if(t.id==="exit"){if(confirm("Exit this exam? Your place is saved, and you can resume it from the exam list."))renderHome();return}
+  if(t.id==="home")return renderHome();
+  if(t.id==="terms")return renderTerms();
+});
+document.addEventListener("keydown",e=>{
+  if(!run||!$("stem")||!$("termsGate").hidden||e.target.closest("button"))return;
+  if(e.key==="Enter"){const b=$("cont")||$("submit");if(b&&!b.disabled){e.preventDefault();b.click()}}
+});
+renderHome();
+termsGate();
+</script>
+</body>
+</html>
