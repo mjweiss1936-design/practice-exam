@@ -2,6 +2,7 @@
 addQuestions("claude", [
   {
     "id": "cl-001",
+    "exam": 1,
     "d": "dx",
     "topic": "Lithium toxicity",
     "stem": "A patient on lithium for bipolar I disorder starts a new medication from primary care and, a week later, has coarse tremor, diarrhea and confusion. Which newly started medication most likely caused this?",

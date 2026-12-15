@@ -20,8 +20,7 @@ def bad(msg):
 
 setup = (HERE / "bank.js").read_text(encoding="utf-8")
 domains = {k: (n, int(c)) for k, n, c in re.findall(r'^\s*(\w+):\s*\{name:"([^"]+)",\s*n:(\d+)\}', setup, re.M)}
-exams = [(int(i), t, re.findall(r'"([^"]+)"', ids))
-         for i, t, ids in re.findall(r'\{id:(\d+),\s*title:"([^"]+)",\s*q:\[([^\]]*)\]\}', setup)]
+exam_defs = re.findall(r'\{id:(\d+),\s*title:"([^"]+)",\s*from:\["(\w+)",(\d)\],\s*q:\[([^\]]*)\]\}', setup)
 
 bank = {}
 for author, pre in AUTHORS.items():
@@ -43,7 +42,8 @@ for author, pre in AUTHORS.items():
     doms, pos = Counter(), Counter()
     for k, q in enumerate(qs):
         qid = q.get("id", f"#{k+1}")
-        for field in ("id", "d", "topic", "stem", "opts", "ans", "why", "ref"):
+        if q.get("exam") not in (1, 2): bad(f"{qid}: exam must be 1 or 2")
+        for field in ("id", "exam", "d", "topic", "stem", "opts", "ans", "why", "ref"):
             if field not in q: bad(f"{qid}: missing {field}")
         if not str(q.get("id", "")).startswith(pre): bad(f"{qid}: id must start with {pre}")
         if qid in bank: bad(f"{qid}: duplicate id")
@@ -76,14 +76,22 @@ print("\n== Pool")
 print(f"  {len(bank)} questions · " + " · ".join(f"{k} {sum(1 for q in items if q['d']==k)}" for k in domains))
 for x, y in dups: print(f"  ⚠ {x} and {y} look very similar")
 
+exams = []
+for i, t, au, n, ids in exam_defs:
+    hand = re.findall(r'"([^"]+)"', ids)
+    exams.append((int(i), f"{t} ({au} exam {n})", hand or sorted(q["id"] for q in items if q["by"] == au and q.get("exam") == int(n))))
 print("\n== Exams")
 used = Counter()
 for i, title, ids in exams:
     for q in ids: used[q] += 1
     missing = [q for q in ids if q not in bank]
     dc = Counter(bank[q]["d"] for q in ids if q in bank)
+    pc = Counter(bank[q]["ans"] for q in ids if q in bank)
     line = f"  {title}: {len(ids)} questions"
     if ids: line += " · " + " · ".join(f"{k} {dc[k]}/{n}" for k, (_, n) in domains.items())
+    if ids:
+        line += " · answers " + " ".join(f"{'ABCD'[k]}{pc[k]}" for k in range(4))
+        if len(ids) >= 30 and any(dc[k] != n for k, (_, n) in domains.items()): line += "  ⚠ domain mix off"
     print(line)
     for q in missing: bad(f"{title}: {q} is not in the bank")
 for q, c in used.items():

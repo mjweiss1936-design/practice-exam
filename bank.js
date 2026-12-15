@@ -34,13 +34,15 @@ function addQuestions(author,list){
   }
 }
 
-/* Which questions make up each exam, in order (question ids from any author).
-   A question should appear in only one exam. */
+/* Each author writes two whole exams; a question's "exam" field (1 or 2) says which.
+   from: [author, that author's exam number]. The app fills q from the bank, in id order.
+   To hand-pick instead, list question ids in q (that overrides from). */
 const EXAMS=[
-  {id:1, title:"Practice Exam 1", q:["cl-001"]},
-  {id:2, title:"Practice Exam 2", q:[]},
-  {id:3, title:"Practice Exam 3", q:[]},
-  {id:4, title:"Practice Exam 4", q:[]},
-  {id:5, title:"Practice Exam 5", q:[]},
-  {id:6, title:"Practice Exam 6", q:[]},
+  {id:1, title:"Practice Exam 1", from:["claude",1],  q:[]},
+  {id:2, title:"Practice Exam 2", from:["chatgpt",1], q:[]},
+  {id:3, title:"Practice Exam 3", from:["grok",1],    q:[]},
+  {id:4, title:"Practice Exam 4", from:["claude",2],  q:[]},
+  {id:5, title:"Practice Exam 5", from:["chatgpt",2], q:[]},
+  {id:6, title:"Practice Exam 6", from:["grok",2],    q:[]},
 ];
+function examIds(e){return e.q.length?e.q:e.from?BANK.filter(q=>q.by===e.from[0]&&q.exam===e.from[1]).map(q=>q.id):[]}
