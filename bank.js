@@ -1,14 +1,10 @@
 /* ======================================================================
-   PRACTICE EXAM QUESTION BANK
-   - Each question lives here once, with a stable id ("q001", "q002", …).
-     Saved results are keyed by question id, so never reuse or renumber an id.
-   - EXAMS lists which question ids make up each exam, in order.
-     A question may appear in only one exam, so the six exams don't overlap.
-   - Every question is tagged with its ANCC domain (d) so each exam can be
-     checked against BLUEPRINT and scored by domain at the end.
-   Fields: id, d (domain key), topic, stem, opts (choices, shown in this order),
-           ans (index of the right choice), why (rationale shown after Submit),
-           ref (where to read more, e.g. "Manual p. 312")
+   PRACTICE EXAM SETUP: domains, exams, and the shared question pool.
+   Questions are NOT written here. Each author has its own file:
+     bank-claude.js  (ids cl-001, cl-002, …)
+     bank-chatgpt.js (ids gpt-001, …)
+     bank-grok.js    (ids grok-001, …)
+   See WRITING-GUIDE.md. Run check_bank.py after any author edits.
    ====================================================================== */
 
 /* ANCC PMHNP-BC domains. n = questions per 30-item exam, scaled from the
@@ -22,17 +18,26 @@ const DOMAINS={
   eth:  {name:"Ethical and Legal Principles",       n:5},
 };
 
-const BANK=[
-  {id:"q001", d:"dx", topic:"Lithium toxicity",
-   stem:"A patient on lithium for bipolar I disorder starts a new medication from primary care and, a week later, has coarse tremor, diarrhea and confusion. Which newly started medication most likely caused this?",
-   opts:["Ibuprofen","Acetaminophen","Sertraline","Levothyroxine"],
-   ans:0,
-   why:"NSAIDs such as ibuprofen lower renal lithium clearance and can raise the lithium level into the toxic range. Coarse tremor, GI upset and confusion are classic signs of toxicity. Thiazides and ACE inhibitors do the same. Acetaminophen is the safer pain reliever for a patient on lithium.",
-   ref:"Placeholder question"},
-];
+const AUTHORS={claude:"cl-", chatgpt:"gpt-", grok:"grok-"};
+const BANK=[];
+/* Each author file calls this once. A broken author file fails on its own
+   and does not stop the other files from loading. */
+function addQuestions(author,list){
+  const pre=AUTHORS[author];
+  if(!pre||!Array.isArray(list)){console.warn("Skipped questions from",author);return}
+  const seen=new Set(BANK.map(q=>q.id));
+  for(const q of list){
+    const ok=q&&typeof q.id==="string"&&q.id.startsWith(pre)&&!seen.has(q.id)&&DOMAINS[q.d]&&typeof q.stem==="string"
+      &&Array.isArray(q.opts)&&q.opts.length>=2&&Number.isInteger(q.ans)&&q.ans>=0&&q.ans<q.opts.length&&typeof q.why==="string";
+    if(!ok){console.warn("Skipped a malformed question from",author,q&&q.id);continue}
+    seen.add(q.id);BANK.push({...q,by:author});
+  }
+}
 
+/* Which questions make up each exam, in order (question ids from any author).
+   A question should appear in only one exam. */
 const EXAMS=[
-  {id:1, title:"Practice Exam 1", q:["q001"]},
+  {id:1, title:"Practice Exam 1", q:["cl-001"]},
   {id:2, title:"Practice Exam 2", q:[]},
   {id:3, title:"Practice Exam 3", q:[]},
   {id:4, title:"Practice Exam 4", q:[]},
