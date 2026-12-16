@@ -41,8 +41,8 @@ const EXAMS=[
   {id:1, title:"Practice Exam 1", from:["claude",1],  q:[]},
   {id:2, title:"Practice Exam 2", from:["chatgpt",1], q:[]},
   {id:3, title:"Practice Exam 3", from:["grok",1],    q:[]},
-  {id:4, title:"Practice Exam 4", from:["claude",2],  q:[]},
+  {id:4, title:"Practice Exam 4: Psychotherapy, Psychosis & Older Adults", from:["claude",2], q:[]},
   {id:5, title:"Practice Exam 5", from:["chatgpt",2], q:[]},
-  {id:6, title:"Practice Exam 6", from:["grok",2],    q:[]},
+  {id:6, title:"Practice Exam 6: Pharmacology", from:["grok",2], q:[]},
 ];
 function examIds(e){return e.q.length?e.q:e.from?BANK.filter(q=>q.by===e.from[0]&&q.exam===e.from[1]).map(q=>q.id):[]}

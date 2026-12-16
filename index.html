@@ -18,29 +18,38 @@ button{font:inherit;cursor:pointer}
 a{color:var(--accent)}
 
 /* ---------- exam screen (laid out like the ANCC/ANA practice quiz) ---------- */
-.quiz{display:grid;grid-template-columns:1fr 27%;height:100vh;min-height:560px}
+.stage{min-height:100vh;display:flex;align-items:center;justify-content:center;background:#e9edf1}
+/* The quiz grows with the window up to 1440×900, then stays that size, centered.
+   Sizes inside use cqw/cqh (percent of the quiz box, not the window), so the text stops growing too. */
+.quiz{display:grid;grid-template-columns:1fr 27%;width:min(100%,1440px);height:min(100vh,900px);min-height:560px;background:#fff;container-type:size;box-shadow:0 8px 30px #0000001f}
 .qmain{position:relative;padding:18px 28px 60px 22px;overflow:auto}
-.stem{margin:0;font-size:clamp(22px,2.15vw,40px);line-height:1.27;font-weight:400;max-width:1200px}
-.opts{margin:clamp(40px,10vh,170px) 0 0 22px;padding:0;border:0}
-.opt{display:flex;align-items:center;gap:8px;margin:0 0 clamp(10px,2.2vh,26px);font-size:clamp(19px,1.9vw,36px);cursor:pointer;width:max-content;max-width:100%}
-.opt input{width:clamp(18px,1.3vw,25px);height:clamp(18px,1.3vw,25px);margin:0;flex:none;accent-color:#0a88c9;cursor:pointer}
+.stem{margin:0;font-size:clamp(22px,2.15cqw,40px);line-height:1.27;font-weight:400;max-width:1200px}
+.opts{margin:clamp(40px,10cqh,170px) 0 0 22px;padding:0;border:0}
+.opt{display:flex;align-items:center;gap:8px;margin:0 0 clamp(10px,2.2cqh,26px);font-size:clamp(19px,1.9cqw,36px);cursor:pointer;width:max-content;max-width:100%}
+.opt input{width:clamp(18px,1.3cqw,25px);height:clamp(18px,1.3cqw,25px);margin:0;flex:none;accent-color:#0a88c9;cursor:pointer}
 .opt.locked{cursor:default}.opt.locked input{cursor:default}
-.left{position:absolute;left:34px;bottom:8px;font-size:clamp(13px,1vw,19px)}
+.left{position:absolute;left:34px;bottom:8px;font-size:clamp(13px,1cqw,19px)}
+.clock{position:absolute;right:30px;bottom:8px;font-size:clamp(13px,1cqw,19px);color:#555;font-variant-numeric:tabular-nums}
+.clock b{color:#111}
 .side{display:flex;flex-direction:column;background:#fff;min-height:0}
 .side.done{background:var(--gray)}
-.qhead{background:var(--blue);color:#fff;text-align:center;padding:12px 12px 0;height:clamp(170px,22vh,236px);flex:none}
-.exitq{background:linear-gradient(#f4f4f4,#cfcfcf);border:1px solid #9a9a9a;border-radius:2px;color:#111;padding:2px 0;width:52%;font-size:clamp(15px,1.4vw,27px);box-shadow:0 2px 2px #0003}
-.qhead h2{margin:.25em 0 0;font-size:clamp(30px,2.8vw,52px);line-height:1.1;font-weight:700}
-.qhead p{margin:.1em 0 0;font-size:clamp(15px,1.4vw,27px)}
+.qhead{background:var(--blue);color:#fff;text-align:center;padding:12px 12px 0;height:clamp(170px,22cqh,236px);flex:none}
+.exitq{background:linear-gradient(#f4f4f4,#cfcfcf);border:1px solid #9a9a9a;border-radius:2px;color:#111;padding:2px 0;width:52%;font-size:clamp(15px,1.4cqw,27px);box-shadow:0 2px 2px #0003}
+.qhead h2{margin:.25em 0 0;font-size:clamp(30px,2.8cqw,52px);line-height:1.1;font-weight:700}
+.qhead p{margin:.1em 0 0;font-size:clamp(15px,1.4cqw,27px)}
 .fb{flex:1;display:flex;flex-direction:column;padding:12px 14px 0;min-height:0}
 .verdict{display:flex;align-items:center;gap:22px;margin:0 0 14px 28px}
-.mark{flex:none;width:clamp(64px,5vw,96px);height:clamp(64px,5vw,96px);border-radius:50%;background:#fff;border:1px solid #bbb;display:grid;place-items:center}
+.mark{flex:none;width:clamp(64px,5cqw,96px);height:clamp(64px,5cqw,96px);border-radius:50%;background:#fff;border:1px solid #bbb;display:grid;place-items:center}
 .mark svg{width:62%;height:62%}
-.vlabel{flex:1;background:#fff;text-align:center;font-weight:700;color:#555;font-size:clamp(20px,1.75vw,34px);padding:16px 8px}
-.why{flex:1;background:#fff;padding:6px 10px;font-size:clamp(15px,1.35vw,26px);line-height:1.33;color:#555;overflow:auto;min-height:120px}
+.vlabel{flex:1;background:#fff;text-align:center;font-weight:700;color:#555;font-size:clamp(20px,1.75cqw,34px);padding:16px 8px}
+.why{flex:1;background:#fff;padding:6px 10px;font-size:clamp(15px,1.35cqw,26px);line-height:1.33;color:#555;overflow:auto;min-height:120px}
 .why small{display:block;margin-top:.8em;font-size:.75em;color:#777}
-.actions{flex:none;display:flex;justify-content:center;padding:clamp(14px,4vh,100px) 0 16px}
-.go{background:var(--navy);color:#fff;border:0;border-radius:2px;width:66%;font-size:clamp(22px,2.2vw,42px);padding:4px 0;box-shadow:0 1px 2px #0005}
+.why.long{font-size:clamp(14px,1.15cqw,22px)}
+.why .wp{margin:0 0 .55em}
+.wp b{color:#333}
+.qdom{display:block;margin:0 0 .5em;font-size:.8em;font-weight:700;color:var(--accent)}
+.actions{flex:none;display:flex;justify-content:center;padding:clamp(14px,4cqh,100px) 0 16px}
+.go{background:var(--navy);color:#fff;border:0;border-radius:2px;width:66%;font-size:clamp(22px,2.2cqw,42px);padding:4px 0;box-shadow:0 1px 2px #0005}
 .go:disabled{opacity:.45;cursor:default}
 
 /* ---------- home and results ---------- */
@@ -74,6 +83,29 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 .btnrow{display:flex;gap:12px;margin-top:22px}
 .btnrow button{background:var(--navy);color:#fff;border:0;border-radius:2px;padding:9px 20px;font-size:17px}
 .btnrow button.sec{background:#fff;color:var(--navy);border:1px solid var(--navy)}
+/* report */
+.page h2{margin:34px 0 4px;font-size:24px}
+.sumrow{display:flex;align-items:center;gap:28px;margin-top:10px}
+.sumrow .big{margin:0}
+.sumrow p{margin:3px 0}
+.sumrow .pace{color:var(--muted);font-size:15px}
+.focus{margin:20px 0 0;padding:12px 16px;border-left:5px solid var(--bad);background:#fbf0f0;border-radius:4px}
+.focus.good{border-color:var(--good);background:#edf7ee}
+td.sc{white-space:nowrap}
+.bar{display:inline-block;width:90px;height:10px;margin-right:8px;border-radius:5px;background:#e3e3e3;overflow:hidden;vertical-align:middle}
+.bar i{display:block;height:100%}
+.bar .hi{background:var(--good)}.bar .mid{background:#c98400}.bar .lo{background:var(--bad)}
+.chip{margin:2px 6px 2px 0;padding:2px 10px;border:1px solid #b9d3e6;border-radius:999px;background:var(--soft);color:var(--accent);font-size:14px;text-align:left}
+.chip:hover{background:#d6eefa}
+.none{color:var(--good);font-size:14px}
+.dh{margin:24px 0 2px;font-size:19px}
+.dh span{font-weight:400;font-size:15px;color:var(--muted)}
+.rv{scroll-margin-top:14px}
+.rv .lab{font-weight:700}
+.rv .stemtxt{color:#222}
+.rv .reftxt{color:#777;font-size:13px}
+details.all{margin-top:30px}
+details.all summary{cursor:pointer;font-weight:700;font-size:18px;color:var(--accent)}
 .terms h3:first-child{margin-top:0}
 .tstat{margin:12px 0 0;font-weight:700;color:var(--good)}
 body.gated{overflow:hidden}
@@ -162,8 +194,8 @@ body.gated{overflow:hidden}
 <button id="tgGo" type="button" disabled>Agree and continue</button>
 </div>
 </div>
-<script src="bank.js?v=3"></script>
-<script src="bank-claude.js?v=4"></script>
+<script src="bank.js?v=4"></script>
+<script src="bank-claude.js?v=5"></script>
 <script src="bank-chatgpt.js?v=3"></script>
 <script src="bank-grok.js?v=3"></script>
 <script>for(const e of EXAMS)e.q=examIds(e)</script>
@@ -172,6 +204,9 @@ body.gated{overflow:hidden}
 const $=id=>document.getElementById(id);
 const app=$("app");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+/* A rationale may hold line breaks. Each line becomes a paragraph, with a leading
+   "Why not the others:" or "Remember:" label in bold. */
+const paras=s=>esc(s).split(/\n+/).map(p=>`<p class="wp">${p.replace(/^(Why not the others:|Remember:)/,"<b>$1</b>")}</p>`).join("");
 const byId=new Map(BANK.map(q=>[q.id,q]));
 const LINKS={board:"https://mjweiss1936-design.github.io/german-emoji-flashcards/pmhnp/",cases:"https://mjweiss1936-design.github.io/cantmiss/"};
 
@@ -184,39 +219,55 @@ function delCookie(n){try{document.cookie=n+"="+cookieAttrs(0)}catch(e){}}
 function lsGet(k){try{return localStorage.getItem(k)}catch(e){return null}}
 function lsSet(k,v){try{localStorage.setItem(k,v);return true}catch(e){return false}}
 function lsDel(k){try{localStorage.removeItem(k)}catch(e){}}
-/* Latest result per exam: "examId:right/total:YYYY-MM-DD", comma-separated. */
-const RK="pexam_results", RLS="pexam-results-v1", RUN="pexam-run-v1";
-function loadResults(){const r={};for(const part of (getCookie(RK)||lsGet(RLS)||"").split(",")){const m=part.match(/^(\d+):(\d+)\/(\d+):([\d-]*)$/);if(m)r[m[1]]={right:+m[2],total:+m[3],day:m[4]}}return r}
-function saveResult(id,right,total){const r=loadResults(),t=new Date(),z=n=>String(n).padStart(2,"0");r[id]={right,total,day:`${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}`};
-  const v=Object.entries(r).map(([k,x])=>`${k}:${x.right}/${x.total}:${x.day}`).join(",");setCookie(RK,v);lsSet(RLS,v)}
-/* The exam you're partway through, so a reload doesn't lose it. */
-function saveRun(){if(run)lsSet(RUN,JSON.stringify({exam:run.exam.id,i:run.i,picks:run.picks,sub:run.submitted}));}
-function loadRun(){try{const o=JSON.parse(lsGet(RUN)||"null");const ex=o&&EXAMS.find(e=>e.id===o.exam);if(!ex||!ex.q.length)return null;return {exam:ex,qs:ex.q.map(i=>byId.get(i)).filter(Boolean),i:o.i|0,picks:o.picks||{},submitted:!!o.sub}}catch(e){return null}}
+const today=()=>{const t=new Date(),z=n=>String(n).padStart(2,"0");return `${t.getFullYear()}-${z(t.getMonth()+1)}-${z(t.getDate())}`};
+/* Latest result per exam: "examId:right/total:YYYY-MM-DD:seconds", comma-separated. Seconds was added later, so it's optional. */
+const RK="pexam_results", RLS="pexam-results-v1", RUN="pexam-run-v1", REP="pexam-reports-v1";
+function loadResults(){const r={};for(const part of (getCookie(RK)||lsGet(RLS)||"").split(",")){const m=part.match(/^(\d+):(\d+)\/(\d+):([\d-]*)(?::(\d+))?$/);if(m)r[m[1]]={right:+m[2],total:+m[3],day:m[4],secs:m[5]==null?null:+m[5]}}return r}
+function saveResult(id,right,total,secs){const r=loadResults();r[id]={right,total,day:today(),secs};
+  const v=Object.entries(r).map(([k,x])=>`${k}:${x.right}/${x.total}:${x.day}${x.secs==null?"":":"+x.secs}`).join(",");setCookie(RK,v);lsSet(RLS,v)}
+/* Your answers from the latest finished try at each exam, so its report can be opened again. */
+function loadReports(){try{return JSON.parse(lsGet(REP)||"{}")||{}}catch(e){return {}}}
+function saveReport(id,picks,ms){const r=loadReports();r[id]={picks,ms:Math.round(ms),day:today()};lsSet(REP,JSON.stringify(r))}
+/* The exam you're partway through, so a reload doesn't lose it. ms = time spent on it so far. */
+function saveRun(){if(run)lsSet(RUN,JSON.stringify({exam:run.exam.id,i:run.i,picks:run.picks,sub:run.submitted,ms:Math.round(elapsed())}));}
+function loadRun(){try{const o=JSON.parse(lsGet(RUN)||"null");const ex=o&&EXAMS.find(e=>e.id===o.exam);if(!ex||!ex.q.length)return null;return {exam:ex,qs:ex.q.map(i=>byId.get(i)).filter(Boolean),i:o.i|0,picks:o.picks||{},submitted:!!o.sub,ms:Math.max(0,+o.ms||0),t0:0}}catch(e){return null}}
 const pct=(a,b)=>b?Math.round(100*a/b)+"%":"–";
 const fmtDay=d=>{const t=new Date(d+"T12:00:00");return isNaN(t)?"":t.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})};
+
+/* ---------- exam clock: runs while the exam screen is open and pauses when you exit ---------- */
+let clockTimer=null, clockTicks=0;
+function elapsed(){return run?(run.ms||0)+(run.t0?Date.now()-run.t0:0):0}
+function fmtClock(ms){const s=Math.max(0,Math.floor(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),z=n=>String(n).padStart(2,"0");return (h?h+":":"")+z(m)+":"+z(s%60)}
+const fmtPer=s=>s<60?s+" sec":Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
+function clockShow(){const c=$("clock");if(c)c.textContent=fmtClock(elapsed())}
+function clockStart(){if(!run)return;if(!run.t0)run.t0=Date.now();clockShow();if(!clockTimer)clockTimer=setInterval(()=>{clockShow();if(++clockTicks%15===0)saveRun()},1000)}
+function clockStop(){if(run&&run.t0){run.ms=elapsed();run.t0=0}clearInterval(clockTimer);clockTimer=null}
+addEventListener("pagehide",()=>saveRun());
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="hidden")saveRun()});
 
 /* ---------- home ---------- */
 let run=null;
 function renderHome(){
+  const live=run&&run.t0;clockStop();if(live)saveRun();
   run=null;document.title="PMHNP Practice Exams";
-  const res=loadResults(), saved=loadRun();
+  const res=loadResults(), saved=loadRun(), reps=loadReports();
   app.innerHTML=`<div class="band"><div class="page"><h1>📝 PMHNP Practice Exams</h1>
-    <p class="sub">Six untimed practice exams, 30 questions each, spread across the ANCC domains. Pick one and take it in one sitting or come back later.</p>
+    <p class="sub">Six practice exams. There’s no time limit, but a small clock shows how long you’ve been at it. Take one in a sitting or come back later.</p>
     <div class="links"><a href="${LINKS.board}">🧠 Board Review App</a><a href="${LINKS.cases}">🚨 Cases Practice App</a><button type="button" class="linkbtn" id="terms">📜 Terms of use</button></div></div></div>
   <div class="page"><div class="grid">${EXAMS.map(e=>{
     const n=e.q.length, r=res[e.id], mid=saved&&saved.exam.id===e.id;
     if(!n)return `<div class="tile soon"><h3>${esc(e.title)}</h3><p>Coming soon</p></div>`;
-    return `<div class="tile"><h3>${esc(e.title)}</h3><p>${n} question${n===1?"":"s"} · untimed</p>
-      <p class="score">${mid?`⏸ In progress · question ${saved.i+1} of ${n}`:r?`Last score: ${r.right} of ${r.total} (${pct(r.right,r.total)})${r.day?" · "+fmtDay(r.day):""}`:"Not taken yet"}</p>
-      <div class="row">${mid?`<button type="button" data-resume="${e.id}">Resume</button><button type="button" class="sec" data-start="${e.id}">Start over</button>`:`<button type="button" data-start="${e.id}">${r?"Retake":"Start"}</button>`}</div></div>`}).join("")}</div>
-  <p class="note">Each exam follows the ANCC PMHNP-BC test content outline: ${Object.values(DOMAINS).map(d=>`${esc(d.name)} ${d.n}`).join(" · ")}. You'll see right or wrong and a rationale after each answer, and a score by domain at the end. This exam screen is built for a computer or tablet.</p></div>`;
+    return `<div class="tile"><h3>${esc(e.title)}</h3><p>${n} question${n===1?"":"s"} · no time limit</p>
+      <p class="score">${mid?`⏸ In progress · question ${saved.i+1} of ${n} · ${fmtClock(saved.ms)}`:r?`Last score: ${r.right} of ${r.total} (${pct(r.right,r.total)})${r.secs!=null?" in "+fmtClock(r.secs*1000):""}${r.day?" · "+fmtDay(r.day):""}`:"Not taken yet"}</p>
+      <div class="row">${mid?`<button type="button" data-resume="${e.id}">Resume</button><button type="button" class="sec" data-start="${e.id}">Start over</button>`:`<button type="button" data-start="${e.id}">${r?"Retake":"Start"}</button>${r&&reps[e.id]?`<button type="button" class="sec" data-report="${e.id}">Report</button>`:""}`}</div></div>`}).join("")}</div>
+  <p class="note">Exams without a subject in the title follow the ANCC PMHNP-BC test content outline: ${Object.values(DOMAINS).map(d=>`${esc(d.name)} ${d.n}`).join(" · ")}. Exams with a subject in the title, like Pharmacology, focus on that area instead. You'll see right or wrong and a rationale after each answer. At the end, a report shows your score in each domain and what you missed, so you know what to practice. This exam screen is built for a computer or tablet. <button type="button" class="linkbtn" id="clear">Clear saved progress</button></p></div>`;
   scrollTo(0,0);
 }
 
 /* ---------- exam ---------- */
 function startExam(id,resume){
   const ex=EXAMS.find(e=>e.id===id);if(!ex)return;
-  run=resume?loadRun():{exam:ex,qs:ex.q.map(i=>byId.get(i)).filter(Boolean),i:0,picks:{},submitted:false};
+  run=resume?loadRun():{exam:ex,qs:ex.q.map(i=>byId.get(i)).filter(Boolean),i:0,picks:{},submitted:false,ms:0,t0:0};
   if(!run||!run.qs.length)return renderHome();
   saveRun();renderQ();
 }
@@ -225,41 +276,71 @@ const OKSVG='<svg viewBox="0 0 40 40"><path d="M6 21l9 9L35 9" fill="none" strok
 function renderQ(){
   const q=run.qs[run.i], n=run.qs.length, pick=run.picks[q.id], done=run.submitted, right=done&&pick===q.ans;
   document.title=`${run.exam.title} · Question ${run.i+1} of ${n}`;
-  app.innerHTML=`<div class="quiz">
+  app.innerHTML=`<div class="stage"><div class="quiz">
   <div class="qmain">
     <h1 class="stem" id="stem">${esc(q.stem)}</h1>
     <fieldset class="opts" aria-labelledby="stem">${q.opts.map((o,k)=>`<label class="opt${done?" locked":""}"><input type="radio" name="opt" value="${k}"${pick===k?" checked":""}${done?" disabled":""}>${esc(o)}</label>`).join("")}</fieldset>
     <div class="left">${n-run.i} of ${n} questions remaining</div>
+    <div class="clock">You have been taking the exam for <b id="clock">${fmtClock(elapsed())}</b></div>
   </div>
   <aside class="side${done?" done":""}">
     <div class="qhead"><button class="exitq" id="exit" type="button">Exit Quiz</button><h2>Multiple Choice</h2><p>(Only 1 correct answer)</p></div>
     ${done?`<div class="fb"><div class="verdict"><span class="mark">${right?OKSVG:XSVG}</span><span class="vlabel">${right?"Correct":"Incorrect"}</span></div>
-      <div class="why">${esc(q.why)}${q.ref?`<small>${esc(q.ref)}</small>`:""}</div>
+      <div class="why${q.why.length>600?" long":""}"><span class="qdom">${esc(DOMAINS[q.d]?.name||"")}${q.topic?" · "+esc(q.topic):""}</span>${paras(q.why)}${q.ref?`<small>${esc(q.ref)}</small>`:""}</div>
       <div class="actions"><button class="go" id="cont" type="button">Continue</button></div></div>`
     :`<div class="fb"><div style="flex:1"></div><div class="actions"><button class="go" id="submit" type="button"${pick==null?" disabled":""}>Submit</button></div></div>`}
-  </aside></div>`;
+  </aside></div></div>`;
   (done?$("cont"):$("submit")).focus({preventScroll:true});
+  clockStart();
 }
 function submit(){const q=run.qs[run.i];if(run.picks[q.id]==null)return;run.submitted=true;saveRun();renderQ()}
 function next(){
   run.submitted=false;
   if(run.i<run.qs.length-1){run.i++;saveRun();renderQ();return}
-  const right=run.qs.filter(q=>run.picks[q.id]===q.ans).length;
-  saveResult(run.exam.id,right,run.qs.length);lsDel(RUN);renderResults();
+  clockStop();
+  const {exam,qs,picks,ms}=run, right=qs.filter(q=>picks[q.id]===q.ans).length;
+  saveResult(exam.id,right,qs.length,Math.floor(ms/1000));saveReport(exam.id,picks,ms);lsDel(RUN);run=null;
+  renderReport(exam,picks,ms,today());
 }
 
-/* ---------- results ---------- */
-function renderResults(){
-  const qs=run.qs, right=qs.filter(q=>run.picks[q.id]===q.ans).length;
-  document.title=`${run.exam.title} · Results`;
-  const rows=Object.entries(DOMAINS).map(([k,d])=>{const mine=qs.filter(q=>q.d===k),r=mine.filter(q=>run.picks[q.id]===q.ans).length;return mine.length?`<tr><td>${esc(d.name)}</td><td class="n">${r} of ${mine.length}</td><td class="n">${pct(r,mine.length)}</td></tr>`:""}).join("");
-  app.innerHTML=`<div class="band"><div class="page"><h1>${esc(run.exam.title)} · Results</h1><p class="sub">Untimed practice. Your latest score is saved on this device.</p></div></div>
-  <div class="page"><p class="big">${pct(right,qs.length)}</p><p>${right} of ${qs.length} correct</p>
-  <table><thead><tr><th>Domain</th><th class="n">Correct</th><th class="n">Score</th></tr></thead><tbody>${rows}</tbody></table>
-  <div class="btnrow"><button type="button" data-start="${run.exam.id}">Retake this exam</button><button type="button" class="sec" id="home">Back to all exams</button></div>
-  <h2 style="margin-top:34px">Review</h2>
-  ${qs.map((q,k)=>{const p=run.picks[q.id],ok=p===q.ans;return `<div class="rv"><h4><span class="${ok?"ok":"no"}">${ok?"✓":"✕"}</span> ${k+1}. ${esc(q.stem)}</h4>
-    <p>Your answer: <b class="${ok?"ok":"no"}">${esc(q.opts[p]??"—")}</b>${ok?"":` · Correct answer: <b class="ok">${esc(q.opts[q.ans])}</b>`}</p><p>${esc(q.why)}</p><p style="color:#777;font-size:13px">${esc(DOMAINS[q.d]?.name||"")}${q.ref?" · "+esc(q.ref):""}</p></div>`}).join("")}
+/* ---------- report: score by domain (weakest first) and every question you missed ---------- */
+const PACE=72; /* seconds per question on the real ANCC exam: 175 questions in 3.5 hours */
+function showReport(id){const ex=EXAMS.find(e=>e.id===id),rep=loadReports()[id];if(!ex||!rep)return renderHome();renderReport(ex,rep.picks||{},rep.ms||0,rep.day)}
+function renderReport(ex,picks,ms,day){
+  clockStop();run=null;
+  const qs=ex.q.map(i=>byId.get(i)).filter(Boolean), num=new Map(ex.q.map((id,k)=>[id,k+1]));
+  const ok=q=>picks[q.id]===q.ans, right=qs.filter(ok).length, missed=qs.length-right;
+  const doms=Object.keys(DOMAINS).map((k,o)=>{const all=qs.filter(q=>q.d===k),miss=all.filter(q=>!ok(q));return {o,name:DOMAINS[k].name,n:all.length,r:all.length-miss.length,miss}})
+    .filter(d=>d.n).sort((a,b)=>a.r/a.n-b.r/b.n||a.o-b.o);
+  const band=p=>p>=.8?"hi":p>=.6?"mid":"lo";
+  const low=doms.length?doms[0].r/doms[0].n:1, weakest=doms.filter(d=>d.miss.length&&d.r/d.n===low);
+  const secs=Math.floor(ms/1000), per=qs.length?Math.round(secs/qs.length):0;
+  const answer=(q,p)=>p==null||q.opts[p]==null?"No answer":esc(q.opts[p]);
+  const card=q=>`<div class="rv" id="m-${esc(q.id)}"><h4>Question ${num.get(q.id)}${q.topic?" · "+esc(q.topic):""}</h4>
+    <p class="stemtxt">${esc(q.stem)}</p>
+    <p><span class="no lab">✕ Your answer:</span> ${answer(q,picks[q.id])}</p>
+    <p><span class="ok lab">✓ Correct answer:</span> ${esc(q.opts[q.ans])}</p>
+    ${paras(q.why)}${q.ref?`<p class="reftxt">${esc(q.ref)}</p>`:""}</div>`;
+  const buttons=`<div class="btnrow"><button type="button" data-start="${ex.id}">Retake this exam</button><button type="button" class="sec" id="home">Back to all exams</button></div>`;
+  document.title=`${ex.title} · Report`;
+  app.innerHTML=`<div class="band"><div class="page"><h1>${esc(ex.title)} · Report</h1><p class="sub">${day?`Taken ${esc(fmtDay(day))}. `:""}Your latest score and this report are saved on this device.</p></div></div>
+  <div class="page">
+  <div class="sumrow"><p class="big">${pct(right,qs.length)}</p><div><p><b>${right} of ${qs.length} correct</b>${missed?` · ${missed} missed`:""}</p>
+    ${secs?`<p>⏱ Finished in ${fmtClock(ms)} · about ${fmtPer(per)} per question</p><p class="pace">Real-exam pace is about ${fmtPer(PACE)} per question (175 questions in 3½ hours), or ${fmtClock(qs.length*PACE*1000)} for these ${qs.length}.</p>`:""}</div></div>
+  ${weakest.length?`<p class="focus">Practice first: ${weakest.map(d=>`<b>${esc(d.name)}</b> (${d.r} of ${d.n} correct)`).join(" and ")}.</p>`:`<p class="focus good">Perfect score. Nothing to review.</p>`}
+  <h2>What to practice</h2>
+  <p class="sub">Weakest domain first. Click a missed topic to jump to that question, then drill it in the <a href="${LINKS.board}">🧠 Board Review App</a>.</p>
+  <table><thead><tr><th>Domain</th><th class="n">Correct</th><th>Score</th><th>Missed topics</th></tr></thead><tbody>
+  ${doms.map(d=>`<tr><td>${esc(d.name)}</td><td class="n">${d.r} of ${d.n}</td><td class="sc"><span class="bar"><i class="${band(d.r/d.n)}" style="width:${Math.round(100*d.r/d.n)}%"></i></span>${pct(d.r,d.n)}</td>
+    <td>${d.miss.length?d.miss.map(q=>`<button type="button" class="chip" data-jump="m-${esc(q.id)}">${esc(q.topic||"Question "+num.get(q.id))}</button>`).join(""):`<span class="none">✓ Nothing missed</span>`}</td></tr>`).join("")}
+  </tbody></table>
+  ${buttons}
+  ${missed?`<h2>What you missed (${missed})</h2>${doms.filter(d=>d.miss.length).map(d=>`<h3 class="dh">${esc(d.name)} <span>· ${d.miss.length} missed of ${d.n}</span></h3>${d.miss.map(card).join("")}`).join("")}`:""}
+  <details class="all"><summary>Review all ${qs.length} questions</summary>
+  ${qs.map((q,k)=>{const p=picks[q.id],good=p===q.ans;return `<div class="rv"><h4><span class="${good?"ok":"no"}">${good?"✓":"✕"}</span> ${k+1}. ${esc(q.stem)}</h4>
+    <p>Your answer: <b class="${good?"ok":"no"}">${answer(q,p)}</b>${good?"":` · Correct answer: <b class="ok">${esc(q.opts[q.ans])}</b>`}</p>${paras(q.why)}<p class="reftxt">${esc(DOMAINS[q.d]?.name||"")}${q.topic?" · "+esc(q.topic):""}${q.ref?" · "+esc(q.ref):""}</p></div>`}).join("")}
+  </details>
+  ${missed?buttons:""}
   </div>`;
   scrollTo(0,0);
 }
@@ -269,7 +350,7 @@ const TERMS_V="2026-12-15", TERMS_DATE="December 15, 2026", TCK="pexam_terms", T
 function termsDay(){const [v,d]=(getCookie(TCK)||lsGet(TLS)||"").split("|");return v===TERMS_V?(d||v):null}
 function termsKeep(day){const v=TERMS_V+"|"+day;setCookie(TCK,v);lsSet(TLS,v)}
 function renderTerms(){
-  run=null;const d=termsDay();
+  clockStop();run=null;const d=termsDay();
   app.innerHTML=`<div class="band"><div class="page"><h1>📜 Terms of use</h1><p class="sub">Last updated ${TERMS_DATE}</p></div></div>
   <div class="page">${d?`<p class="tstat">✓ You agreed to these terms on ${esc(fmtDay(d))}.</p>`:""}
   <div class="rv">${$("termsSum").innerHTML}</div><div class="rv terms">${$("termsFull").innerHTML}</div>
@@ -297,9 +378,12 @@ app.addEventListener("click",e=>{
   if(t.dataset.resume)return startExam(+t.dataset.resume,true);
   if(t.id==="submit")return submit();
   if(t.id==="cont")return next();
-  if(t.id==="exit"){if(confirm("Exit this exam? Your place is saved, and you can resume it from the exam list."))renderHome();return}
+  if(t.dataset.report)return showReport(+t.dataset.report);
+  if(t.dataset.jump){const m=$(t.dataset.jump);if(m)m.scrollIntoView({behavior:"smooth",block:"start"});return}
+  if(t.id==="exit"){if(confirm("Exit this exam? Your place and your time so far are saved, and you can resume it from the exam list.")){clockStop();saveRun();renderHome()}return}
   if(t.id==="home")return renderHome();
   if(t.id==="terms")return renderTerms();
+  if(t.id==="clear"){if(confirm("Clear your saved scores, reports and any exam in progress on this device? Your agreement to the terms of use is kept.")){delCookie(RK);lsDel(RLS);lsDel(RUN);lsDel(REP);renderHome()}return}
 });
 document.addEventListener("keydown",e=>{
   if(!run||!$("stem")||!$("termsGate").hidden||e.target.closest("button"))return;

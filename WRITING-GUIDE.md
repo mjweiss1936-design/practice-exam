@@ -53,6 +53,7 @@ addQuestions("chatgpt", [
 - `exam` is 1 or 2.
 - `ans` is the 0-based index of the correct choice.
 - `why` is a 2–4 sentence rationale, shown right after the learner answers. It should explain why the right answer is right and why the most tempting wrong answer is wrong.
+  - Optional longer form: a line break (`\n`) starts a new paragraph, and a paragraph that begins with `Why not the others:` or `Remember:` gets a bold label. Claude's Exam 4 uses this form, with three paragraphs: the explanation, why each wrong choice is wrong, and a one-line takeaway.
 - `ref` is a short source.
 
 When you finish, reply with the domain and answer-position counts for each exam, and flag any questions you're unsure about.
