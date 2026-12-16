@@ -1495,5 +1495,137 @@ addQuestions("claude", [
     "ans": [0, 3, 4],
     "why": "Gender dysphoria in adolescents and adults requires a marked incongruence between one's experienced or expressed gender and assigned gender, lasting at least 6 months and shown by 2 or more of 6 indicators, such as a strong desire to be rid of one's sex characteristics, to have those of another gender, or to be treated as another gender. It also requires clinically significant distress or impairment. The “posttransition” specifier applies when someone lives full time in their experienced gender and has had, or is preparing for, at least one gender-affirming medical procedure or treatment.\nWhy not the others: Gender incongruence by itself isn't a mental disorder; the diagnosis rests on distress or impairment. No particular treatment, including hormones or surgery, has to be wanted. Gender dysphoria has its own chapter in DSM-5-TR, separate from sexual dysfunctions and paraphilic disorders.\nRemember: Gender dysphoria: 6+ months and 2 of 6 indicators in teens and adults (6 of 8 in children, including a strong desire to be another gender), plus distress or impairment. Use the patient's chosen name and pronouns, and screen for depression, anxiety, suicide risk and minority stress.",
     "ref": "American Psychiatric Association, DSM-5-TR (2022): Gender Dysphoria · Coleman et al., Standards of Care for the Health of Transgender and Gender Diverse People, Version 8, International Journal of Transgender Health (2022)"
+  },
+  {
+    "id": "cl-137",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: instillation of hope",
+    "stem": "In an outpatient group for people recovering from alcohol use disorder, a man in his second week listens as another member describes her 3 years of sobriety. Afterward he says, “If she could get through it, maybe I can too.” Which of Yalom's therapeutic factors is at work?",
+    "opts": ["Universality", "Instillation of hope", "Imitative behavior", "Altruism"],
+    "ans": 1,
+    "why": "Instillation of hope is seeing others who have improved, or are improving, and coming to believe that change is possible for oneself. It often keeps members coming long enough for the other factors to work. Groups that mix members at different stages of recovery, such as Alcoholics Anonymous, make deliberate use of it, and leaders strengthen it by showing confidence in the group and pointing out members' progress.\nWhy not the others: Universality is relief at learning that others share the same problems or feelings. Imitative behavior is copying another member's or the leader's specific behaviors. Altruism is the boost in self-worth that comes from helping others.\nRemember: Yalom's 11 therapeutic factors: instillation of hope, universality, imparting information, altruism, corrective recapitulation of the primary family group, development of socializing techniques, imitative behavior, interpersonal learning, group cohesiveness, catharsis and existential factors.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-138",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: universality",
+    "stem": "In the second session of a group for mothers with postpartum depression, a woman tearfully admits that she sometimes resents her baby. Several members nod and say they've felt the same way. She says, “I thought I was the only one, and that it made me a terrible mother.” Which therapeutic factor does this illustrate?",
+    "opts": ["Catharsis", "Imparting information", "Universality", "Group cohesiveness"],
+    "ans": 2,
+    "why": "Universality is the relief of discovering that others have the same thoughts, feelings or problems, so one isn't uniquely bad or alone. It's especially powerful early in a group and for people carrying shameful secrets, such as resentment of a baby, intrusive thoughts or a history of abuse. Leaders encourage it by linking members' shared experiences.\nWhy not the others: Catharsis is the release of strong emotion; she cried, but the key moment is learning that others feel the same. Imparting information is teaching or advice. Group cohesiveness is the sense of belonging and acceptance that grows over time; universality often helps build it.\nRemember: “I'm not the only one” = universality. “I belong here, and they accept me” = cohesiveness.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-139",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Building a group's culture",
+    "stem": "A PMHNP is leading the first sessions of a new outpatient interpersonal therapy group. Which actions help build a therapeutic group culture? Select all that apply.",
+    "opts": ["Encourage members to settle conflicts with each other privately between sessions", "Encourage members to speak directly to one another, not just to the leader", "Turn attention to what's happening between members in the room right now", "Answer members' questions as the expert, so they come to rely on the leader", "Let one member recount the week's events in detail for most of each session", "Model nonjudgmental acceptance when a member discloses something painful"],
+    "ans": [1, 2, 5],
+    "why": "In Yalom's model, the leader's first jobs are to create and maintain the group and to build its culture: norms such as members talking directly to each other, honest self-disclosure, nonjudgmental acceptance, and a focus on the here-and-now, meaning what's happening between members in the room. Shifting from talk about outside events to here-and-now interaction is what powers interpersonal learning. Leaders shape these norms mostly by modeling them and by reinforcing them when they appear.\nWhy not the others: Settling conflicts privately between sessions creates subgroups and secrets that weaken the group; Yalom asks that outside contact be brought back into the group. Setting up the leader as the expert everyone depends on keeps members from helping each other. Long accounts of the week's events keep the group in the “there and then” and let one member monopolize the session.\nRemember: Group culture: members address each other, focus on the here-and-now, disclose honestly and accept each other without judgment. The leader builds it mainly by modeling.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-140",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: imparting information",
+    "stem": "In an inpatient group for people with bipolar disorder, the nurse leader explains early warning signs of mania, how lithium levels are checked and why regular sleep matters. At discharge, a member says the most helpful part was learning his own warning signs. Which therapeutic factor did he value most?",
+    "opts": ["Imparting information", "Instillation of hope", "Existential factors", "Interpersonal learning"],
+    "ans": 0,
+    "why": "Imparting information includes teaching by the leader, such as psychoeducation about an illness, its treatment and ways to cope, and direct advice from other members. It's central to psychoeducational and support groups, such as those for bipolar disorder, diabetes or caregivers of people with dementia. Understanding how symptoms work also eases anxiety, because explaining a problem is a first step toward controlling it.\nWhy not the others: Instillation of hope is believing one can improve after seeing others do so. Existential factors involve accepting life's limits and responsibility for one's own life. Interpersonal learning is learning how one comes across to others through feedback in the group.\nRemember: Psychoeducation and advice = imparting information. Advice from members is common in early sessions, but members rarely rate it as what helped them most.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-141",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: altruism",
+    "stem": "A 58-year-old man with depression has felt useless since he retired. In group, he gently helps a younger member think through an upcoming job interview. Later he says, “For the first time in months, I felt like I had something to offer.” Which therapeutic factor does this show?",
+    "opts": ["Development of socializing techniques", "Corrective recapitulation of the primary family group", "Universality", "Altruism"],
+    "ans": 3,
+    "why": "Altruism is the lift in self-worth that comes from helping others. People who are demoralized often feel they have nothing to give, and finding that their support, reassurance or experience matters to someone else counters that. It also pulls attention away from brooding self-focus. Group therapy is one of the few treatments in which patients help one another.\nWhy not the others: Development of socializing techniques is learning basic social skills, such as through role-play and feedback. Corrective recapitulation of the primary family group is reliving and resolving early family conflicts within the group. Universality is relief that others share one's problems.\nRemember: “Helping others makes me feel worthwhile” = altruism. It's one reason sponsors in 12-step programs often benefit too.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-142",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Responding to a monopolizing member",
+    "stem": "In the fifth session of an outpatient group, a 45-year-old woman has talked for 20 minutes about conflicts at work. Other members are glancing at the clock, and no one has interrupted. What should the PMHNP leading the group say?",
+    "opts": ["We need to move on now; you've had more than your share of the time today.", "Let's stop there. Could you meet with me after group to talk about work?", "We've stayed with one person for a while. How has it been for the rest of you?", "That sounds really stressful. What do you think you'll say to your boss next time?"],
+    "ans": 2,
+    "why": "A monopolizing member is a group problem, not just an individual one: the others have allowed it, often with relief that they don't have to speak. Yalom recommends a process comment that brings in the whole group and shifts attention to the here-and-now, such as asking members what it's been like to listen. This helps the group take responsibility, and it helps the monopolizer see, with support, how the behavior affects others, before resentment builds and the group turns on her.\nWhy not the others: Cutting her off with a remark about her share of time shames her and makes the leader the group's referee. Moving the topic to a private meeting takes the problem out of the group, where the learning happens. Asking more about her boss rewards the monopolizing and keeps the group in the “there and then.”\nRemember: Monopolizer: comment on the process, involve the group (“How has it been for the rest of you?”) and help the member see how the behavior affects others. Don't shame, ignore or take it outside the group.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-143",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: development of socializing techniques",
+    "stem": "In a social skills group for adults with schizophrenia, members take turns role-playing how to greet a coworker and answer a question at a job interview, and the others give feedback on eye contact and tone of voice. Which therapeutic factor is the main focus?",
+    "opts": ["Imitative behavior", "Development of socializing techniques", "Corrective recapitulation of the primary family group", "Catharsis"],
+    "ans": 1,
+    "why": "Development of socializing techniques is learning basic social skills, such as starting conversations, listening, reading social cues and handling conflict. Structured groups teach these skills directly through role-play, rehearsal and feedback, as in social skills training for schizophrenia or autism. In less structured groups, members pick up social skills more indirectly.\nWhy not the others: Imitative behavior is copying the behavior of other members or the leader without direct teaching. Corrective recapitulation of the primary family group is reliving and resolving early family conflicts with the group. Catharsis is the release of strong emotions.\nRemember: Social skills taught directly (role-play, rehearsal) = development of socializing techniques. Watching and copying others = imitative behavior.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-144",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: imitative behavior",
+    "stem": "A man who usually explodes when criticized watches, over several sessions, how another member calmly says, “I hear you, and I see it differently.” Without being coached, he starts using the same words when his boss criticizes him. Which therapeutic factor does this illustrate?",
+    "opts": ["Interpersonal learning", "Altruism", "Imitative behavior", "Imparting information"],
+    "ans": 2,
+    "why": "Imitative behavior is taking on the behaviors of other members or the leader, often without being taught. Even members who say little can benefit from watching how others handle problems, which Yalom calls spectator therapy. Leaders use it on purpose by modeling openness, nonjudgmental listening and calm responses to conflict.\nWhy not the others: Interpersonal learning comes from feedback about how one's own behavior affects others. Altruism is gaining self-worth by helping others. Imparting information is teaching or advice.\nRemember: Copying a member's or the leader's behavior = imitative behavior (modeling, or spectator therapy). The leader's own behavior is one of the group's strongest models.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-145",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Forming a new therapy group",
+    "stem": "A PMHNP is forming a new outpatient interpersonal therapy group. According to Yalom, which steps make early dropouts less likely and the group more effective? Select all that apply.",
+    "opts": ["Meet with each member beforehand to explain how the group works and what to expect", "Choose members with the same coping style so that conflict won't arise", "Make the group as large as possible so quiet members can blend in", "Plan for about 7 or 8 members", "Avoid placing one member who would differ sharply from all the others", "Accept members with acute psychosis or mania if they're motivated"],
+    "ans": [0, 3, 4],
+    "why": "Yalom recommends careful selection and preparation. A meeting before the group starts that explains how it works, what members will do and that early discomfort is normal reduces dropouts and speeds the group's work. The ideal size for an interactional group is about 7 or 8 members, with an acceptable range of 5 to 10. Members should be similar in how much anxiety they can tolerate but varied in their problems and interpersonal styles. A member who differs sharply from everyone else, the group deviant, is at high risk of dropping out.\nWhy not the others: Groups need some conflict, and a mix of interpersonal styles gives members more to learn from. People with acute psychosis or mania are poor candidates for an outpatient interactional group and do better in specialized or inpatient groups until they're stable. In a large group, members get too little time, and quiet members can hide instead of benefiting.\nRemember: Forming a group: screen and prepare each member, aim for 7–8 people (5–10), vary problems and styles but match members' anxiety tolerance, and avoid a lone deviant. Dropouts are most common in the first few months.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-146",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: group cohesiveness",
+    "stem": "After 4 months in an outpatient therapy group, a woman who has felt like an outsider all her life says, “This is the first place where I feel I belong. Even after I told everyone about my affair, they still accepted me.” Which therapeutic factor is she describing?",
+    "opts": ["Group cohesiveness", "Universality", "Catharsis", "Instillation of hope"],
+    "ans": 0,
+    "why": "Group cohesiveness is the group's sense of belonging, warmth and acceptance: members value the group and feel valued by it, even after revealing things they're ashamed of. Yalom calls it the group version of the therapeutic relationship in individual therapy, and the other factors depend on it. Cohesive groups have better attendance, fewer dropouts and more self-disclosure, and they can tolerate conflict.\nWhy not the others: Universality is relief that others share one's problems, which often comes earlier and helps build cohesion. Catharsis is releasing strong feelings. Instillation of hope is believing one can improve after seeing others do so.\nRemember: Belonging and acceptance = cohesiveness, the group's version of the therapeutic alliance. Cohesive groups also handle conflict better.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-147",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: catharsis",
+    "stem": "In her tenth group session, a woman who has never spoken about her father's violence suddenly sobs and shouts about how frightened she was as a child. The group listens. Afterward she says, “I feel like a huge weight has been lifted.” Which therapeutic factor does this illustrate?",
+    "opts": ["Existential factors", "Corrective recapitulation of the primary family group", "Universality", "Catharsis"],
+    "ans": 3,
+    "why": "Catharsis is the open expression of strong emotions, positive or negative, and the relief that follows. Members often rate it highly, but Yalom stresses that emotional release alone rarely produces lasting change. It helps most when it's paired with learning from the experience and with the group's acceptance afterward, which also builds cohesion.\nWhy not the others: Existential factors involve accepting life's limits, unfairness and one's own responsibility. Corrective recapitulation of the primary family group is reliving and resolving early family conflicts with group members, not just expressing feelings about them. Universality is relief that others share one's problems.\nRemember: Expressing pent-up feelings with relief = catharsis. It works best when followed by understanding: emotion plus learning.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020)"
+  },
+  {
+    "id": "cl-148",
+    "exam": 7,
+    "d": "psy",
+    "topic": "Yalom: existential factors",
+    "stem": "In a support group for people with advanced cancer, a man says, “I've stopped waiting for someone to tell me how to handle this. Nobody can face it for me, and I'm the one who decides how I spend the time I have left.” Which therapeutic factor does this reflect?",
+    "opts": ["Instillation of hope", "Existential factors", "Altruism", "Imparting information"],
+    "ans": 1,
+    "why": "Existential factors include recognizing that life is sometimes unfair, that pain and death can't be escaped, that each person ultimately faces life alone, and that one must take final responsibility for how one lives, whatever help others offer. Facing these concerns honestly can help people live more fully. They're especially prominent in groups for people with life-threatening illness or grief.\nWhy not the others: Instillation of hope is believing one can improve after seeing others do so. Altruism is gaining self-worth by helping others. Imparting information is teaching or advice, which he has stopped looking for.\nRemember: Responsibility, mortality, isolation and life's unfairness = existential factors. Yalom's existential psychotherapy names four ultimate concerns: death, freedom (and responsibility), isolation and meaninglessness.",
+    "ref": "Yalom & Leszcz, The Theory and Practice of Group Psychotherapy, 6th ed. (2020) · Yalom, Existential Psychotherapy (1980)"
   }
 ]);

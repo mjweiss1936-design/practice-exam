@@ -50,7 +50,7 @@ addQuestions("chatgpt", [
 ]);
 ```
 
-- `exam` is 1 or 2. (Claude's bank also holds Mini Exams 7–10, as `exam` 3–6.)
+- `exam` is 1 or 2. (Claude's bank also holds Mini Exams 7–11, as `exam` 3–7.)
 - `ans` is the 0-based index of the correct choice.
 - Select all that apply: `ans` is a list of the right choices, such as `[0, 2, 3]`. Give 5 or 6 choices with at least 2 right and 1 wrong, and end the stem with "Select all that apply." Scoring is all or nothing.
 - `why` is a 2–4 sentence rationale, shown right after the learner answers. It should explain why the right answer is right and why the most tempting wrong answer is wrong.
