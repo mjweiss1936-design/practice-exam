@@ -1,6 +1,22 @@
 # PMHNP-BC neuroscience coverage
 
-**December 16, 2026** · 293 questions across 12 exams · Bank revision `4082418`
+**December 16, 2026** · Baseline of 293 questions across 12 exams · Bank revision `4082418`
+
+## Follow-up practice
+
+**Mini Exam 13 adds 20 cases** in [the ChatGPT bank](bank-chatgpt.js). The findings below describe the original 12 exams. Use this map to revisit a specific gap.
+
+| Topic | Question numbers in Mini Exam 13 |
+|---|---|
+| Dopamine circuits, threat processing and transmitter systems | 1, 8, 9, 11 |
+| Language, memory, coordination, cranial nerves and attention | 2, 4, 6, 14, 16 |
+| Receptors, synaptic transmission and action potentials | 3, 5, 10, 13, 19 |
+| Sleep, development, heritability and circadian timing | 7, 12, 17, 20 |
+| Brain stimulation and functional imaging | 15, 18 |
+
+These cases sample the main gaps. Practice neurotransmitter clearance, degradation and additional cranial nerve findings separately. The three original items flagged at the end remain unchanged.
+
+## Baseline findings
 
 **The bank provides useful clinical practice but leaves gaps in foundational neuroscience.** It covers drug effects, movement disorders and cognitive syndromes particularly well. Prioritize neural circuits, synaptic signaling and bedside localization before adding more medication adverse-effect questions.
 

@@ -200,9 +200,9 @@ body.gated{overflow:hidden}
 <button id="tgGo" type="button" disabled>Agree and continue</button>
 </div>
 </div>
-<script src="bank.js?v=9"></script>
+<script src="bank.js?v=10"></script>
 <script src="bank-claude.js?v=9"></script>
-<script src="bank-chatgpt.js?v=5"></script>
+<script src="bank-chatgpt.js?v=6"></script>
 <script src="bank-grok.js?v=4"></script>
 <script>for(const e of EXAMS)e.q=examIds(e)</script>
 <script>
@@ -221,7 +221,7 @@ const byId=new Map(BANK.map(q=>[q.id,q]));
 const multi=q=>Array.isArray(q.ans);
 const hasPick=p=>Array.isArray(p)?p.length>0:p!=null;
 const isRight=(q,p)=>multi(q)?Array.isArray(p)&&p.length===q.ans.length&&q.ans.every(k=>p.includes(k)):p===q.ans;
-const LINKS={board:"https://mjweiss1936-design.github.io/german-emoji-flashcards/pmhnp/",cases:"https://mjweiss1936-design.github.io/cantmiss/"};
+const LINKS={board:"https://mjweiss1936-design.github.io/german-emoji-flashcards/pmhnp/",cases:"https://mjweiss1936-design.github.io/cantmiss/",stats:"https://mjweiss1936-design.github.io/statslab/"};
 
 /* ---------- storage: cookie first, localStorage as a backup copy ---------- */
 const PATH=location.pathname.replace(/[^/]*$/,"")||"/";
@@ -265,8 +265,8 @@ function renderHome(){
   run=null;document.title="PMHNP Practice Exams";
   const res=loadResults(), saved=loadRun(), reps=loadReports();
   app.innerHTML=`<div class="band"><div class="page"><h1>📝 PMHNP Practice Exams</h1>
-    <p class="sub">Six practice exams and six mini exams. There’s no time limit, but a small clock shows how long you’ve been at it. Take one in a sitting or come back later.</p>
-    <div class="links"><a href="${LINKS.board}">🧠 Board Review App</a><a href="${LINKS.cases}">🚨 Cases Practice App</a><button type="button" class="linkbtn" id="terms">📜 Terms of use</button></div></div></div>
+    <p class="sub">Choose a practice exam or a focused mini exam. There’s no time limit. The clock tracks your study time, and you can pause and come back later.</p>
+    <div class="links"><a href="${LINKS.board}">🧠 Board Review App</a><a href="${LINKS.cases}">🚨 Cases Practice App</a><a href="${LINKS.stats}">📐 Stats Lab</a><button type="button" class="linkbtn" id="terms">📜 Terms of use</button></div></div></div>
   <div class="page"><div class="grid">${EXAMS.map(e=>{
     const n=e.q.length, r=res[e.id], mid=saved&&saved.exam.id===e.id;
     if(!n)return `<div class="tile soon"><h3>${esc(e.title)}</h3><p>Coming soon</p></div>`;
@@ -319,7 +319,14 @@ function next(){
 
 /* ---------- report: score by domain (weakest first) and every question you missed ---------- */
 const PACE=72; /* seconds per question on the real ANCC exam: 175 questions in 3.5 hours */
-function showReport(id){const ex=EXAMS.find(e=>e.id===id),rep=loadReports()[id];if(!ex||!rep)return renderHome();renderReport(ex,rep.picks||{},rep.ms||0,rep.day)}
+function showReport(id){
+  const ex=EXAMS.find(e=>e.id===id),rep=loadReports()[id];
+  if(!ex||!rep?.picks)return renderHome();
+  // Completed attempts require a pick for every item. Exclude later additions from old scores.
+  const q=ex.q.filter(key=>Object.hasOwn(rep.picks,key));
+  if(!q.length)return renderHome();
+  renderReport({...ex,q},rep.picks,rep.ms||0,rep.day);
+}
 function renderReport(ex,picks,ms,day){
   clockStop();run=null;
   const qs=ex.q.map(i=>byId.get(i)).filter(Boolean), num=new Map(ex.q.map((id,k)=>[id,k+1]));

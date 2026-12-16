@@ -1284,5 +1284,1237 @@ addQuestions("chatgpt", [
     "ans": 3,
     "why": "New hoarseness and difficulty swallowing after neck compression are warning signs of possible airway injury. Normal oxygen saturation and an unmarked neck do not rule out serious internal damage. Arrange emergency evaluation first, then continue advocacy, documentation and safety planning without delaying transfer.",
     "ref": "Stellpflug et al., Approach Considerations for the Management of Strangulation in the Emergency Department, 2022"
+  },
+  {
+    "id": "gpt-086",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Dopamine and reinforcement",
+    "stem": "A patient in recovery describes an intense urge to use a stimulant when passing a familiar building, even when the drug no longer brings much pleasure. Which dopaminergic projection is most closely associated with the incentive value of drug cues?",
+    "opts": [
+      "Substantia nigra to dorsal striatum",
+      "Ventral tegmental area to nucleus accumbens",
+      "Ventral tegmental area to prefrontal cortex",
+      "Arcuate nucleus to median eminence"
+    ],
+    "ans": 1,
+    "why": "The mesolimbic projection from the ventral tegmental area to the nucleus accumbens helps learned cues motivate drug seeking. The mesocortical projection shares the same origin but reaches the prefrontal cortex and contributes to executive control. The nigrostriatal system also participates in habits and movement.",
+    "ref": "Dopaminergic Circuits, PMC11951916 · Berridge and Robinson, Liking, Wanting and Incentive Sensitization, PMC5171207"
+  },
+  {
+    "id": "gpt-087",
+    "exam": 4,
+    "d": "adv",
+    "topic": "Language in the mental status examination",
+    "stem": "At a poststroke follow-up, a patient describes a picture by saying, “Boy … cookie … fall.” The patient follows spoken commands, struggles to repeat a sentence and writes in similarly short, effortful phrases. Which finding should the PMHNP document?",
+    "opts": [
+      "Conduction aphasia",
+      "Wernicke aphasia",
+      "Isolated dysarthria",
+      "Broca aphasia"
+    ],
+    "ans": 3,
+    "why": "Nonfluent, grammatically sparse language with relatively preserved comprehension suggests Broca aphasia. Repetition can also be poor in conduction aphasia, but spontaneous speech there is relatively fluent. Dysarthria affects speech production and would not explain the same grammatical deficit in writing.",
+    "ref": "NIDCD, Aphasia · Merck Manual Professional, Aphasia"
+  },
+  {
+    "id": "gpt-088",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Benzodiazepines at GABA-A receptors",
+    "stem": "A neuron exposed to a usual therapeutic concentration of diazepam shows little change until GABA is released. The same amount of GABA now produces a larger inhibitory response. Which mechanism best explains the observation?",
+    "opts": [
+      "Enhancing GABA action at a separate receptor site",
+      "Activating the channel directly at the GABA binding site",
+      "Suppressing the presynaptic transport of GABA back into the cell",
+      "Reducing the enzymatic breakdown of GABA in the nerve terminal"
+    ],
+    "ans": 0,
+    "why": "Diazepam is a positive allosteric modulator of the GABA-A receptor. At therapeutic concentrations it facilitates channel opening in response to GABA. A direct agonist at the GABA binding site could activate the receptor without waiting for GABA release.",
+    "ref": "Diazepam potentiation of GABA-A receptor responses, PMC3852889"
+  },
+  {
+    "id": "gpt-089",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Declarative and procedural memory",
+    "stem": "After a hypoxic injury, a patient learns to trace a figure in a mirror more accurately each day. Each morning the patient denies having done the task and does not recognize the therapist. Which bilateral injury best explains this dissociation?",
+    "opts": [
+      "Cerebellar hemispheres",
+      "Primary motor cortex",
+      "Hippocampal formation",
+      "Dorsal striatum"
+    ],
+    "ans": 2,
+    "why": "Hippocampal injury disrupts the formation of new declarative memories, including memories of events and encounters. Improvement without conscious recollection shows that procedural learning is relatively spared. Injury to cerebellar or striatal circuits would be more likely to impair acquisition of the skill itself.",
+    "ref": "Purves et al., Neuroscience, Brain Systems Underlying Declarative and Procedural Memories"
+  },
+  {
+    "id": "gpt-090",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Presynaptic transmitter release",
+    "stem": "An action potential reaches a presynaptic terminal normally, and vesicles contain adequate neurotransmitter. A drug prevents vesicles from fusing with the membrane by blocking the ion current that normally triggers release. Which current is affected?",
+    "opts": [
+      "Outward potassium current",
+      "Inward sodium current",
+      "Inward calcium current",
+      "Inward chloride current"
+    ],
+    "ans": 2,
+    "why": "Depolarization opens voltage-gated calcium channels in the terminal. Calcium entry triggers synaptic vesicle fusion and transmitter release. Sodium entry drives the action potential upstroke, which the stem describes as intact.",
+    "ref": "Purves et al., Neuroscience, Chemical Synapses"
+  },
+  {
+    "id": "gpt-091",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Cerebellar versus sensory ataxia",
+    "stem": "At a neurologic follow-up, a patient walks with a broad base, overshoots the examiner’s finger and has difficulty alternating palm-up and palm-down movements. The patient sways with eyes open, and closing them makes little difference. Where do the findings localize best?",
+    "opts": [
+      "Cerebellum",
+      "Posterior columns",
+      "Basal ganglia",
+      "Corticospinal tract"
+    ],
+    "ans": 0,
+    "why": "Overshooting a target is dysmetria, and impaired rapid alternating movements are called dysdiadochokinesia. Both point to cerebellar dysfunction. A patient with posterior column sensory loss can often compensate visually and becomes much less stable on closing the eyes.",
+    "ref": "Merck Manual Professional, Cerebellar Disorders and Signs of Cerebellar Disorders"
+  },
+  {
+    "id": "gpt-092",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Sleep architecture",
+    "stem": "A sleep study shows brief bursts of waxing and waning 13-Hz activity interspersed with isolated, high-amplitude biphasic waves. Sustained slow-wave activity is absent. How should the technologist score this epoch?",
+    "opts": [
+      "N1 sleep",
+      "N2 sleep",
+      "N3 sleep",
+      "REM sleep"
+    ],
+    "ans": 1,
+    "why": "Sleep spindles and K-complexes are characteristic of N2 sleep. A large isolated K-complex can resemble a slow wave, but N3 requires sufficient slow-wave activity across the epoch. REM sleep is associated with low muscle tone and a different EEG pattern.",
+    "ref": "StatPearls, Sleep Study"
+  },
+  {
+    "id": "gpt-093",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Prefrontal dopamine signaling",
+    "stem": "A patient with schizophrenia has few residual hallucinations but continues to struggle with working memory and initiating tasks. In the classic dopamine model, reduced signaling in which pathway is proposed to contribute to this pattern?",
+    "opts": [
+      "Mesolimbic",
+      "Nigrostriatal",
+      "Tuberoinfundibular",
+      "Mesocortical"
+    ],
+    "ans": 3,
+    "why": "The mesocortical pathway projects to prefrontal regions involved in working memory and motivation. The classic model links excessive mesolimbic signaling more closely to positive symptoms such as hallucinations. This model is a teaching aid, and an individual patient’s symptoms can have several causes.",
+    "ref": "Negative Symptoms in Schizophrenia, A Review and Clinical Guide · PMC11951916"
+  },
+  {
+    "id": "gpt-094",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Conditioned threat response",
+    "stem": "A patient can accurately describe a past collision. In a safe setting, the sound of tires skidding still triggers an abrupt autonomic fear response. Which structure is most directly involved in linking that learned cue to the defensive response?",
+    "opts": [
+      "Amygdala",
+      "Hippocampus",
+      "Dorsolateral prefrontal cortex",
+      "Nucleus accumbens"
+    ],
+    "ans": 0,
+    "why": "Amygdala circuits link learned threat cues to autonomic and behavioral responses through downstream pathways. The hippocampus helps encode the event and its context. Being able to describe the collision and reacting automatically to the sound illustrate different functions.",
+    "ref": "StatPearls, Neuroanatomy, Amygdala"
+  },
+  {
+    "id": "gpt-095",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Ionotropic serotonin receptors",
+    "stem": "A medication blocks a serotonin receptor on vagal afferents and relieves nausea. The receptor normally produces a rapid depolarization through a ligand-gated cation channel. Which serotonin receptor is the target?",
+    "opts": [
+      "5-HT1A",
+      "5-HT2A",
+      "5-HT3",
+      "5-HT4"
+    ],
+    "ans": 2,
+    "why": "The 5-HT3 receptor is an ion channel and is the target of ondansetron. The other listed serotonin receptors signal through G proteins. The 5-HT4 receptor also affects gastrointestinal function, but its signaling mechanism differs.",
+    "ref": "IUPHAR/BPS, The Concise Guide to Pharmacology, Ion Channels, 5-HT3 Receptors"
+  },
+  {
+    "id": "gpt-096",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Brainstem transmitter systems",
+    "stem": "When explaining the widespread effects of a serotonin reuptake inhibitor, the PMHNP describes a small group of brainstem neurons that sends serotonergic projections throughout the forebrain. Where are these cell bodies concentrated?",
+    "opts": [
+      "Locus coeruleus",
+      "Ventral tegmental area",
+      "Nucleus basalis of Meynert",
+      "Dorsal and median raphe nuclei"
+    ],
+    "ans": 3,
+    "why": "The dorsal and median raphe supply much of the forebrain’s serotonergic input. The locus coeruleus is also in the brainstem and projects widely, but its principal transmitter is norepinephrine. The ventral tegmental area is a major source of dopamine.",
+    "ref": "StatPearls, Neuroanatomy, Nucleus Raphe"
+  },
+  {
+    "id": "gpt-097",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Adolescent cortical maturation",
+    "stem": "A parent is concerned that a report describing normal adolescence mentions declining synaptic density in parts of the cortex alongside more efficient communication between regions. Which developmental processes best account for these changes?",
+    "opts": [
+      "Diffuse neuronal loss and increasing axonal myelination",
+      "Selective synaptic pruning and increasing axonal myelination",
+      "Widespread synapse formation and declining axonal myelination",
+      "Selective synaptic pruning and progressive axonal demyelination"
+    ],
+    "ans": 1,
+    "why": "Pruning refines circuits by removing selected synaptic connections, while myelination improves the speed and coordination of transmission. Fewer synapses need not imply diffuse death of cortical neurons. Progressive demyelination would disrupt efficient signaling.",
+    "ref": "The Last Stage of Development, Cortical Restructuring and Plasticity During Adolescence, PMC10868901"
+  },
+  {
+    "id": "gpt-098",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Dopamine partial agonism",
+    "stem": "In a receptor assay, aripiprazole produces less D2 signaling than dopamine even when it occupies nearly all receptors. Adding it in the presence of a high dopamine concentration reduces the response to dopamine. Which property accounts for both findings?",
+    "opts": [
+      "High receptor affinity with zero intrinsic activity",
+      "Negative intrinsic activity that suppresses basal signaling",
+      "Positive intrinsic activity equal to that of dopamine",
+      "Positive intrinsic activity below that of a full agonist"
+    ],
+    "ans": 3,
+    "why": "A partial agonist activates the receptor but has lower maximal efficacy than a full agonist in the same assay. By competing with dopamine it can reduce signaling when dopamine is abundant. A neutral antagonist can also compete, but it would have no activating effect on its own.",
+    "ref": "Update on the Mechanism of Action of Aripiprazole, PMC4602118"
+  },
+  {
+    "id": "gpt-099",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Facial motor examination",
+    "stem": "During rehabilitation after a neurologic illness, a patient has an asymmetric smile. Which additional finding most strongly favors a peripheral left facial nerve lesion over a right cerebral hemisphere lesion?",
+    "opts": [
+      "Weak left lower face with symmetric forehead wrinkling",
+      "Weak left eye closure and loss of left forehead wrinkling",
+      "Left arm drift accompanied by left lower facial weakness",
+      "Tongue deviation to the left with preserved eye closure"
+    ],
+    "ans": 1,
+    "why": "A peripheral cranial nerve VII lesion can weaken the forehead, eyelid closure and mouth on the same side. A unilateral hemispheric lesion usually spares much of the upper face because it receives bilateral cortical input. New acute facial weakness still requires urgent evaluation.",
+    "ref": "Merck Manual Professional, Facial Nerve Palsy"
+  },
+  {
+    "id": "gpt-100",
+    "exam": 4,
+    "d": "adv",
+    "topic": "Counseling about brain stimulation",
+    "stem": "An outpatient with persistent major depression after several adequate medication trials asks how standard repetitive transcranial magnetic stimulation differs from electroconvulsive therapy. Which explanation is accurate?",
+    "opts": [
+      "“You remain awake while a scalp coil delivers pulses to a cortical target.”",
+      "“You receive a short anesthetic so we can induce a controlled seizure.”",
+      "“You remain awake while an implanted generator stimulates a nerve in your neck.”",
+      "“You receive sedation before electrodes are placed in deep brain structures.”"
+    ],
+    "ans": 0,
+    "why": "Standard rTMS uses an external magnetic coil while the patient is awake. Treatment does not require an induced seizure, although a seizure is a rare adverse event. ECT uses anesthesia and electrical stimulation to produce a therapeutic seizure.",
+    "ref": "NIMH, Brain Stimulation Therapies"
+  },
+  {
+    "id": "gpt-101",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Visual extinction and spatial attention",
+    "stem": "A patient recovering from a right hemispheric stroke eats from only the right side of the tray. With gaze fixed centrally, the patient detects a moving finger on either side when each is tested alone. When both move together, the patient reports only the right one. Which finding is present?",
+    "opts": [
+      "Left homonymous hemianopia",
+      "Right homonymous hemianopia",
+      "Left visual extinction",
+      "Left monocular vision loss"
+    ],
+    "ans": 2,
+    "why": "Failure to attend to the left stimulus only during simultaneous stimulation is left visual extinction, a sign of impaired spatial attention. Right hemisphere attention networks are often involved. With a complete left homonymous hemianopia, an isolated stimulus in the affected field would also be missed.",
+    "ref": "Hemispace–Visual Field Interactions in Visual Extinction, PMC1032341"
+  },
+  {
+    "id": "gpt-102",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Interpreting heritability",
+    "stem": "A patient reads that the estimated heritability of a psychiatric trait is 70% and asks what the figure means for a child. Which interpretation should guide counseling?",
+    "opts": [
+      "Genetic differences explain about 70% of variation in the trait in the population studied.",
+      "A child with an affected parent has a 70% chance of developing the trait.",
+      "Genetic factors account for about 70% of each affected person’s symptoms.",
+      "Removing environmental risks would prevent 30% of cases in the population."
+    ],
+    "ans": 0,
+    "why": "Heritability estimates the share of variation in a population associated with genetic differences under the conditions studied. It can change across populations and environments. A child’s recurrence risk requires separate family and clinical information.",
+    "ref": "MedlinePlus Genetics, What Is Heritability?"
+  },
+  {
+    "id": "gpt-103",
+    "exam": 4,
+    "d": "dx",
+    "topic": "Functional brain imaging",
+    "stem": "A memory clinic has already obtained structural imaging for a patient with progressive behavioral change. The neurologist now wants to compare regional patterns of cerebral glucose use to help distinguish two neurodegenerative syndromes. Which study answers that question most directly?",
+    "opts": [
+      "Amyloid positron emission tomography",
+      "Diffusion-weighted magnetic resonance imaging",
+      "Routine electroencephalography",
+      "FDG positron emission tomography"
+    ],
+    "ans": 3,
+    "why": "FDG-PET uses a radiolabeled glucose analog to show regional metabolic activity. Amyloid PET uses a different tracer to assess amyloid deposits. MRI and EEG answer other questions about tissue characteristics and electrical activity.",
+    "ref": "ACR and RSNA, RadiologyInfo, Appropriateness Criteria for Dementia"
+  },
+  {
+    "id": "gpt-104",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Neuronal repolarization",
+    "stem": "A drug prolongs the falling phase of a typical axonal action potential while leaving the initial rapid upstroke largely intact. Which current is most likely reduced?",
+    "opts": [
+      "Inward sodium current through voltage-gated channels",
+      "Outward potassium current through voltage-gated channels",
+      "Inward calcium current through terminal calcium channels",
+      "Inward chloride current through GABA-gated channels"
+    ],
+    "ans": 1,
+    "why": "Voltage-gated potassium channels open after a short delay and let potassium leave the axon, helping repolarize the membrane as sodium channels inactivate. Reducing that outward current prolongs the falling phase. Reducing the rapid inward sodium current would affect the upstroke.",
+    "ref": "StatPearls, Neuroanatomy, Neuron Action Potential"
+  },
+  {
+    "id": "gpt-105",
+    "exam": 4,
+    "d": "sci",
+    "topic": "Circadian entrainment",
+    "stem": "An adolescent sleeps well from 3 a.m. to 11 a.m. but cannot fall asleep at the desired hour. When discussing timed light exposure, the PMHNP explains that retinal input resets a central clock that influences melatonin release. Where is that clock located?",
+    "opts": [
+      "Pineal gland of the epithalamus",
+      "Ventrolateral preoptic nucleus of the hypothalamus",
+      "Suprachiasmatic nucleus of the hypothalamus",
+      "Reticular nucleus of the thalamus"
+    ],
+    "ans": 2,
+    "why": "The suprachiasmatic nucleus receives information about light from the retina and synchronizes circadian rhythms. The pineal gland secretes melatonin under downstream control of this clock. The ventrolateral preoptic area helps promote sleep, a different function from setting circadian phase.",
+    "ref": "NIGMS, Circadian Rhythms"
+  },
+  {
+    "id": "gpt-106",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Alcohol exposure and routine laboratory findings",
+    "stem": "A 52-year-old reports drinking heavily most evenings for several years. AST is 96 U/L and ALT is 45 U/L. Hemoglobin, vitamin B12 and folate are normal. Which additional pair of results shows two changes associated with sustained heavy drinking?",
+    "opts": [
+      "MCV 74 fL and fasting triglycerides 95 mg/dL",
+      "MCV 74 fL and fasting triglycerides 265 mg/dL",
+      "MCV 105 fL and fasting triglycerides 95 mg/dL",
+      "MCV 105 fL and fasting triglycerides 265 mg/dL"
+    ],
+    "ans": 3,
+    "why": "Alcohol can cause macrocytosis even without anemia or folate deficiency, and heavy intake can raise triglycerides. An MCV of 105 fL is high, while fasting triglycerides of 95 mg/dL are normal. This combination supports further assessment of alcohol use, and neither result establishes an alcohol use disorder.",
+    "ref": "Ballard, The Hematological Complications of Alcoholism · NHLBI, High Blood Triglycerides"
+  },
+  {
+    "id": "gpt-107",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Iron studies in a patient with fatigue",
+    "stem": "A patient with well-controlled depression reports fatigue and poor concentration without anhedonia. Menstrual bleeding has been heavy, hemoglobin is 10.1 g/dL, MCV is 73 fL and serum iron is low. Which pattern most strongly favors iron deficiency over anemia of inflammation?",
+    "opts": [
+      "High ferritin and low total iron-binding capacity",
+      "Low ferritin and high total iron-binding capacity",
+      "High ferritin and high transferrin saturation",
+      "Normal ferritin and low total iron-binding capacity"
+    ],
+    "ans": 1,
+    "why": "A low ferritin suggests depleted iron stores, and transferrin production rises, increasing total iron-binding capacity. Inflammation can also lower serum iron, but ferritin is often normal or high and iron-binding capacity tends to be low. The bleeding history warrants evaluation alongside the anemia.",
+    "ref": "Merck Manual Professional, Iron Deficiency Anemia and Anemia of Chronic Disease"
+  },
+  {
+    "id": "gpt-108",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Adrenal insufficiency versus SIADH",
+    "stem": "A patient taking escitalopram reports worsening fatigue, weight loss and nausea. During urgent medical evaluation, blood pressure falls on standing, sodium is 127 mEq/L and potassium is 5.7 mEq/L. The examiner notes darkening of the buccal mucosa. Which diagnosis best unifies these findings?",
+    "opts": [
+      "Primary adrenal insufficiency",
+      "SSRI-associated SIADH",
+      "Secondary adrenal insufficiency",
+      "Primary hypothyroidism"
+    ],
+    "ans": 0,
+    "why": "Loss of aldosterone in primary adrenal insufficiency promotes salt loss, orthostasis and hyperkalemia. Elevated ACTH contributes to hyperpigmentation. SIADH can explain low sodium, but typically produces euvolemia without hyperkalemia, while secondary adrenal insufficiency usually preserves aldosterone.",
+    "ref": "Merck Manual Professional, Primary Adrenal Insufficiency (Addison Disease)"
+  },
+  {
+    "id": "gpt-109",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Palpitations before panic",
+    "stem": "A 34-year-old referred for panic attacks reports a sudden regular racing pulse at rest two or three times every day. Fear follows the palpitations, which stop abruptly. The patient is asymptomatic at the visit, with a normal resting ECG and normal thyroid studies. Which test most directly correlates these daily symptoms with heart rhythm?",
+    "opts": [
+      "Repeat resting 12-lead ECG at the next scheduled visit",
+      "Exercise treadmill ECG with symptom monitoring",
+      "Continuous 24-hour ambulatory ECG with a symptom diary",
+      "Transthoracic echocardiography with Doppler imaging"
+    ],
+    "ans": 2,
+    "why": "Daily episodes make a Holter recording with time-stamped symptoms a reasonable way to capture a transient arrhythmia. A normal resting ECG between spells cannot exclude one. Exercise testing is more useful when exertion reliably provokes symptoms.",
+    "ref": "American Family Physician, Palpitations, Evaluation in the Primary Care Setting"
+  },
+  {
+    "id": "gpt-110",
+    "exam": 5,
+    "d": "adv",
+    "topic": "Metabolic emergency during antipsychotic therapy",
+    "stem": "Six weeks after starting olanzapine, a patient arrives at the clinic saying, “I’m having another panic attack.” The PMHNP observes deep, rapid respirations and learns of several days of thirst, frequent urination and new vomiting. Point-of-care glucose is 368 mg/dL. What is the priority?",
+    "opts": [
+      "Obtain fasting glucose and hemoglobin A1c the next morning.",
+      "Arrange emergency assessment for ketoacidosis and volume depletion.",
+      "Arrange a same-day outpatient visit to change the antipsychotic.",
+      "Observe for improvement with paced breathing and oral fluids."
+    ],
+    "ans": 1,
+    "why": "Polyuria, vomiting and deep rapid breathing with marked hyperglycemia raise concern for diabetic ketoacidosis. Olanzapine has been associated with severe hyperglycemia, including ketoacidosis. Urgent assessment of ketones, electrolytes and acid-base status takes priority over confirming chronic diabetes with an A1c.",
+    "ref": "CDC, Diabetic Ketoacidosis · FDA prescribing information, olanzapine, Metabolic Changes"
+  },
+  {
+    "id": "gpt-111",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Liver injury versus synthetic function",
+    "stem": "A patient with chronic liver disease has lower AST and ALT values than at the last visit. The patient takes no anticoagulant. Which pair of trends most directly raises concern that hepatic protein synthesis has worsened despite the falling aminotransferases?",
+    "opts": [
+      "Rising alkaline phosphatase and rising GGT",
+      "Rising direct bilirubin and falling AST",
+      "Falling albumin and rising INR",
+      "Falling platelet count and rising MCV"
+    ],
+    "ans": 2,
+    "why": "Albumin and many clotting factors are synthesized in the liver. Falling albumin with a rising INR can indicate impaired synthesis, although nutrition and vitamin K status also matter. AST and ALT reflect injury, while alkaline phosphatase and GGT are more informative about cholestasis.",
+    "ref": "Merck Manual Professional, Laboratory Tests of the Liver and Gallbladder"
+  },
+  {
+    "id": "gpt-112",
+    "exam": 5,
+    "d": "dx",
+    "topic": "New mania after medical treatment",
+    "stem": "A 48-year-old with an asthma exacerbation develops expansive mood, grandiose plans, pressured speech and markedly reduced need for sleep four days after starting high-dose prednisone. Attention and orientation remain intact. A prior episode occurred only during another steroid course and resolved after it ended. Which working diagnosis fits best?",
+    "opts": [
+      "Bipolar I disorder, current episode manic",
+      "Delirium due to a medication",
+      "Bipolar and related disorder due to asthma",
+      "Medication-induced bipolar and related disorder"
+    ],
+    "ans": 3,
+    "why": "The reproducible association with systemic corticosteroid exposure strongly supports a medication-induced manic syndrome. Preserved attention argues against delirium, and independent episodes would strengthen the case for primary bipolar disorder. Assess safety and coordinate steroid management with the medical prescriber.",
+    "ref": "DSM-5-TR, Substance/Medication-Induced Bipolar and Related Disorder · MHRA, Corticosteroids and Early Psychiatric Side Effects"
+  },
+  {
+    "id": "gpt-113",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Rapidly evolving first-episode psychosis",
+    "stem": "A previously healthy 20-year-old develops paranoia and disorganized speech over 10 days. Before receiving any antipsychotic, the patient becomes intermittently mute, develops repetitive lip and tongue movements, has a seizure and shows wide fluctuations in heart rate. During emergency evaluation, which disorder deserves particular consideration?",
+    "opts": [
+      "Anti-NMDA receptor encephalitis",
+      "Brief psychotic disorder with catatonia",
+      "Neuroleptic malignant syndrome",
+      "Temporal lobe epilepsy with postictal psychosis"
+    ],
+    "ans": 0,
+    "why": "Rapid progression from psychiatric symptoms to speech reduction, dyskinesias, seizures and autonomic instability is characteristic of anti-NMDA receptor encephalitis. The psychosis began before the seizure, which weakens a postictal explanation. The neurologic findings warrant urgent medical workup even when the presentation initially appears psychiatric.",
+    "ref": "CMAJ, A Young Adult With First-Episode Psychosis, PMC9987224"
+  },
+  {
+    "id": "gpt-114",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Hypercalcemia during lithium maintenance",
+    "stem": "A patient taking maintenance lithium reports fatigue, constipation and slowed thinking. The trough lithium level is 0.7 mEq/L, kidney function and TSH are normal, and repeat albumin-adjusted calcium is 11.1 mg/dL. Which test best distinguishes a parathyroid-mediated cause of the hypercalcemia from other causes?",
+    "opts": [
+      "Intact PTH with concurrent calcium",
+      "Serum 25-hydroxyvitamin D alone",
+      "Repeat 12-hour trough lithium level",
+      "Twenty-four-hour urinary calcium alone"
+    ],
+    "ans": 0,
+    "why": "Elevated calcium should suppress parathyroid hormone. An elevated or inappropriately normal PTH suggests a PTH-mediated cause, which can occur during lithium therapy even with a therapeutic trough. Urinary calcium may help later in the differential, but it does not answer the initial question as directly.",
+    "ref": "Lithium Induced Hypercalcemia, An Expert Opinion and Management Algorithm · Endotext, Approach to Hypercalcemia"
+  },
+  {
+    "id": "gpt-115",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Unilateral tinnitus and social withdrawal",
+    "stem": "A 51-year-old referred for social withdrawal reports avoiding groups because conversation has become difficult to follow. There is gradually progressive left-sided hearing loss, persistent left tinnitus and mild imbalance without discrete attacks of vertigo. Otoscopy is normal, and audiometry confirms asymmetric sensorineural loss. Which condition should the PMHNP specifically ask the referral team to exclude?",
+    "opts": [
+      "Age-related hearing loss",
+      "Ménière disease",
+      "Vestibular schwannoma",
+      "Cerumen impaction"
+    ],
+    "ans": 2,
+    "why": "A vestibular schwannoma can produce slowly progressive unilateral sensorineural hearing loss, tinnitus and imbalance. Ménière disease more often involves episodic vertigo and fluctuating hearing, while age-related loss is typically bilateral. Hearing impairment can masquerade as disengagement.",
+    "ref": "NIDCD, Vestibular Schwannoma (Acoustic Neuroma) and Neurofibromatosis"
+  },
+  {
+    "id": "gpt-116",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Interpreting alkaline phosphatase during puberty",
+    "stem": "A 14-year-old boy has an isolated alkaline phosphatase of 310 U/L on screening. The patient portal flags results above the adult upper limit of 130 U/L. This laboratory lists 116–468 U/L for boys his age. Growth velocity has increased, examination is normal, and GGT and bilirubin are normal. What is the best interpretation?",
+    "opts": [
+      "The result suggests early cholestasis despite a normal GGT.",
+      "The value fits increased bone formation during normal growth.",
+      "The result suggests impaired hepatic protein synthesis.",
+      "The value indicates bone disease because it exceeds twice the adult limit."
+    ],
+    "ans": 1,
+    "why": "Use the assay’s age- and sex-specific reference interval. Osteoblast activity during growth can raise alkaline phosphatase well above adult values, and this result is within the stated pediatric range. A concurrent GGT elevation would increase concern for a hepatobiliary source.",
+    "ref": "Mayo Clinic Laboratories, Alkaline Phosphatase, Serum · MedlinePlus, GGT Test"
+  },
+  {
+    "id": "gpt-117",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Delirium with a positive urine culture",
+    "stem": "An 81-year-old with mild dementia develops fluctuating inattention after starting diphenhydramine for sleep. A urine culture obtained because of confusion grows E. coli. There is no dysuria, new frequency, flank pain, fever or hemodynamic instability. Which approach is most consistent with current guidance?",
+    "opts": [
+      "Treat cystitis because the culture identifies a single urinary pathogen.",
+      "Repeat the culture and treat if the same organism grows a second time.",
+      "Use the presence of pyuria to decide whether antibiotics are indicated.",
+      "Evaluate other causes of delirium, review medications and observe closely."
+    ],
+    "ans": 3,
+    "why": "Bacteriuria alone does not establish a symptomatic urinary infection in an older adult with delirium. IDSA recommends looking for other causes and monitoring closely in this setting, including reviewing the new anticholinergic exposure. Pyuria can accompany asymptomatic bacteriuria and does not settle the diagnosis.",
+    "ref": "IDSA, 2019 Guideline for Asymptomatic Bacteriuria, section V"
+  },
+  {
+    "id": "gpt-118",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Sleep-disordered breathing and inattention",
+    "stem": "An 8-year-old is fidgety at school and often falls asleep on the ride home. A parent reports nightly snoring, repeated pauses followed by gasps and restless sleep. Tonsils are enlarged. Which study is most appropriate to establish whether sleep-disordered breathing is contributing?",
+    "opts": [
+      "Home sleep apnea testing with a portable recorder",
+      "Daytime multiple sleep latency testing",
+      "Two weeks of wrist actigraphy",
+      "Attended overnight polysomnography"
+    ],
+    "ans": 3,
+    "why": "Pediatric obstructive sleep apnea can present with hyperactivity or inattention. In-laboratory polysomnography evaluates airflow, respiratory effort, oxygenation and sleep stages. Home apnea testing used for selected adults is not recommended for diagnosing obstructive sleep apnea in children.",
+    "ref": "American Family Physician, Common Sleep Disorders in Children · AASM position paper on pediatric home sleep apnea testing"
+  },
+  {
+    "id": "gpt-119",
+    "exam": 5,
+    "d": "adv",
+    "topic": "Acute ocular symptoms after topiramate",
+    "stem": "Nine days after starting topiramate for migraine prevention, a patient reports new pain in both eyes, redness and rapidly blurred distance vision. The patient has a history of panic attacks and asks if the symptoms can wait. Which response is safest?",
+    "opts": [
+      "Seek emergency eye evaluation now and coordinate rapid discontinuation of topiramate.",
+      "Arrange a refraction within the week and continue the current dose until then.",
+      "Return to the previous dose and reassess visual acuity by phone tomorrow.",
+      "Use the prescribed migraine rescue plan and reassess when the headache subsides."
+    ],
+    "ans": 0,
+    "why": "Acute myopia with secondary angle-closure glaucoma can occur early in topiramate treatment and threaten vision. Emergency evaluation and discontinuation as rapidly as medically appropriate are indicated. A routine refraction would delay care for a potentially reversible cause of permanent visual loss.",
+    "ref": "FDA prescribing information, topiramate, Acute Myopia and Secondary Angle Closure Glaucoma"
+  },
+  {
+    "id": "gpt-120",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Postpartum pituitary dysfunction",
+    "stem": "Three months after a delivery complicated by massive hemorrhage and hypotension, a patient is referred for depression, profound fatigue and cold intolerance. Milk production never began. Free T4 is low, TSH is 1.2 mIU/L and sodium is 130 mEq/L. Which condition best explains this combination?",
+    "opts": [
+      "Primary hypothyroidism from postpartum thyroiditis",
+      "Postpartum hypopituitarism from ischemic injury",
+      "Major depression with peripartum onset",
+      "Isolated autoimmune primary adrenal insufficiency"
+    ],
+    "ans": 1,
+    "why": "Severe obstetric hemorrhage followed by failure of lactation suggests Sheehan syndrome. A normal-range TSH is inappropriately low for the depressed free T4, pointing to central hypothyroidism. Primary hypothyroidism usually raises TSH. Promptly assess adrenal function as well, because cortisol deficiency needs attention before thyroid replacement.",
+    "ref": "StatPearls, Sheehan Syndrome · Endocrine Society, Hormone Replacement in Hypopituitarism"
+  },
+  {
+    "id": "gpt-121",
+    "exam": 5,
+    "d": "sci",
+    "topic": "Energy deficiency and bone health",
+    "stem": "A 19-year-old distance runner with a BMI of 21 has increased training without increasing food intake. Menses stopped seven months ago, and a second bone stress injury has occurred. Pregnancy testing, prolactin and TSH are normal. Which mechanism best connects the menstrual and skeletal findings?",
+    "opts": [
+      "Accelerated hypothalamic GnRH pulsatility with increased androgen production",
+      "Premature ovarian follicle depletion with increased pituitary FSH secretion",
+      "Suppressed hypothalamic GnRH pulsatility with reduced estrogen exposure",
+      "Excess pituitary prolactin secretion with reduced gonadotropin release"
+    ],
+    "ans": 2,
+    "why": "An energy deficit can suppress pulsatile GnRH release and reduce ovarian estrogen production even at a normal BMI. Energy deficiency and hypoestrogenism both compromise bone health. Primary ovarian insufficiency can also lower estrogen, but would typically feature elevated FSH and is less consistent with the training history.",
+    "ref": "Female Athlete Triad Coalition Consensus Statement, 2025 update · Endocrine Society, Functional Hypothalamic Amenorrhea"
+  },
+  {
+    "id": "gpt-122",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Hypercapnia and mental status change",
+    "stem": "A patient with COPD is brought to the emergency department for new confusion and drowsiness. Arterial blood gas results show pH 7.26, PaCO₂ 68 mm Hg and bicarbonate 30 mEq/L. Which primary disturbance should guide the immediate medical assessment?",
+    "opts": [
+      "Metabolic acidosis with compensatory hyperventilation",
+      "Respiratory acidosis from inadequate ventilation",
+      "Respiratory alkalosis from anxiety-driven overbreathing",
+      "Metabolic alkalosis with compensatory hypoventilation"
+    ],
+    "ans": 1,
+    "why": "The low pH establishes acidemia, and the elevated PaCO₂ points to inadequate ventilation as the primary problem. Bicarbonate is elevated in the compensatory direction. Panic-related hyperventilation lowers PaCO₂, while substantial CO₂ retention can cause confusion and somnolence and requires urgent attention.",
+    "ref": "Merck Manual Professional, Respiratory Acidosis"
+  },
+  {
+    "id": "gpt-123",
+    "exam": 5,
+    "d": "adv",
+    "topic": "Screening for systemic disease in a psychiatric visit",
+    "stem": "A young adult referred for low energy and poor concentration has a recurrent photosensitive rash across the cheeks, painful swollen finger joints and new ankle swelling. The PMHNP arranges prompt medical evaluation for possible systemic lupus erythematosus. Which finding most directly raises concern for renal involvement?",
+    "opts": [
+      "Protein and red blood cells in the urine",
+      "A positive serum antinuclear antibody test",
+      "An elevated erythrocyte sedimentation rate",
+      "A reduced peripheral white blood cell count"
+    ],
+    "ans": 0,
+    "why": "Proteinuria and hematuria can signal glomerular injury in lupus nephritis and warrant assessment of kidney function and urine protein loss. A positive ANA can support evaluation for lupus, but it does not localize disease to the kidneys. The combination of edema and abnormal urine findings increases concern.",
+    "ref": "NIDDK, Lupus and Kidney Disease (Lupus Nephritis)"
+  },
+  {
+    "id": "gpt-124",
+    "exam": 5,
+    "d": "dx",
+    "topic": "Skeletal muscle as a source of AST",
+    "stem": "An outpatient’s AST is 148 U/L and ALT is 54 U/L after an unusually intense resistance workout. The patient has diffuse muscle soreness, normal bilirubin and normal GGT. Before attributing the AST elevation to alcohol or medication-related liver injury, which test would best assess a muscle source?",
+    "opts": [
+      "Serum alkaline phosphatase",
+      "Serum carbohydrate-deficient transferrin",
+      "Serum creatine kinase",
+      "Prothrombin time and INR"
+    ],
+    "ans": 2,
+    "why": "Skeletal muscle contains AST, and strenuous exercise can raise AST along with creatine kinase. An elevated CK would support muscle injury and prompt assessment of its severity. An AST-to-ALT ratio alone cannot establish alcohol exposure, and INR assesses hepatic synthesis rather than muscle injury.",
+    "ref": "Beware the Muscle, Exercise-Induced Aminotransferase Elevation · AAST consensus on rhabdomyolysis"
+  },
+  {
+    "id": "gpt-125",
+    "exam": 5,
+    "d": "sci",
+    "topic": "Renal clearance and drug accumulation",
+    "stem": "An older adult taking the same gabapentin dose for months develops somnolence and ataxia during acute kidney injury. Estimated creatinine clearance has fallen from 76 to 24 mL/min. Liver tests and albumin are unchanged. Which pharmacokinetic change most likely contributed?",
+    "opts": [
+      "Reduced hepatic conversion of gabapentin to inactive metabolites",
+      "Increased unbound gabapentin from loss of albumin binding",
+      "Increased formation of an active gabapentin metabolite",
+      "Prolonged elimination of unchanged gabapentin"
+    ],
+    "ans": 3,
+    "why": "Gabapentin is excreted unchanged by the kidneys, so a fall in renal clearance prolongs its half-life and can increase exposure. Sedation and ataxia warrant prompt clinical and dose review, especially during acute kidney injury. Gabapentin undergoes little metabolism and has minimal protein binding.",
+    "ref": "FDA prescribing information, gabapentin, Renal Dosing and Clinical Pharmacology"
+  },
+  {
+    "id": "gpt-126",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Measuring the patient experience",
+    "stem": "After a community mental health clinic changes its intake process, the PMHNP wants to know how often new patients felt listened to and understood what would happen next. Which method most directly measures both aspects across the clinic?",
+    "opts": [
+      "Audit the percentage of intake notes with a completed education checklist.",
+      "Interview members of the clinic’s family advisory group about the new process.",
+      "Survey a representative sample of recent patients about specific intake experiences.",
+      "Compare the number of formal complaints before and after the change."
+    ],
+    "ans": 2,
+    "why": "Patients can report directly whether staff listened and explained next steps. Specific experience questions give more actionable information than a single global satisfaction rating. A completed checklist shows what was recorded and cannot establish what the patient understood.",
+    "ref": "CMS, Consumer Assessment of Healthcare Providers and Systems (CAHPS)"
+  },
+  {
+    "id": "gpt-127",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Setting a measurable improvement aim",
+    "stem": "Only 38% of new referrals at a rural psychiatry clinic complete an intake within 14 days. The clinic wants to improve timely access. Which proposed aim best meets the Model for Improvement criteria?",
+    "opts": [
+      "Raise 14-day intake completion for new referrals from 38% to 65% by June 30.",
+      "Implement a centralized referral queue for all new referrals by June 30.",
+      "Review 65% of delayed intake records with the scheduling team by June 30.",
+      "Increase access for new referrals by adding two intake sessions each week."
+    ],
+    "ans": 0,
+    "why": "An improvement aim identifies the affected population, the desired change, its magnitude and a deadline. The 14-day completion rate measures whether patients actually complete an intake on time. Opening slots or installing a queue describes a possible change, and auditing records describes a learning activity.",
+    "ref": "IHI, Model for Improvement, Setting Aims"
+  },
+  {
+    "id": "gpt-128",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Detecting unintended consequences",
+    "stem": "A psychiatric clinic reserves one appointment per clinician each day for urgent referrals. The median wait for urgent visits falls by half. Which balancing measure best tests whether the new policy has reduced access for established patients?",
+    "opts": [
+      "Percentage of urgent appointment slots that are filled",
+      "Median wait from an urgent referral to its first visit",
+      "Percentage of clinicians reserving the required daily slot",
+      "Days to the next available routine follow-up appointment"
+    ],
+    "ans": 3,
+    "why": "A balancing measure checks whether improving one part of care has created a problem elsewhere. Longer routine waits could reveal that urgent capacity displaced follow-up visits. Urgent wait time captures the intended benefit, and reserving slots measures implementation.",
+    "ref": "IHI, Model for Improvement, Establishing Measures"
+  },
+  {
+    "id": "gpt-129",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Mapping potential causes",
+    "stem": "Referrals to psychotherapy are frequently incomplete. Intake staff, therapists and patients suggest possible causes involving form design, language access, training and unclear responsibilities. Before collecting counts, the team wants to group these hypotheses visually around the problem. Which tool best fits?",
+    "opts": [
+      "Cause-and-effect diagram",
+      "Pareto chart",
+      "Process flowchart",
+      "Statistical control chart"
+    ],
+    "ans": 0,
+    "why": "A cause-and-effect or fishbone diagram organizes possible contributors into categories for investigation. A Pareto chart requires data to rank categories by frequency or impact. Brainstorming a possible cause does not establish that it caused the delays.",
+    "ref": "IHI, QI Essentials Toolkit, Cause and Effect Diagram"
+  },
+  {
+    "id": "gpt-130",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Defining a quality measure denominator",
+    "stem": "A clinic measures completed outreach within 48 hours of discharge. The written definition excludes transfers to another inpatient facility. Of 120 discharges, 20 were transfers. Among the remaining patients, 75 completed outreach, 15 did not answer and 10 had no documented attempt. What rate should the PMHNP report?",
+    "opts": [
+      "62.5%",
+      "75%",
+      "83.3%",
+      "90%"
+    ],
+    "ans": 1,
+    "why": "The 20 transfers are excluded, leaving 100 eligible discharges. Only 75 completed contacts enter the numerator. Dividing by the 90 attempted contacts would hide the patients the team never tried to reach, while using all 120 would ignore the stated exclusion.",
+    "ref": "CMS Measures Management System, Denominator Exclusions · IHI, Establishing Measures"
+  },
+  {
+    "id": "gpt-131",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Reading a run chart",
+    "stem": "A clinic freezes a baseline median of 12 days on its run chart. After a change, the next six weekly waits are 10, 8, 11, 9, 10 and 7 days. Using the six-point shift rule, what is the best interpretation?",
+    "opts": [
+      "A decreasing trend is present because the last value is lowest.",
+      "The pattern is random because some waits increased week to week.",
+      "The intervention has been established as the cause of improvement.",
+      "A downward shift suggests a change worth investigating."
+    ],
+    "ans": 3,
+    "why": "All six values are below the baseline median, meeting the stated rule for a shift. A decreasing trend would require successive declines, and these values fluctuate. A signal of change warrants investigation of the intervention and other events that occurred at the same time.",
+    "ref": "How to Measure and Interpret Quality Improvement Data, PMC4858492"
+  },
+  {
+    "id": "gpt-132",
+    "exam": 6,
+    "d": "eth",
+    "topic": "Safety reports and actual harm",
+    "stem": "After a clinic simplifies its voluntary reporting form and begins giving feedback to staff, the number of medication near-miss reports doubles. Visit volume is unchanged. Which interpretation should the PMHNP present to leadership?",
+    "opts": [
+      "Near misses have become twice as frequent because visit volume was stable.",
+      "Medication injuries have declined because more errors were caught early.",
+      "Reporting may have improved, so compare with independent measures of harm.",
+      "The report count now estimates the incidence of all medication errors."
+    ],
+    "ans": 2,
+    "why": "Voluntary reports depend on recognition and willingness to report. More reports can reflect improved reporting, more events or both. Stable visit volume cannot correct for changes in reporting, so pair the reports with information such as structured chart review.",
+    "ref": "AHRQ PSNet, Reporting Patient Safety Events"
+  },
+  {
+    "id": "gpt-133",
+    "exam": 6,
+    "d": "eth",
+    "topic": "Equity in improvement data",
+    "stem": "A clinic’s overall telepsychiatry completion rate rises from 68% to 82% after a platform change. Patient advocates report more difficulty joining visits for people who need interpreters. Which analysis best tests whether the access gap widened?",
+    "opts": [
+      "Compare the number of interpreters booked each month before and after the change.",
+      "Compare pre- and post-change completion rates by interpreter need using all scheduled visits.",
+      "Compare postvisit satisfaction scores among patients who connected to the platform.",
+      "Compare the clinic’s overall completion rate with the regional telehealth benchmark."
+    ],
+    "ans": 1,
+    "why": "Stratifying the same measure before and after the change shows whether the difference between groups widened. The denominator must include unsuccessful visits in each group. A survey of completed visits omits the very patients who may have been unable to connect.",
+    "ref": "IHI, Model for Improvement, Establishing Measures"
+  },
+  {
+    "id": "gpt-134",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Using the Act step of PDSA",
+    "stem": "A clinic tests a new check-in script with one clinician. The team has compared results with its prediction and found that patients better understand the visit plan, but a repeated question adds five minutes. Which decision best represents the Act step?",
+    "opts": [
+      "Calculate the difference between the observed and predicted visit times.",
+      "Remove the redundant question and prepare a second small test.",
+      "Record which patients needed an interpreter during the completed test.",
+      "Introduce the unchanged script at every site on the next business day."
+    ],
+    "ans": 1,
+    "why": "Act uses the findings to decide whether to adopt, adapt or abandon a change. The benefit and the added time support adapting the script and testing it again. Comparing results with predictions belongs to Study, and immediate spread would leave the identified problem unresolved.",
+    "ref": "IHI, Model for Improvement, Testing Changes"
+  },
+  {
+    "id": "gpt-135",
+    "exam": 6,
+    "d": "adv",
+    "topic": "HEDIS follow-up after hospitalization",
+    "stem": "A health plan reviews its HEDIS Follow-Up After Hospitalization for Mental Illness measure. Which data pair should the PMHNP request to assess the two standard follow-up intervals?",
+    "opts": [
+      "Eligible discharges with outpatient appointments booked within 7 and 30 days",
+      "Unique patients with qualifying follow-up within 14 and 30 days",
+      "Eligible discharges without psychiatric readmission within 7 and 30 days",
+      "Eligible discharges with qualifying follow-up within 7 and 30 days"
+    ],
+    "ans": 3,
+    "why": "The measure reports the percentage of eligible discharges with qualifying follow-up within 7 days and within 30 days after discharge. Scheduling a visit alone does not establish that a qualifying encounter occurred. Readmission is a separate outcome.",
+    "ref": "NCQA, HEDIS Follow-Up After Hospitalization for Mental Illness (FUH)"
+  },
+  {
+    "id": "gpt-136",
+    "exam": 6,
+    "d": "eth",
+    "topic": "Local quality improvement and research",
+    "stem": "A clinic implements an established screening recommendation using routine care data to improve its own completion rate. No experimental comparison is planned. The team may write about its experience. Which interpretation best follows federal human-subjects guidance?",
+    "opts": [
+      "The local purpose supports QI, and plans to publish alone do not settle research status.",
+      "The plan to publish makes the activity research as soon as data collection starts.",
+      "The use of routine records makes an activity QI regardless of its intended purpose.",
+      "The absence of randomization makes any project a nonresearch activity."
+    ],
+    "ans": 0,
+    "why": "The stated purpose is to improve local delivery of an established practice. Whether a project is designed to contribute to generalizable knowledge matters more than intent to publish or use of randomization. QI and research can overlap, so follow local review procedures when classification is uncertain.",
+    "ref": "HHS Office for Human Research Protections, Quality Improvement Activities FAQs"
+  },
+  {
+    "id": "gpt-137",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Prioritizing frequent causes of missed care",
+    "stem": "Staff classify 160 delayed long-acting injection visits by the main reason for each delay. They want to see the reasons in descending order and the cumulative share explained by the most frequent categories. Which display best answers the question?",
+    "opts": [
+      "Run chart",
+      "Scatter diagram",
+      "Pareto chart",
+      "Cause-and-effect diagram"
+    ],
+    "ans": 2,
+    "why": "A Pareto chart orders categories by frequency or impact and can show the cumulative percentage. A fishbone diagram helps generate hypotheses about causes without ranking observed counts. Frequency is useful here because the team asked about volume, although rare problems can still carry high risk.",
+    "ref": "IHI, QI Essentials Toolkit, Pareto Chart"
+  },
+  {
+    "id": "gpt-138",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Assessing structural capacity",
+    "stem": "A county wants to compare the infrastructure that clinics have available to support care for patients with limited English proficiency. In Donabedian’s model, which indicator measures structure?",
+    "opts": [
+      "Proportion of eligible visits in which a qualified interpreter participated",
+      "Proportion of patients who understood the medication plan after a visit",
+      "Proportion of patients who completed treatment in their preferred language",
+      "Proportion of clinics with on-demand qualified interpreter services"
+    ],
+    "ans": 3,
+    "why": "Structure describes resources and capacity available for care. Having access to an interpreter service measures capacity, while actual use at eligible encounters measures process. Understanding a medication plan reflects a patient-level result.",
+    "ref": "AHRQ, Types of Health Care Quality Measures"
+  },
+  {
+    "id": "gpt-139",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Distinguishing outcomes from care processes",
+    "stem": "A clinic introduces measurement-based depression care. The team wants to learn whether patients’ symptoms are improving, even when clinicians already follow the new protocol closely. Which measure best addresses that aim?",
+    "opts": [
+      "Percentage of patients with a 50% or greater PHQ-9 decrease at 12 weeks",
+      "Percentage of visits with a PHQ-9 documented before the clinician enters",
+      "Percentage of elevated scores that prompt a documented treatment review",
+      "Percentage of clinicians trained to interpret a change in PHQ-9 score"
+    ],
+    "ans": 0,
+    "why": "A change in symptom burden is a patient outcome. Completing the scale or acting on an elevated score measures a step in care, while training reflects capacity. Track missing follow-up scores as well, since patients who return may differ from those lost to follow-up.",
+    "ref": "IHI, Model for Improvement, Establishing Measures · AHRQ, Types of Health Care Quality Measures"
+  },
+  {
+    "id": "gpt-140",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Interpreting a control chart signal",
+    "stem": "On a stable control chart of weekly medication reconciliation delays, one week falls above the upper control limit after months of values near the center line. The service target is lower than the center line. What should the team do first?",
+    "opts": [
+      "Recalculate the limits immediately to include the high observation.",
+      "Verify the data and investigate what differed during that week.",
+      "Treat every week above the service target as a special cause.",
+      "Replace the current workflow across all units based on that observation."
+    ],
+    "ans": 1,
+    "why": "A point outside a control limit signals possible special-cause variation. Check data quality and events specific to that week before changing the entire system. A performance target describes what the clinic wants, while control limits describe how the process has been behaving.",
+    "ref": "NHS, A Guide to Creating and Interpreting Run and Control Charts"
+  },
+  {
+    "id": "gpt-141",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Finding delays between teams",
+    "stem": "A clinic and a community pharmacy disagree about when a prescription clarification becomes the other team’s responsibility. The written policy differs from daily practice. Which first step would best reveal where requests wait or return for rework?",
+    "opts": [
+      "Graph monthly turnaround times against the clinic’s target for responses.",
+      "Rank the most frequent medication classes involved in delayed requests.",
+      "Trace actual requests with both teams and map every handoff and decision.",
+      "Interview each supervisor separately about the intended policy."
+    ],
+    "ans": 2,
+    "why": "A current-state flowchart makes the actual sequence of work, handoffs, decisions and loops visible. Including people who do the work helps reveal differences between policy and practice. A time series can show whether delays changed without identifying where they occurred.",
+    "ref": "IHI, QI Essentials Toolkit, Flowchart"
+  },
+  {
+    "id": "gpt-142",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Who gets heard in a survey",
+    "stem": "A clinic sends its service survey only through a patient portal. Half the patients have never activated an account, particularly those with unstable housing. Response among account holders is high. Which change best addresses the main threat to representativeness?",
+    "opts": [
+      "Send more portal reminders to account holders who have not yet responded.",
+      "Increase the sample size by inviting portal users at a second clinic.",
+      "Collect twice as many months of responses using the existing portal survey.",
+      "Sample from the full patient roster and offer several accessible response methods."
+    ],
+    "ans": 3,
+    "why": "People outside the invitation list have no chance to respond, creating coverage bias. Sampling all eligible patients and offering accessible modes addresses that gap, though nonresponse can still occur. Extra reminders may improve response among current users while leaving everyone else out.",
+    "ref": "AHRQ, Recommended Data Collection Procedures for CAHPS Surveys · CAHPS administration modes, PMC6505419"
+  },
+  {
+    "id": "gpt-143",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Comparing clinics fairly",
+    "stem": "Two clinics use the same patient experience instrument, collection method and reporting period. The clinics serve populations that differ substantially in age and self-rated health, both associated with survey scores. Before ranking clinics against a network benchmark, what should the PMHNP request?",
+    "opts": [
+      "Scores using the survey’s recommended case-mix adjustment",
+      "Raw counts of the most favorable ratings from each clinic",
+      "The unadjusted average after pooling both clinics’ responses",
+      "Rankings limited to the clinic with the higher response rate"
+    ],
+    "ans": 0,
+    "why": "Recommended case-mix adjustment can improve comparisons when respondent characteristics systematically influence ratings. Raw counts also depend on clinic size, while pooling conceals differences between clinics. Review subgroup results separately to look for disparities that averages can miss.",
+    "ref": "AHRQ, Instructions for Analyzing Data From CAHPS Surveys"
+  },
+  {
+    "id": "gpt-144",
+    "exam": 6,
+    "d": "eth",
+    "topic": "The Quintuple Aim",
+    "stem": "A behavioral health network tracks population outcomes, patient experience, per-person cost and clinician well-being. Which additional indicator most directly addresses the remaining dimension of the Quintuple Aim?",
+    "opts": [
+      "Network-wide rate of emergency visits for depression",
+      "Average patient rating of communication with the care team",
+      "Difference in timely treatment access between language groups",
+      "Annual turnover among psychiatric nurses and social workers"
+    ],
+    "ans": 2,
+    "why": "The fifth dimension is advancing health equity. Comparing access across language groups can uncover a disparity that a network average hides and direct further investigation of barriers. Staff turnover is relevant to workforce well-being, already represented in this dashboard.",
+    "ref": "IHI, Quintuple Aim"
+  },
+  {
+    "id": "gpt-145",
+    "exam": 6,
+    "d": "adv",
+    "topic": "Testing a change before spreading it",
+    "stem": "A medication follow-up reminder works well for one clinician on weekday mornings. The evening service uses different staffing and receives more calls from family caregivers. Which next step best tests whether the change can work under those conditions?",
+    "opts": [
+      "Extend the morning pilot until its result reaches statistical significance.",
+      "Predict evening results and run a small test with evening staff and patients.",
+      "Make the morning protocol mandatory for all shifts and check results annually.",
+      "Ask the morning team to estimate evening feasibility without changing the pilot."
+    ],
+    "ans": 1,
+    "why": "A successful initial test supports another PDSA cycle under different conditions. Evening staff can identify workflow problems and measure the effect before wider implementation. More morning observations can improve precision about mornings but cannot demonstrate fit on the evening shift.",
+    "ref": "IHI, Model for Improvement, Testing Changes"
+  },
+  {
+    "id": "gpt-146",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Starting treatment for severe irritability in autism",
+    "stem": "An 8-year-old who weighs 28 kg and has autism spectrum disorder continues to have prolonged tantrums with self-injury despite a behavioral plan. Medical triggers have been addressed, a safety plan is in place and the family agrees to add medication. There are no interacting medications. Which order pairs an FDA-approved treatment for the target symptom with its labeled starting dose?",
+    "opts": [
+      "Risperidone 1 mg by mouth daily",
+      "Aripiprazole 2 mg by mouth daily",
+      "Aripiprazole 10 mg by mouth daily",
+      "Quetiapine 25 mg by mouth nightly"
+    ],
+    "ans": 1,
+    "why": "Aripiprazole starts at 2 mg daily for irritability associated with autism in patients ages 6–17. Risperidone is also approved, but at 28 kg its labeled starting dose is 0.5 mg daily, and 1 mg is a later target. Track self-injury, weight, metabolic parameters and movement symptoms while continuing behavioral support.",
+    "ref": "FDA prescribing information, Abilify §2.4 and risperidone §2.3"
+  },
+  {
+    "id": "gpt-147",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Adding an SSRI for childhood OCD",
+    "stem": "A 10-year-old continues to miss school because of contamination rituals despite a well-delivered course of exposure and response prevention. The family agrees to continue therapy and add an SSRI. Bipolar screening is negative. Which prescription follows the labeled sertraline starting dose and minimum interval between increases for this age?",
+    "opts": [
+      "Sertraline 25 mg daily, allowing three days between increases",
+      "Sertraline 50 mg daily, allowing three days between increases",
+      "Sertraline 50 mg daily, allowing at least one week between increases",
+      "Sertraline 25 mg daily, allowing at least one week between increases"
+    ],
+    "ans": 3,
+    "why": "For OCD, sertraline starts at 25 mg daily at ages 6–12 and 50 mg daily at ages 13–17. Dose increases should be at least a week apart and depend on response and tolerability. Arrange close monitoring for activation, worsening mood and suicidal thoughts during initiation and dose changes.",
+    "ref": "FDA prescribing information, Zoloft §§2.1 and 5.1"
+  },
+  {
+    "id": "gpt-148",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Mania during antidepressant monotherapy",
+    "stem": "A 32-year-old admitted for mania is taking sertraline alone. Records confirm a previous manic episode before any antidepressant exposure. Medical and substance-related causes have been assessed. The patient previously responded well to risperidone and has normal kidney and liver function. Which initial medication plan is most appropriate?",
+    "opts": [
+      "Discontinue sertraline and start oral risperidone 2 mg daily.",
+      "Continue sertraline and add oral risperidone 2 mg daily.",
+      "Discontinue sertraline and start lamotrigine 25 mg daily alone.",
+      "Continue sertraline and add bedtime trazodone 50 mg for sleep."
+    ],
+    "ans": 0,
+    "why": "Acute mania calls for discontinuing the antidepressant and starting an effective antimanic treatment. Risperidone is a first-line option, and 2 mg is within its labeled adult starting range. Lamotrigine can have a maintenance role but is ineffective for controlling acute mania.",
+    "ref": "CANMAT/ISBD bipolar disorder guidelines, 2023 evidence update · FDA prescribing information, risperidone §2.2"
+  },
+  {
+    "id": "gpt-149",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Restarting clozapine safely",
+    "stem": "A patient who was taking clozapine 300 mg nightly missed five consecutive days because of a delivery problem. The PMHNP confirms the last dose, reviews the current ANC and finds no contraindication to restarting. Which first-day order best reduces the risk of severe orthostatic hypotension or syncope?",
+    "opts": [
+      "Restart at 150 mg once that evening.",
+      "Restart at 75 mg once that evening.",
+      "Restart at 12.5 mg once or twice that day.",
+      "Restart at 300 mg divided across that day."
+    ],
+    "ans": 2,
+    "why": "After an interruption this long, restart clozapine at 12.5 mg once or twice daily and monitor tolerability during retitration. Tolerance to cardiovascular effects can be lost quickly. Using a fraction of the former dose can apply after a shorter lapse, but even a quarter of this patient’s dose is too high after five days.",
+    "ref": "FDA prescribing information, clozapine, Restarting Treatment After Interrupting Dosing"
+  },
+  {
+    "id": "gpt-150",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Atomoxetine with a strong CYP2D6 inhibitor",
+    "stem": "A 13-year-old weighing 50 kg takes fluoxetine for OCD and needs a nonstimulant for ADHD. The family and PMHNP choose atomoxetine. If the initial dose is tolerated but symptoms persist, which plan accounts for the interaction with fluoxetine?",
+    "opts": [
+      "Start 25 mg daily and consider 60 mg daily after three days.",
+      "Start 40 mg daily and consider 80 mg daily after three days.",
+      "Start 40 mg daily and consider 80 mg daily after four weeks.",
+      "Start 25 mg daily and consider 60 mg daily after four weeks."
+    ],
+    "ans": 3,
+    "why": "Fluoxetine strongly inhibits CYP2D6, increasing atomoxetine exposure. At 50 kg the initial 0.5 mg/kg dose is 25 mg daily. If symptoms persist after four weeks and tolerability is good, the 1.2 mg/kg target is 60 mg daily. The usual three-day minimum for increasing the dose does not apply with this inhibitor.",
+    "ref": "FDA prescribing information, atomoxetine, Dosing in Specific Populations"
+  },
+  {
+    "id": "gpt-151",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Resuming lamotrigine after an interruption",
+    "stem": "A euthymic adult with bipolar I disorder stopped taking maintenance lamotrigine 200 mg daily three weeks ago while traveling. There was no rash. Kidney and liver function are normal, and the patient takes no valproate or drugs that alter lamotrigine clearance. How should the PMHNP restart treatment?",
+    "opts": [
+      "Give 25 mg every other day for two weeks, then increase to 25 mg daily.",
+      "Give 25 mg daily for two weeks, then follow the initial titration schedule.",
+      "Give 100 mg daily for one week, then return to 200 mg daily.",
+      "Give 200 mg daily now because the patient tolerated it previously."
+    ],
+    "ans": 1,
+    "why": "Three weeks exceeds five usual lamotrigine half-lives in this setting, so the initial titration applies again to reduce serious rash risk. Without valproate or relevant inducers, the adult bipolar schedule begins at 25 mg daily for two weeks. Every-other-day initiation is used with valproate.",
+    "ref": "FDA prescribing information, Lamictal, Restarting Therapy and Bipolar Disorder Dosage"
+  },
+  {
+    "id": "gpt-152",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Switching to a long-acting risperidone formulation",
+    "stem": "An adult with schizophrenia responds to oral risperidone but often forgets doses. After discussing long-acting options, the patient chooses Risperdal Consta 25 mg intramuscularly every two weeks. How should the PMHNP manage oral antipsychotic coverage when the first injection is given?",
+    "opts": [
+      "Stop oral coverage on the day of the first injection.",
+      "Continue oral coverage until the second injection at two weeks.",
+      "Continue oral coverage for three weeks, then discontinue it.",
+      "Continue oral coverage for six weeks, then discontinue it."
+    ],
+    "ans": 2,
+    "why": "Risperdal Consta has a lag before the main release of medication. The oral antipsychotic continues for three weeks after the first injection, extending beyond the second injection. Other injectable formulations have different initiation schedules, so verify the exact product.",
+    "ref": "FDA prescribing information, Risperdal Consta, Dosage and Administration"
+  },
+  {
+    "id": "gpt-153",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Starting extended-release naltrexone",
+    "stem": "An adult requesting injectable naltrexone for alcohol use disorder has stopped drinking and completed alcohol withdrawal management. The patient also reports physical dependence on short-acting oxycodone and last used it three days ago. There is no current need for opioid analgesia. What should the PMHNP do about the first injection?",
+    "opts": [
+      "Defer it, review opioid treatment options and verify an adequate opioid-free interval.",
+      "Give it today if the patient reports no current symptoms of opioid withdrawal.",
+      "Give an oral treatment dose of naltrexone now and inject tomorrow if tolerated.",
+      "Give it today if the liver panel and a single urine opioid screen are normal."
+    ],
+    "ans": 0,
+    "why": "An opioid antagonist can precipitate severe withdrawal even when prescribed for alcohol use disorder. The label recommends at least 7–10 opioid-free days after dependence on short-acting opioids, with clinical reassessment before dosing. A reassuring history of symptoms or a single negative urine result cannot establish readiness.",
+    "ref": "FDA prescribing information, Vivitrol, Prevention of Precipitated Opioid Withdrawal"
+  },
+  {
+    "id": "gpt-154",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Antidepressant selection in advanced kidney disease",
+    "stem": "A 45-year-old with major depression and painful diabetic neuropathy has stable chronic kidney disease. GFR and calculated creatinine clearance are both approximately 22 mL/min. Liver function is normal. Which proposed initial prescription follows U.S. renal dosing guidance?",
+    "opts": [
+      "Duloxetine 30 mg once daily",
+      "Duloxetine 60 mg once daily",
+      "Desvenlafaxine 50 mg once daily",
+      "Sertraline 50 mg once daily"
+    ],
+    "ans": 3,
+    "why": "Sertraline has a labeled adult depression starting dose of 50 mg daily and requires no renal adjustment. Duloxetine is attractive for neuropathic pain, but its label advises avoiding use at a GFR below 30 mL/min. At this creatinine clearance, desvenlafaxine is limited to 25 mg daily or 50 mg every other day.",
+    "ref": "FDA prescribing information, Zoloft, duloxetine and desvenlafaxine, Renal Impairment"
+  },
+  {
+    "id": "gpt-155",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Optimizing medication for bulimia nervosa",
+    "stem": "An adult with bulimia nervosa continues to binge and purge despite eating disorder–focused CBT. Medical status and electrolytes are stable. Fluoxetine 20 mg each morning has improved mood and is well tolerated, but binge and purge frequency is unchanged. Which medication plan targets the eating disorder most directly?",
+    "opts": [
+      "Continue fluoxetine at 20 mg because the mood symptoms improved.",
+      "Switch to lisdexamfetamine 30 mg daily to target the binge episodes.",
+      "Titrate fluoxetine toward 60 mg daily while continuing CBT.",
+      "Switch to bupropion XL 150 mg daily to limit weight-related effects."
+    ],
+    "ans": 2,
+    "why": "The recommended fluoxetine dose for adult bulimia nervosa is 60 mg daily as tolerated. A dose that improves depression may be inadequate for bingeing and purging. Lisdexamfetamine is approved for adult moderate to severe binge-eating disorder, and bupropion is contraindicated with current or prior bulimia because of seizure risk.",
+    "ref": "APA, Practice Guideline for the Treatment of Patients With Eating Disorders · FDA prescribing information, fluoxetine, Vyvanse and Wellbutrin XL"
+  },
+  {
+    "id": "gpt-156",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Changing methylphenidate formulations",
+    "stem": "An 11-year-old with ADHD responds well to immediate-release methylphenidate 5 mg at breakfast, lunch and midafternoon. The family wants to eliminate school dosing. Which morning dose matches the labeled conversion to Concerta for the current regimen?",
+    "opts": [
+      "Concerta 18 mg",
+      "Concerta 27 mg",
+      "Concerta 36 mg",
+      "Concerta 54 mg"
+    ],
+    "ans": 0,
+    "why": "The Concerta conversion table maps 5 mg of immediate-release methylphenidate two or three times daily to 18 mg each morning. The 36 mg starting conversion corresponds to 10 mg per immediate-release dose. Verify the specific extended-release product and reassess duration of benefit, appetite, growth and vital signs.",
+    "ref": "FDA prescribing information, Concerta, Recommended Dose Conversion"
+  },
+  {
+    "id": "gpt-157",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Pharmacotherapy for core PTSD symptoms",
+    "stem": "An adult with PTSD has intrusive memories, avoidance, hypervigilance and recurrent nightmares. After discussing trauma-focused therapy, the patient prefers to start with medication targeting the full syndrome. Which initial prescription pairs a VA/DoD-recommended treatment for overall PTSD with its U.S. labeled starting dose?",
+    "opts": [
+      "Prazosin 1 mg at bedtime",
+      "Sertraline 25 mg daily",
+      "Clonazepam 0.5 mg twice daily",
+      "Sertraline 100 mg daily"
+    ],
+    "ans": 1,
+    "why": "Sertraline is recommended for overall PTSD symptoms and starts at 25 mg daily for this indication. Prazosin has a narrower role for PTSD-associated nightmares. The VA/DoD guideline recommends against benzodiazepines for PTSD.",
+    "ref": "VA/DoD PTSD Clinical Practice Guideline, 2023 · FDA prescribing information, Zoloft §2.1"
+  },
+  {
+    "id": "gpt-158",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Initiating varenicline",
+    "stem": "An adult with tobacco use disorder chooses varenicline after counseling and sets a quit date one week away. Renal function is normal. Which schedule follows the standard first-week titration before the usual maintenance dose?",
+    "opts": [
+      "0.5 mg daily on days 1–7, then 0.5 mg twice daily starting day 8",
+      "0.5 mg daily on days 1–3, then 0.5 mg twice daily on days 4–7",
+      "0.5 mg twice daily on days 1–3, then 1 mg twice daily on days 4–7",
+      "1 mg daily on days 1–3, then 1 mg twice daily on days 4–7"
+    ],
+    "ans": 1,
+    "why": "The standard schedule is 0.5 mg once daily for three days, then 0.5 mg twice daily for four days, then 1 mg twice daily beginning on day 8. Taking 0.5 mg twice daily from day 1 skips the initial titration. Lower doses may be appropriate for intolerance or significant renal impairment.",
+    "ref": "FDA prescribing information, varenicline, Usual Dosage for Adults"
+  },
+  {
+    "id": "gpt-159",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Continuity of depression treatment during lactation",
+    "stem": "A patient with recurrent severe depression remained well on fluoxetine throughout pregnancy after other agents failed. The patient wants to breastfeed a healthy term infant who is feeding and gaining weight normally. After reviewing risks and preferences, which plan best preserves the established response?",
+    "opts": [
+      "Continue fluoxetine and coordinate monitoring of infant feeding, behavior and weight.",
+      "Switch to sertraline now because its concentration in breast milk is usually lower.",
+      "Reduce fluoxetine by half throughout lactation and reassess after weaning.",
+      "Stop fluoxetine and resume the previous dose if depressive symptoms return."
+    ],
+    "ans": 0,
+    "why": "Prior response, illness severity and exposure during pregnancy favor continuing the effective medication with infant monitoring. Sertraline is often considered for a new start in lactation, but switching a stable patient solely for lower milk transfer risks relapse. Coordinate follow-up with the infant’s clinician.",
+    "ref": "NIH LactMed, Fluoxetine, Summary of Use During Lactation"
+  },
+  {
+    "id": "gpt-160",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Changing antipsychotics for metabolic risk",
+    "stem": "An adult with stable schizophrenia has gained 13 kg on olanzapine despite structured lifestyle treatment. Non-HDL cholesterol and fasting triglycerides have risen. After discussing relapse risk and alternatives, the patient requests a switch to an oral antipsychotic with lower metabolic liability. Which strategy has direct trial support?",
+    "opts": [
+      "Add aripiprazole indefinitely while keeping the full dose of olanzapine.",
+      "Change to clozapine with gradual titration and blood count monitoring.",
+      "Cross-titrate to aripiprazole with close symptom and metabolic follow-up.",
+      "Replace oral olanzapine with a long-acting injection of olanzapine."
+    ],
+    "ans": 2,
+    "why": "In the CAMP trial, a monitored switch to aripiprazole improved metabolic measures including non-HDL cholesterol. More patients discontinued assigned treatment in the switch group, making follow-up for efficacy and tolerability important. A different formulation of olanzapine retains the same metabolic liability.",
+    "ref": "Stroup et al., Comparison of Antipsychotics for Metabolic Problems (CAMP), PMID 21768610"
+  },
+  {
+    "id": "gpt-161",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Planning a course of zuranolone",
+    "stem": "A patient with postpartum depression has chosen zuranolone after appropriate assessment. Kidney and liver function are normal and there are no interacting drugs. The patient plans to take each dose at 8 p.m. with dinner and usually drives at 6 a.m. Which plan follows the labeled regimen and addresses driving safety?",
+    "opts": [
+      "Take 50 mg with a fat-containing evening meal for 14 days and drive if fully alert at 6 a.m.",
+      "Take 50 mg on an empty stomach at 8 p.m. for 14 days and arrange a ride at 6 a.m.",
+      "Take 30 mg with dinner for 14 days to allow driving ten hours after a lower dose.",
+      "Take 50 mg with a fat-containing evening meal for 14 days and arrange a ride at 6 a.m."
+    ],
+    "ans": 3,
+    "why": "The standard course is 50 mg each evening with fat-containing food for 14 days. Patients must avoid driving for at least 12 hours after every dose, even if they feel alert. A 6 a.m. drive is only ten hours after an 8 p.m. dose, and reducing the dose does not remove the restriction.",
+    "ref": "FDA prescribing information, Zurzuvae, Boxed Warning and Dosage and Administration"
+  },
+  {
+    "id": "gpt-162",
+    "exam": 2,
+    "d": "psy",
+    "topic": "Object constancy",
+    "stem": "After an argument, a patient says, “My partner is away this week. I’m still angry about what happened, but I can remember how much she cares about me. I don’t need her to call every hour to feel close to her.” In object relations theory, which capacity does this illustrate?",
+    "opts": [
+      "Object permanence",
+      "Splitting",
+      "Object constancy",
+      "Projective identification"
+    ],
+    "ans": 2,
+    "why": "Object constancy allows a person to maintain a stable emotional connection to someone through absence or frustration. Object permanence is the cognitive understanding that someone or something still exists out of sight. Holding affection and anger together also contrasts with splitting, in which the person is seen as all good or all bad.",
+    "ref": "APA Dictionary of Psychology, Object Constancy, Object Permanence and Splitting"
   }
 ]);

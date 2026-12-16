@@ -54,5 +54,9 @@ const EXAMS=[
   {id:10, title:"Mini Exam 10: DSM-5-TR Criteria (Select All)", from:["claude",6], q:[]},
   {id:11, title:"Mini Exam 11: Group Therapy & Yalom", from:["claude",7], q:[]},
   {id:12, title:"Mini Exam 12: Safety Prioritization", from:["chatgpt",3], q:[]},
+  {id:13, title:"Mini Exam 13: Neuroscience", from:["chatgpt",4], q:[]},
+  {id:14, title:"Mini Exam 14: Medical Knowledge & Lab Interpretation", from:["chatgpt",5], q:[]},
+  {id:15, title:"Mini Exam 15: Quality Improvement", from:["chatgpt",6], q:[]},
+  {id:16, title:"Mini Exam 16: Medication Starts & Changes", from:["chatgpt",7], q:[]},
 ];
 function examIds(e){return e.q.length?e.q:e.from?BANK.filter(q=>q.by===e.from[0]&&q.exam===e.from[1]).map(q=>q.id):[]}
