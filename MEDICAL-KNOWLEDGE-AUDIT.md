@@ -1,8 +1,8 @@
 # PMHNP-BC medical knowledge audit
 
-**December 16, 2026** · Reviewed 293 questions across 12 exams at `83cef7d` · Follow-up bank of 370 questions across 16 exams
+**December 16, 2026** · Reviewed 293 questions across 12 exams at `83cef7d` · Follow-up bank of 377 questions across 16 exams
 
-**The biggest gap was interpreting several findings together.** The original questions gave good practice with medication toxicity, abnormal values and psychiatric emergencies. Fewer required the learner to weigh two explanations for the same symptom or decide which test could distinguish them. [Mini Exam 14](index.html) adds 20 such cases. Mini Exam 16 adds 16 prescribing decisions.
+**The biggest gap was interpreting several findings together.** The original questions gave good practice with medication toxicity, abnormal values and psychiatric emergencies. Fewer required the learner to weigh two explanations for the same symptom or decide which test could distinguish them. [Mini Exam 14](index.html) adds 20 such cases. Mini Exam 16 now has 20 medication cases and three short drug identification questions.
 
 ## What the blueprint supports
 
@@ -40,12 +40,21 @@ The original bank already asks which medication treats severe irritability in au
 
 In Mini Exam 16, look for the detail that changes the order. Examples include time off medication (`gpt-149`, `gpt-151`), a strong enzyme inhibitor (`gpt-150`), the exact product being prescribed (`gpt-152`, `gpt-156`), recent opioid exposure (`gpt-153`), lactation and previous response ([LactMed](https://www.ncbi.nlm.nih.gov/books/NBK501186/), `gpt-159`), and the tradeoffs of an antipsychotic switch ([CAMP trial](https://pubmed.ncbi.nlm.nih.gov/21768610/), `gpt-160`).
 
-## Three teaching points to clarify in the original bank
+### Long-acting injectable antipsychotics
+
+| Where to practice | Decision | Source |
+|---|---|---|
+| Exam 6, Q27 | Decide when a patient can leave after observation. | [Zyprexa Relprevv prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=11544cba-64a9-49cb-8d74-da228053b252) |
+| Exam 16, Q7 and Q19 | Choose oral coverage for two different products. | [Risperdal Consta](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bb34ee82-d2c2-43b8-ba21-2825c0954691) and [Abilify Maintena](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee49f3b1-1650-47ff-9fb1-ea53fe0b92b6) |
+| Exam 16, Q17 | Weigh patient preference and adherence when discussing a switch. | [APA schizophrenia guideline, statement 10](https://psychiatryonline.org/doi/10.1176/appi.ajp.2020.177901) |
+| Exam 16, Q18 and Q20 | Adjust initiation for renal function and restart after a missed maintenance injection. | [Invega Sustenna prescribing information](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1af14e42-951d-414d-8564-5d5fce138554) |
+
+## Three clinical distinctions clarified in the revision
 
 | Original item | Review note |
 |---|---|
-| Exam 1, Q18 · `cl-018` | Promptly correct symptomatic hypoglycemia and give thiamine promptly when indicated. A forced sequence can mislead. See the [earlier audit](NEUROSCIENCE-AUDIT.md#three-items-to-review-before-reusing) and [ASAM recommendation V.7](https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf). |
-| Exam 7, Q3 · `cl-063` | The mild neutropenia monitoring schedule is relevant. Also confirm an initial ANC below 1,500/µL with a repeat within 24 hours in the population described. See the [Clozaril label, Table 1](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019758s106lbl.pdf). |
-| Exam 7, Q6 · `cl-066` | Clarify the distinction between one high QTc with reversible contributors and persistent prolongation. The [citalopram label](https://www.accessdata.fda.gov/drugsatfda_docs/label/2023/215428s002lbl.pdf#page=5) calls for discontinuation if QTc remains above 500 ms. |
+| Exam 1, Q18 · `cl-018` | A normal glucose level now isolates recognition of Wernicke encephalopathy. The explanation covers [concurrent treatment if glucose is low](https://www.asam.org/docs/default-source/quality-science/the_asam_clinical_practice_guideline_on_alcohol-1.pdf). |
+| Exam 7, Q3 · `cl-063` | The case now confirms the initial low ANC within 24 hours before asking about ongoing monitoring. See the [Clozaril label, Table 1](https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/019758s106lbl.pdf). |
+| Exam 7, Q6 · `cl-066` | Repeat ECGs establish persistent prolongation after treatment of reversible contributors. The [citalopram label](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=bef27fa1-7876-4ce3-834c-a4855aec66c9) calls for discontinuation if QTc remains above 500 ms. |
 
-The original questions and keys remain unchanged. Coverage is still uneven, particularly for independent skin findings, eye and ear disorders, and infant assessment. Use the question sets for targeted practice. A single example in a system cannot establish mastery or predict a score.
+Coverage is still uneven, particularly for independent skin findings, eye and ear disorders, and infant assessment. Use the question sets for targeted practice. A single example in a system cannot establish mastery or predict a score.

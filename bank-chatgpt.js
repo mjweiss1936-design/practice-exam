@@ -360,16 +360,16 @@ addQuestions("chatgpt", [
     "exam": 1,
     "d": "adv",
     "topic": "Recovery after a first episode of psychosis",
-    "stem": "A 20-year-old receiving coordinated specialty care after a first episode of psychosis wants to resume college. Symptoms are stable, but the student worries about managing a course load and talking with instructors. Which service most directly addresses this recovery goal?",
+    "stem": "After a first episode of psychosis, a student wants to return to college this term. Symptoms are stable, but the student is worried about concentration and asks for help negotiating a reduced load and talking to instructors. Which coordinated specialty care referral best matches the student's immediate goal?",
     "opts": [
-      "Family psychoeducation about early warning signs",
-      "Cognitive remediation to improve working memory",
-      "Peer support focused on adjustment to the diagnosis",
-      "Supported education with a college transition plan"
+      "Cognitive remediation to practice sustained attention and working memory",
+      "Individual therapy to address anxiety about discussing the illness",
+      "Peer support to rehearse conversations about returning to campus",
+      "Supported education to coordinate a return plan with the student"
     ],
     "ans": 3,
-    "why": "Supported education helps the student pursue a chosen academic goal through practical steps such as planning a manageable schedule and communicating with instructors. Cognitive remediation can help a specific cognitive deficit, but the student is requesting help with school participation. Functional recovery is a treatment goal in its own right.",
-    "ref": "NIMH, Understanding Psychosis, Coordinated Specialty Care"
+    "why": "Supported education addresses participation in school and can help the student plan a workable schedule and request accommodations. Cognitive remediation might improve attention, but it does not directly address the immediate need to negotiate a return. The student’s goal determines which service to prioritize.",
+    "ref": "NIMH, Recovery After an Initial Schizophrenia Episode (RAISE), Coordinated Specialty Care"
   },
   {
     "id": "gpt-027",
@@ -553,15 +553,15 @@ addQuestions("chatgpt", [
     "exam": 2,
     "d": "eth",
     "topic": "Effective communication and informed consent",
-    "stem": "A Deaf adult whose primary language is American Sign Language requests an interpreter to discuss treatment risks and alternatives. Written exchanges at the last visit led to misunderstandings. The patient’s hearing partner offers to interpret, but the patient prefers a professional. What should the clinic arrange under the ADA?",
+    "stem": "A Deaf adult uses American Sign Language. During consent for a medication with serious risks, prior exchanges in writing led to misunderstandings. A hearing partner offers to interpret. The patient requests a qualified interpreter and does not want the partner to interpret. What should the clinic arrange?",
     "opts": [
-      "A qualified sign language interpreter at no charge to the patient",
-      "Interpretation by the partner after obtaining a confidentiality pledge",
-      "A written consent form supplemented by the clinician’s handwritten answers",
-      "A certified interpreter whose fee is added to the patient’s copayment"
+      "Provide a qualified interpreter at clinic expense for the consent discussion.",
+      "Use the partner after documenting the partner’s willingness to interpret.",
+      "Use written information with the partner available to clarify unfamiliar terms.",
+      "Arrange a qualified interpreter and bill the patient only for interpreter time."
     ],
     "ans": 0,
-    "why": "The clinic must provide effective communication, and a qualified interpreter fits this complex discussion when writing has already proved inadequate. The partner’s willingness does not substitute for the patient’s request or establish interpreting skills. The clinic cannot pass the cost of a required communication aid to the patient.",
+    "why": "The clinic is responsible for effective communication during a complex consent discussion and cannot pass the cost of necessary aids to the patient. A willing companion alone does not satisfy the exception for an adult chosen by the patient. Here the patient declined that option, and writing has already failed.",
     "ref": "US Department of Justice, ADA Requirements, Effective Communication"
   },
   {
@@ -617,15 +617,15 @@ addQuestions("chatgpt", [
     "exam": 2,
     "d": "adv",
     "topic": "Teach-back after a dosing change",
-    "stem": "A patient correctly repeats the phrase “one tablet twice a day” after a medication change. When asked to fill a sample pill organizer, the patient puts both tablets in the morning compartment. Which response best completes the teach-back process?",
+    "stem": "A patient accurately repeats a new instruction to take one tablet twice daily, then places both tablets in the morning compartment of a pill organizer. Which response best completes teach-back at this visit?",
     "opts": [
-      "“Please read the prescription label aloud once more before we finish.”",
-      "“Would you agree to have a family member fill the organizer each week?”",
-      "“I’ll write ‘twice daily’ in larger letters so you can check it at home.”",
-      "“I’ll explain it another way. Then show me how you’d fill it for tomorrow.”"
+      "“Let’s put the instructions on a morning and evening chart that you can take home.”",
+      "“I’ll fill the first day for you. Can you tell me what the prescription label says?”",
+      "“You read the label correctly. Would it help to have the pharmacy prepare dose packs?”",
+      "“Let’s go over the timing a different way. Show me how you’d set up the next day.”"
     ],
     "ans": 3,
-    "why": "The demonstration reveals a misunderstanding that repeating the label did not detect. Explain the schedule differently, then ask the patient to demonstrate it again. A larger label may improve readability without correcting the patient’s interpretation of the directions.",
+    "why": "A correct verbal response can mask a dosing error. Explain the schedule differently and have the patient demonstrate the task again. A written aid or pharmacy packaging may help, but neither verifies that the patient can apply the instructions today.",
     "ref": "AHRQ Health Literacy Universal Precautions Toolkit, Use the Teach-Back Method"
   },
   {
@@ -681,15 +681,15 @@ addQuestions("chatgpt", [
     "exam": 2,
     "d": "adv",
     "topic": "Verbal de-escalation",
-    "stem": "An alert patient in a crowded crisis center is pacing and shouting, “You keep asking the same questions.” Three staff members are speaking at once. The patient follows simple requests, has made no threats and agrees to talk. What is the best initial adjustment?",
+    "stem": "In a crowded crisis center, a patient paces and says, “I’ve already told you that twice.” A nurse is asking about medication while a second staff member is discussing the wait. The patient follows simple requests and agrees to talk. Which adjustment should the PMHNP make first?",
     "opts": [
-      "Choose one speaker, allow personal space and have others step back.",
-      "Have each clinician explain their role and take turns finishing the interview.",
-      "Move closer to maintain eye contact and repeat the questions more slowly.",
-      "Ask the patient to sit between two staff members before discussing the concern."
+      "Ask one clinician to acknowledge the frustration while the others give the patient space.",
+      "Have the team introduce their roles and then alternate brief questions to avoid repetition.",
+      "Invite the patient to sit with the team so everyone can hear the history at the same time.",
+      "Have a nurse review the history aloud while the PMHNP asks the patient to correct omissions."
     ],
     "ans": 0,
-    "why": "One designated speaker and adequate personal space reduce stimulation and make it easier to engage the patient. Team members can remain available without crowding the interaction. Taking turns still requires the patient to track several people when competing voices are already a trigger.",
+    "why": "One calm speaker and adequate personal space reduce competing demands during agitation. The patient can still engage, so acknowledge the frustration and establish contact first. Dividing the interview among several people may seem efficient, but it keeps the competing voices in place.",
     "ref": "American Association for Emergency Psychiatry, Project BETA, Verbal De-escalation of the Agitated Patient"
   },
   {
@@ -954,15 +954,15 @@ addQuestions("chatgpt", [
     "exam": 2,
     "d": "adv",
     "topic": "Responding to a trauma flashback",
-    "stem": "While recounting an assault at intake, a patient suddenly grips the chair, stares past the PMHNP and says, “I’m back in that room.” The patient can hear and follow brief directions. Which response best helps the patient regain awareness of the present?",
+    "stem": "During an intake, a patient recounting an assault suddenly grips the chair and says, “He’s coming through the door again.” The patient appears distant but can follow short directions. Which response is most appropriate in the next few moments?",
     "opts": [
-      "“Stay with that memory and describe what you notice as the fear begins to settle.”",
-      "“Feel your feet on the floor. Name three things you can see here in my office.”",
-      "“What thought about yourself came up just before you began to feel frightened?”",
-      "“Picture a safe place from your past and describe what it looked like to you.”"
+      "“Slow your breathing and picture a place where you have felt protected in the past.”",
+      "“Feel the chair supporting you. What can you see here in the room with me?”",
+      "“Think about what usually triggers this memory. Did you notice a sound just now?”",
+      "“Let’s pause to put a number on the fear, then decide how much of the story to tell.”"
     ],
     "ans": 1,
-    "why": "Sensory grounding uses immediate physical and visual cues to help the patient distinguish the present from the trauma memory. Continuing a detailed narrative during an unplanned flashback may intensify disorientation. Exploring beliefs can wait until the patient is fully oriented and ready.",
+    "why": "The patient appears to be reliving the event. Directing attention to immediate sensory information helps restore orientation to the present. Imagery can be calming, but it directs attention inward when the first task is to reconnect with the surroundings.",
     "ref": "VA National Center for PTSD, Coping with Traumatic Stress Reactions, Flashbacks"
   },
   {
@@ -1114,15 +1114,15 @@ addQuestions("chatgpt", [
     "exam": 1,
     "d": "eth",
     "topic": "Progress notes after a medication error",
-    "stem": "An inpatient received a duplicate dose of a bedtime medication and reported dizziness. The PMHNP assessed the patient, initiated monitoring and discussed the error with the patient. A nurse filed a safety report. Which information should the PMHNP include in the clinical progress note?",
+    "stem": "After a duplicate medication dose, an inpatient reports dizziness. The PMHNP examines the patient, discusses the error and orders monitoring. A safety report has been filed. The progress note already lists both doses, the symptom and the examination findings. Which entry best completes the clinical note?",
     "opts": [
-      "The assessment and monitoring plan, leaving the duplicate dose in the safety report alone",
-      "The doses and administration times, with the safety report number in place of the assessment",
-      "The doses given, symptoms, examination findings, disclosure, interventions and follow-up plan",
-      "The patient’s symptoms and treatment, with the completed safety report attached to the note"
+      "The case number assigned by risk management and the next scheduled vital signs",
+      "The likely cause of the duplication and a proposal for changing the medication record",
+      "What the patient was told, the monitoring ordered and when reassessment will occur",
+      "The unit’s corrective action plan and the name of the person reviewing the event"
     ],
     "ans": 2,
-    "why": "The progress note should give the next clinician a factual account of what happened, how the patient responded and what care is still needed. The duplicate dose belongs in that account because it explains the dizziness assessment and monitoring plan. The incident report stays in the separate safety reporting system and cannot substitute for clinical documentation.",
+    "why": "The clinical record should let the next clinician reconstruct what happened, how the patient was informed and what care remains necessary. A safety report serves a separate review process. A report number adds no clinical detail, and guesses about why the error happened should stay out of the note.",
     "ref": "AHRQ, Patient and Family Engagement, adverse event documentation · NSO, Incident Reports: A Safety Tool"
   },
   {
@@ -1146,15 +1146,15 @@ addQuestions("chatgpt", [
     "exam": 3,
     "d": "adv",
     "topic": "A medical cause of sudden agitation",
-    "stem": "On a psychiatric unit, a patient with panic disorder suddenly becomes irritable, sweaty and unable to follow a familiar conversation. The patient received rapid-acting insulin, but the breakfast tray was delayed. The patient is awake, breathing normally and seated with a nurse. A glucose meter is at hand. What should the team do first?",
+    "stem": "During morning group a patient with panic disorder reports a racing heart, shakiness and a sense of dread. This time the patient also loses track of simple instructions. The patient is alert and seated, with a regular pulse and normal oxygen saturation. The record shows a premeal insulin dose, but meal intake is undocumented. What should the PMHNP do first?",
     "opts": [
-      "Coach paced breathing and assess whether the symptoms resolve.",
-      "Review the most recent insulin dose against the prescription.",
-      "Ask about the trigger and compare this episode with previous panic attacks.",
-      "Check capillary glucose immediately and treat a low result per protocol."
+      "Use paced breathing and repeat the attention assessment after the anxiety subsides.",
+      "Ask the staff member who delivered breakfast how much of the meal the patient ate.",
+      "Obtain an ECG during the episode to correlate the palpitations with the rhythm.",
+      "Check capillary glucose at the bedside and treat a low reading per protocol."
     ],
     "ans": 3,
-    "why": "Check blood glucose immediately because the patient received insulin without the expected meal. Sweating can accompany panic, but an abrupt change in attention raises concern about inadequate glucose reaching the brain. Reviewing the dose can help prevent another episode once the patient is stable.",
+    "why": "Autonomic symptoms can occur with either panic or hypoglycemia. New difficulty following instructions after premeal insulin raises concern for impaired brain function from low glucose. An immediate bedside measurement is more informative than estimating how much the patient ate and allows prompt treatment.",
     "ref": "American Diabetes Association, Signs, Symptoms, and Treatment for Hypoglycemia"
   },
   {
@@ -1194,15 +1194,15 @@ addQuestions("chatgpt", [
     "exam": 3,
     "d": "adv",
     "topic": "Postpartum triage beyond mood symptoms",
-    "stem": "The PMHNP reviews four messages from patients who gave birth in the past two weeks. Which patient needs an immediate emergency medical referral?",
+    "stem": "Four patients call the perinatal psychiatry clinic within two weeks of delivery. Each has an appointment later today. Which report requires immediate emergency medical evaluation instead of waiting for that visit?",
     "opts": [
-      "A patient who cries most evenings but feels better after rest and family support",
-      "A patient who feels anxious during feeds and asks for help with breastfeeding",
-      "A patient with a positive depression screen who denies self-harm thoughts and has reliable support",
-      "A patient with a severe headache, flashing lights and blood pressure of 164/112 mm Hg"
+      "“I feel panicky during feeds. My blood pressure is 128/80 and the feeling passes within a few minutes.”",
+      "“I’m exhausted and tearful even after sleeping. I can care for the baby and have no thoughts of harm.”",
+      "“My home pressure was 146/92 twice this morning. I feel well and my obstetrician is calling back shortly.”",
+      "“My pressure is 152/98. I took something for a new headache, but it’s still there and I’m seeing spots.”"
     ],
     "ans": 3,
-    "why": "Severe hypertension with headache and visual changes after delivery raises concern for postpartum preeclampsia and risk of seizure or stroke. Arrange emergency medical care even if blood pressure was normal during pregnancy. A positive depression screen also warrants prompt assessment, but the neurologic and blood pressure findings take priority here.",
+    "why": "A persistent new headache and visual symptoms with postpartum hypertension are urgent warning signs, even below the severe blood pressure threshold of 160 systolic or 110 diastolic. A psychiatric history should not delay emergency assessment for possible postpartum preeclampsia. The asymptomatic elevated readings also warrant prompt obstetric follow-up, but the neurologic symptoms change the priority.",
     "ref": "CDC Hear Her, Urgent Maternal Warning Signs · ACOG, Emergent Therapy for Acute-Onset Severe Hypertension"
   },
   {
@@ -1258,15 +1258,15 @@ addQuestions("chatgpt", [
     "exam": 3,
     "d": "adv",
     "topic": "Closing the gap after psychiatric discharge",
-    "stem": "A patient hospitalized for a suicidal crisis is ready for discharge after reassessment and collaborative safety planning. The clinic has offered a two-day follow-up, but the patient has no transportation and missed the last intake for that reason. Which action best reduces the risk of losing contact during this transition?",
+    "stem": "An inpatient recovering from a suicidal crisis has completed a safety plan. An outpatient clinic offers a visit in two days, but the last referral failed because the patient could not get there. A family member who sometimes provides rides works that day. Which discharge plan most directly reduces the risk of another failed transition?",
     "opts": [
-      "Send the discharge summary today and ask the clinic to call if the patient misses intake.",
-      "Resolve the travel barrier with the clinic and plan a call within 24 hours of discharge.",
-      "Provide a list of closer practices and ask the patient to call once an appointment is booked.",
-      "Keep the two-day appointment and review the clinic’s cancellation and rescheduling procedures."
+      "Send the care plan today and ask the clinic to contact the patient after any missed appointment.",
+      "Confirm a workable way to attend with the patient and clinic, then arrange contact within 24 hours.",
+      "Book the two-day visit and ask the patient to call the transportation benefit line after discharge.",
+      "Schedule a next-day check-in and give the patient the intake number for a closer outpatient clinic."
     ],
     "ans": 1,
-    "why": "A direct handoff should result in an appointment the patient can actually attend. Resolve the transportation barrier or confirm a suitable remote visit, then arrange early outreach to check safety and connection to care. Sending records is useful, but waiting for a missed visit leaves a predictable gap during a high-risk period.",
+    "why": "A scheduled visit is useful only if the patient can attend. Confirm transport or an accessible alternative before discharge and arrange early contact to check safety and follow-through. A prompt call alone leaves the access barrier unresolved, while handing over a number leaves the patient to arrange care during a difficult transition.",
     "ref": "National Action Alliance for Suicide Prevention, Best Practices in Care Transitions for Individuals with Suicide Risk"
   },
   {
@@ -1386,7 +1386,7 @@ addQuestions("chatgpt", [
     "exam": 4,
     "d": "sci",
     "topic": "Sleep architecture",
-    "stem": "A sleep study shows brief bursts of waxing and waning 13-Hz activity interspersed with isolated, high-amplitude biphasic waves. Sustained slow-wave activity is absent. How should the technologist score this epoch?",
+    "stem": "A sleep study shows brief bursts of 13-Hz activity that wax and wane, with occasional large biphasic waves. High-amplitude slow waves occupy 12% of this 30-second epoch. There are no rapid eye movements or arousals. Which stage best fits?",
     "opts": [
       "N1 sleep",
       "N2 sleep",
@@ -1394,7 +1394,7 @@ addQuestions("chatgpt", [
       "REM sleep"
     ],
     "ans": 1,
-    "why": "Sleep spindles and K-complexes are characteristic of N2 sleep. A large isolated K-complex can resemble a slow wave, but N3 requires sufficient slow-wave activity across the epoch. REM sleep is associated with low muscle tone and a different EEG pattern.",
+    "why": "Sleep spindles and K-complexes support N2 sleep. N3 requires qualifying slow waves during at least 20% of the epoch. The presence of some slow waves does not meet that threshold.",
     "ref": "StatPearls, Sleep Study"
   },
   {
@@ -1450,16 +1450,16 @@ addQuestions("chatgpt", [
     "exam": 4,
     "d": "sci",
     "topic": "Brainstem transmitter systems",
-    "stem": "When explaining the widespread effects of a serotonin reuptake inhibitor, the PMHNP describes a small group of brainstem neurons that sends serotonergic projections throughout the forebrain. Where are these cell bodies concentrated?",
+    "stem": "A PMHNP compares the brainstem projections affected by a serotonin reuptake inhibitor with those affected by a norepinephrine reuptake inhibitor. Which pair correctly identifies the principal forebrain sources of serotonin and norepinephrine, in that order?",
     "opts": [
-      "Locus coeruleus",
-      "Ventral tegmental area",
-      "Nucleus basalis of Meynert",
-      "Dorsal and median raphe nuclei"
+      "Locus coeruleus and dorsal raphe",
+      "Ventral tegmental area and locus coeruleus",
+      "Dorsal raphe and substantia nigra",
+      "Raphe nuclei and locus coeruleus"
     ],
     "ans": 3,
-    "why": "The dorsal and median raphe supply much of the forebrain’s serotonergic input. The locus coeruleus is also in the brainstem and projects widely, but its principal transmitter is norepinephrine. The ventral tegmental area is a major source of dopamine.",
-    "ref": "StatPearls, Neuroanatomy, Nucleus Raphe"
+    "why": "The dorsal and median raphe supply much of the forebrain’s serotonin. The locus coeruleus supplies much of its norepinephrine. Reversing them gives two plausible structures but assigns the transmitters incorrectly.",
+    "ref": "StatPearls, Neuroanatomy, Nucleus Raphe and Physiology, Noradrenergic Synapse"
   },
   {
     "id": "gpt-097",
@@ -1594,23 +1594,23 @@ addQuestions("chatgpt", [
     "exam": 4,
     "d": "sci",
     "topic": "Circadian entrainment",
-    "stem": "An adolescent sleeps well from 3 a.m. to 11 a.m. but cannot fall asleep at the desired hour. When discussing timed light exposure, the PMHNP explains that retinal input resets a central clock that influences melatonin release. Where is that clock located?",
+    "stem": "A night-shift worker asks why light exposure can change the timing of melatonin secretion even with normal pineal function. Which sequence best describes the order of the major structures involved, with intermediate relays omitted?",
     "opts": [
-      "Pineal gland of the epithalamus",
-      "Ventrolateral preoptic nucleus of the hypothalamus",
-      "Suprachiasmatic nucleus of the hypothalamus",
-      "Reticular nucleus of the thalamus"
+      "Retina → pineal gland → suprachiasmatic nucleus",
+      "Retina → lateral geniculate nucleus → pineal gland",
+      "Retina → suprachiasmatic nucleus → pineal gland",
+      "Retina → ventrolateral preoptic nucleus → pineal gland"
     ],
     "ans": 2,
-    "why": "The suprachiasmatic nucleus receives information about light from the retina and synchronizes circadian rhythms. The pineal gland secretes melatonin under downstream control of this clock. The ventrolateral preoptic area helps promote sleep, a different function from setting circadian phase.",
-    "ref": "NIGMS, Circadian Rhythms"
+    "why": "Light information travels from the retina to the suprachiasmatic nucleus, the hypothalamic circadian clock. This clock influences pineal melatonin release through a multisynaptic pathway. The ventrolateral preoptic area promotes sleep but is not the main retinal clock relay.",
+    "ref": "NINDS, Brain Basics, Understanding Sleep · Endotext, Physiology of the Pineal Gland and Melatonin"
   },
   {
     "id": "gpt-106",
     "exam": 5,
     "d": "dx",
     "topic": "Alcohol exposure and routine laboratory findings",
-    "stem": "A 52-year-old reports drinking heavily most evenings for several years. AST is 96 U/L and ALT is 45 U/L. Hemoglobin, vitamin B12 and folate are normal. Which additional pair of results shows two changes associated with sustained heavy drinking?",
+    "stem": "A patient reports heavy alcohol use over several years. AST is 96 U/L and ALT is 45 U/L. Hemoglobin, vitamin B12 and folate are normal. Which pair of additional findings would show two abnormalities associated with this exposure?",
     "opts": [
       "MCV 74 fL and fasting triglycerides 95 mg/dL",
       "MCV 74 fL and fasting triglycerides 265 mg/dL",
@@ -1618,7 +1618,7 @@ addQuestions("chatgpt", [
       "MCV 105 fL and fasting triglycerides 265 mg/dL"
     ],
     "ans": 3,
-    "why": "Alcohol can cause macrocytosis even without anemia or folate deficiency, and heavy intake can raise triglycerides. An MCV of 105 fL is high, while fasting triglycerides of 95 mg/dL are normal. This combination supports further assessment of alcohol use, and neither result establishes an alcohol use disorder.",
+    "why": "An MCV of 105 fL and fasting triglycerides of 265 mg/dL are both elevated. Heavy drinking can cause macrocytosis without anemia or folate deficiency and can raise triglycerides. An MCV of 74 fL indicates microcytosis, and 95 mg/dL is a normal fasting triglyceride level. Neither finding establishes alcohol use disorder.",
     "ref": "Ballard, The Hematological Complications of Alcoholism · NHLBI, High Blood Triglycerides"
   },
   {
@@ -1658,15 +1658,15 @@ addQuestions("chatgpt", [
     "exam": 5,
     "d": "dx",
     "topic": "Palpitations before panic",
-    "stem": "A 34-year-old referred for panic attacks reports a sudden regular racing pulse at rest two or three times every day. Fear follows the palpitations, which stop abruptly. The patient is asymptomatic at the visit, with a normal resting ECG and normal thyroid studies. Which test most directly correlates these daily symptoms with heart rhythm?",
+    "stem": "A 34-year-old referred for panic attacks describes a regular racing pulse at rest that begins before any fear and stops abruptly. Spells last 10 minutes and occur two or three times a month. A resting ECG and thyroid studies are normal. The patient can activate a recorder during symptoms. Which test is most likely to capture the rhythm during a typical spell?",
     "opts": [
-      "Repeat resting 12-lead ECG at the next scheduled visit",
-      "Exercise treadmill ECG with symptom monitoring",
-      "Continuous 24-hour ambulatory ECG with a symptom diary",
-      "Transthoracic echocardiography with Doppler imaging"
+      "Continuous 24-hour Holter recording with a symptom diary",
+      "Exercise stress testing with continuous ECG monitoring",
+      "A 30-day ambulatory event monitor with symptom activation",
+      "A repeat resting 12-lead ECG at a visit in two weeks"
     ],
     "ans": 2,
-    "why": "Daily episodes make a Holter recording with time-stamped symptoms a reasonable way to capture a transient arrhythmia. A normal resting ECG between spells cannot exclude one. Exercise testing is more useful when exertion reliably provokes symptoms.",
+    "why": "The recording window should match symptom frequency. A month-long monitor offers a better chance of recording intermittent symptoms than a single day of continuous monitoring. A Holter is more useful for daily symptoms, and exercise testing is a better match for exertional spells.",
     "ref": "American Family Physician, Palpitations, Evaluation in the Primary Care Setting"
   },
   {
@@ -1738,15 +1738,15 @@ addQuestions("chatgpt", [
     "exam": 5,
     "d": "dx",
     "topic": "Hypercalcemia during lithium maintenance",
-    "stem": "A patient taking maintenance lithium reports fatigue, constipation and slowed thinking. The trough lithium level is 0.7 mEq/L, kidney function and TSH are normal, and repeat albumin-adjusted calcium is 11.1 mg/dL. Which test best distinguishes a parathyroid-mediated cause of the hypercalcemia from other causes?",
+    "stem": "An adult on lithium has fatigue and constipation. Two albumin-adjusted calcium results are 11.1 and 11.2 mg/dL (reference 8.6–10.2). Intact PTH measured with the second sample is 54 pg/mL (reference 15–65). The lithium trough is 0.7 mEq/L and renal function is normal. Which interpretation should guide follow-up?",
     "opts": [
-      "Intact PTH with concurrent calcium",
-      "Serum 25-hydroxyvitamin D alone",
-      "Repeat 12-hour trough lithium level",
-      "Twenty-four-hour urinary calcium alone"
+      "PTH is inappropriately unsuppressed at this calcium level, warranting evaluation for a PTH-mediated cause.",
+      "PTH is within the laboratory range, making a PTH-independent source of excess calcium more likely.",
+      "The therapeutic lithium concentration makes an effect of lithium on calcium regulation unlikely.",
+      "The combination is typical of secondary hyperparathyroidism from reduced renal clearance of phosphate."
     ],
     "ans": 0,
-    "why": "Elevated calcium should suppress parathyroid hormone. An elevated or inappropriately normal PTH suggests a PTH-mediated cause, which can occur during lithium therapy even with a therapeutic trough. Urinary calcium may help later in the differential, but it does not answer the initial question as directly.",
+    "why": "Elevated calcium should suppress PTH, so even a value within its reference interval can be abnormal in context. Lithium can alter calcium sensing at therapeutic concentrations. The pattern warrants medical evaluation for PTH-mediated hypercalcemia and does not by itself identify lithium as the cause.",
     "ref": "Lithium Induced Hypercalcemia, An Expert Opinion and Management Algorithm · Endotext, Approach to Hypercalcemia"
   },
   {
@@ -1770,15 +1770,15 @@ addQuestions("chatgpt", [
     "exam": 5,
     "d": "dx",
     "topic": "Interpreting alkaline phosphatase during puberty",
-    "stem": "A 14-year-old boy has an isolated alkaline phosphatase of 310 U/L on screening. The patient portal flags results above the adult upper limit of 130 U/L. This laboratory lists 116–468 U/L for boys his age. Growth velocity has increased, examination is normal, and GGT and bilirubin are normal. What is the best interpretation?",
+    "stem": "A healthy 14-year-old boy has grown 9 cm over the past year. Before medication initiation, an outside laboratory flags an isolated alkaline phosphatase of 310 U/L using an adult upper limit of 130 U/L. Bilirubin, AST, ALT, GGT, calcium and phosphate are normal. Which step is most useful before deciding that the result is abnormal?",
     "opts": [
-      "The result suggests early cholestasis despite a normal GGT.",
-      "The value fits increased bone formation during normal growth.",
-      "The result suggests impaired hepatic protein synthesis.",
-      "The value indicates bone disease because it exceeds twice the adult limit."
+      "Order alkaline phosphatase isoenzymes to distinguish bone from liver activity.",
+      "Check the laboratory’s reference interval for a boy of his age and stage of growth.",
+      "Repeat a fasting liver panel to determine whether the adult cutoff is still exceeded.",
+      "Obtain a 25-hydroxyvitamin D level to investigate an occult mineralization disorder."
     ],
     "ans": 1,
-    "why": "Use the assay’s age- and sex-specific reference interval. Osteoblast activity during growth can raise alkaline phosphatase well above adult values, and this result is within the stated pediatric range. A concurrent GGT elevation would increase concern for a hepatobiliary source.",
+    "why": "Bone formation during the pubertal growth spurt can raise alkaline phosphatase well above the adult range. For example, Mayo Clinic Laboratories lists 116–468 U/L for boys ages 13 to under 15, though the reporting laboratory’s own interval should be used. Normal GGT lowers concern for a hepatobiliary source. Fractionation can help when an elevation is confirmed and its source remains uncertain.",
     "ref": "Mayo Clinic Laboratories, Alkaline Phosphatase, Serum · MedlinePlus, GGT Test"
   },
   {
@@ -1882,16 +1882,16 @@ addQuestions("chatgpt", [
     "exam": 5,
     "d": "adv",
     "topic": "Screening for systemic disease in a psychiatric visit",
-    "stem": "A young adult referred for low energy and poor concentration has a recurrent photosensitive rash across the cheeks, painful swollen finger joints and new ankle swelling. The PMHNP arranges prompt medical evaluation for possible systemic lupus erythematosus. Which finding most directly raises concern for renal involvement?",
+    "stem": "A young adult referred for fatigue has a photosensitive facial rash, painful swollen finger joints and new ankle edema. The PMHNP arranges evaluation for a systemic autoimmune illness. Serum creatinine is still within range. Which finding most directly supports possible glomerular involvement?",
     "opts": [
-      "Protein and red blood cells in the urine",
-      "A positive serum antinuclear antibody test",
-      "An elevated erythrocyte sedimentation rate",
-      "A reduced peripheral white blood cell count"
+      "Persistent proteinuria with red blood cell casts",
+      "A positive antinuclear antibody with a high titer",
+      "Low serum complement with an elevated sedimentation rate",
+      "Leukopenia with a mild normocytic anemia"
     ],
     "ans": 0,
-    "why": "Proteinuria and hematuria can signal glomerular injury in lupus nephritis and warrant assessment of kidney function and urine protein loss. A positive ANA can support evaluation for lupus, but it does not localize disease to the kidneys. The combination of edema and abnormal urine findings increases concern.",
-    "ref": "NIDDK, Lupus and Kidney Disease (Lupus Nephritis)"
+    "why": "Urinary protein and red blood cell casts suggest glomerular injury, which warrants prompt evaluation even when creatinine is still normal. Positive ANA and low complement can support a systemic autoimmune process, but they do not establish the site of injury. Urine findings alone cannot determine the cause or class of nephritis.",
+    "ref": "NIDDK, Lupus and Kidney Disease · Merck Manual Professional, Lupus Nephritis"
   },
   {
     "id": "gpt-124",
@@ -1930,15 +1930,15 @@ addQuestions("chatgpt", [
     "exam": 6,
     "d": "adv",
     "topic": "Measuring the patient experience",
-    "stem": "After a community mental health clinic changes its intake process, the PMHNP wants to know how often new patients felt listened to and understood what would happen next. Which method most directly measures both aspects across the clinic?",
+    "stem": "A community clinic shortened its intake visits. Wait times improved and chart audits show unchanged education rates, yet patients call back saying they do not know what to do next. Which measure would best show whether patients experience a communication problem during intake?",
     "opts": [
-      "Audit the percentage of intake notes with a completed education checklist.",
-      "Interview members of the clinic’s family advisory group about the new process.",
-      "Survey a representative sample of recent patients about specific intake experiences.",
-      "Compare the number of formal complaints before and after the change."
+      "The proportion of charts with a signed treatment plan and written instructions",
+      "The proportion of new patients who call within seven days to clarify the plan",
+      "The proportion of new patients who report that staff explained next steps clearly",
+      "The proportion of new patients who rate the overall visit as good or excellent"
     ],
     "ans": 2,
-    "why": "Patients can report directly whether staff listened and explained next steps. Specific experience questions give more actionable information than a single global satisfaction rating. A completed checklist shows what was recorded and cannot establish what the patient understood.",
+    "why": "A targeted patient experience item measures the communication problem directly. An overall satisfaction score can stay high despite unclear explanations. Callback rates reflect both confusion and willingness to call, while documentation alone cannot establish what patients understood.",
     "ref": "CMS, Consumer Assessment of Healthcare Providers and Systems (CAHPS)"
   },
   {
@@ -1946,15 +1946,15 @@ addQuestions("chatgpt", [
     "exam": 6,
     "d": "adv",
     "topic": "Setting a measurable improvement aim",
-    "stem": "Only 38% of new referrals at a rural psychiatry clinic complete an intake within 14 days. The clinic wants to improve timely access. Which proposed aim best meets the Model for Improvement criteria?",
+    "stem": "A rural clinic completes an intake within 14 days for 38% of all new referrals. It wants to improve that same measure without obscuring referrals lost before scheduling. Which aim best matches the goal?",
     "opts": [
-      "Raise 14-day intake completion for new referrals from 38% to 65% by June 30.",
-      "Implement a centralized referral queue for all new referrals by June 30.",
-      "Review 65% of delayed intake records with the scheduling team by June 30.",
-      "Increase access for new referrals by adding two intake sessions each week."
+      "Raise the share of all new referrals completing intake within 14 days to 65% by June 30.",
+      "Raise the share of booked patients completing intake within 14 days to 65% by June 30.",
+      "Raise the share of all new referrals offered a visit within 14 days to 65% by June 30.",
+      "Raise the share of referrals contacted within 14 days of receipt to 65% by June 30."
     ],
     "ans": 0,
-    "why": "An improvement aim identifies the affected population, the desired change, its magnitude and a deadline. The 14-day completion rate measures whether patients actually complete an intake on time. Opening slots or installing a queue describes a possible change, and auditing records describes a learning activity.",
+    "why": "The aim needs a target, a deadline and the same population and outcome used at baseline. Restricting the denominator to booked patients could hide people who never obtain an appointment. Contacting a patient or offering a visit is a step toward completed intake.",
     "ref": "IHI, Model for Improvement, Setting Aims"
   },
   {
@@ -1962,15 +1962,15 @@ addQuestions("chatgpt", [
     "exam": 6,
     "d": "adv",
     "topic": "Detecting unintended consequences",
-    "stem": "A psychiatric clinic reserves one appointment per clinician each day for urgent referrals. The median wait for urgent visits falls by half. Which balancing measure best tests whether the new policy has reduced access for established patients?",
+    "stem": "To shorten waits for urgent referrals, a clinic converts two routine appointments per day into same-day slots. The median wait for urgent visits falls. Which measure would best detect whether the change displaced care for established patients?",
     "opts": [
-      "Percentage of urgent appointment slots that are filled",
-      "Median wait from an urgent referral to its first visit",
-      "Percentage of clinicians reserving the required daily slot",
-      "Days to the next available routine follow-up appointment"
+      "Percentage of established patients who complete visits within the scheduled visit length",
+      "Percentage of same-day slots used by patients already enrolled in the clinic",
+      "Percentage of established patients who attend the follow-up visits they booked",
+      "Percentage of routine follow-ups delayed beyond the clinician’s requested interval"
     ],
     "ans": 3,
-    "why": "A balancing measure checks whether improving one part of care has created a problem elsewhere. Longer routine waits could reveal that urgent capacity displaced follow-up visits. Urgent wait time captures the intended benefit, and reserving slots measures implementation.",
+    "why": "A balancing measure looks for a cost of the improvement elsewhere in care. Delayed routine follow-up tests the suspected tradeoff directly. Attendance can remain high among those who get appointments even as access worsens for others.",
     "ref": "IHI, Model for Improvement, Establishing Measures"
   },
   {
@@ -2010,15 +2010,15 @@ addQuestions("chatgpt", [
     "exam": 6,
     "d": "adv",
     "topic": "Reading a run chart",
-    "stem": "A clinic freezes a baseline median of 12 days on its run chart. After a change, the next six weekly waits are 10, 8, 11, 9, 10 and 7 days. Using the six-point shift rule, what is the best interpretation?",
+    "stem": "The baseline median on a clinic’s run chart is 12 days. After a scheduling change, weekly waits are 10, 8, 12, 11, 9, 10 and 7 days. The team uses a six-point shift rule. Which interpretation is correct?",
     "opts": [
-      "A decreasing trend is present because the last value is lowest.",
-      "The pattern is random because some waits increased week to week.",
-      "The intervention has been established as the cause of improvement.",
-      "A downward shift suggests a change worth investigating."
+      "There is a downward trend because the last observation is the lowest.",
+      "The observation at 12 days resets the count, leaving four points below the median.",
+      "The pattern cannot be interpreted until upper and lower control limits are calculated.",
+      "There is a downward shift because the observation on the median is skipped."
     ],
     "ans": 3,
-    "why": "All six values are below the baseline median, meeting the stated rule for a shift. A decreasing trend would require successive declines, and these values fluctuate. A signal of change warrants investigation of the intervention and other events that occurred at the same time.",
+    "why": "For this run-chart rule, a point on the median neither counts toward nor interrupts a shift. Six qualifying points lie below the baseline median even though the waits do not decline every week. This is a signal to investigate and does not prove the intervention caused the change.",
     "ref": "How to Measure and Interpret Quality Improvement Data, PMC4858492"
   },
   {
@@ -2058,15 +2058,15 @@ addQuestions("chatgpt", [
     "exam": 6,
     "d": "adv",
     "topic": "Using the Act step of PDSA",
-    "stem": "A clinic tests a new check-in script with one clinician. The team has compared results with its prediction and found that patients better understand the visit plan, but a repeated question adds five minutes. Which decision best represents the Act step?",
+    "stem": "A team predicted that a new check-in script would improve understanding without lengthening visits. The pilot improved understanding but added five minutes. The team has analyzed the results and traced the delay to one duplicated question. Which action best applies the Act step?",
     "opts": [
-      "Calculate the difference between the observed and predicted visit times.",
-      "Remove the redundant question and prepare a second small test.",
-      "Record which patients needed an interpreter during the completed test.",
-      "Introduce the unchanged script at every site on the next business day."
+      "Compare the observed visit length and understanding scores with the original predictions.",
+      "Adapt the script to remove the duplication and carry that revision into the next test.",
+      "Specify who will record visit length and how understanding will be scored in the next test.",
+      "Have a second clinician use the script during one session and record any unexpected delays."
     ],
     "ans": 1,
-    "why": "Act uses the findings to decide whether to adopt, adapt or abandon a change. The benefit and the added time support adapting the script and testing it again. Comparing results with predictions belongs to Study, and immediate spread would leave the identified problem unresolved.",
+    "why": "The Act step uses what was learned to adopt, adapt or abandon a change. Removing the duplication responds to both the benefit and the cost observed in the pilot. Comparison belongs to Study, specifying a data collection plan belongs to Plan, and carrying out a test belongs to Do.",
     "ref": "IHI, Model for Improvement, Testing Changes"
   },
   {
@@ -2186,15 +2186,15 @@ addQuestions("chatgpt", [
     "exam": 6,
     "d": "adv",
     "topic": "Who gets heard in a survey",
-    "stem": "A clinic sends its service survey only through a patient portal. Half the patients have never activated an account, particularly those with unstable housing. Response among account holders is high. Which change best addresses the main threat to representativeness?",
+    "stem": "Eighty-five percent of invited patients respond to a patient experience survey, yet few responses come from people with unstable housing. Only portal users were eligible for an invitation. Which change best addresses the primary source of bias?",
     "opts": [
-      "Send more portal reminders to account holders who have not yet responded.",
-      "Increase the sample size by inviting portal users at a second clinic.",
-      "Collect twice as many months of responses using the existing portal survey.",
-      "Sample from the full patient roster and offer several accessible response methods."
+      "Randomly sample a larger proportion of active portal users in each age group.",
+      "Telephone the portal users who have not responded after two electronic reminders.",
+      "Weight completed surveys to match the age distribution of the entire patient panel.",
+      "Draw from the full eligible patient roster and offer accessible ways to respond."
     ],
     "ans": 3,
-    "why": "People outside the invitation list have no chance to respond, creating coverage bias. Sampling all eligible patients and offering accessible modes addresses that gap, though nonresponse can still occur. Extra reminders may improve response among current users while leaving everyone else out.",
+    "why": "Patients outside the portal list have zero probability of invitation. A high response rate among those invited cannot correct this coverage gap. Reminders improve response within the existing list, and age weighting alone cannot recover the experience of people systematically omitted.",
     "ref": "AHRQ, Recommended Data Collection Procedures for CAHPS Surveys · CAHPS administration modes, PMC6505419"
   },
   {
@@ -2234,15 +2234,15 @@ addQuestions("chatgpt", [
     "exam": 6,
     "d": "adv",
     "topic": "Testing a change before spreading it",
-    "stem": "A medication follow-up reminder works well for one clinician on weekday mornings. The evening service uses different staffing and receives more calls from family caregivers. Which next step best tests whether the change can work under those conditions?",
+    "stem": "A follow-up reminder works reliably for one clinician on weekday mornings. Evening visits have different staffing and more caregiver involvement. Before making the reminder standard across the clinic, which next test best addresses the remaining uncertainty?",
     "opts": [
-      "Extend the morning pilot until its result reaches statistical significance.",
-      "Predict evening results and run a small test with evening staff and patients.",
-      "Make the morning protocol mandatory for all shifts and check results annually.",
-      "Ask the morning team to estimate evening feasibility without changing the pilot."
+      "Repeat the pilot with three more morning clinicians using identical staffing.",
+      "Predict the evening results and test the reminder with one evening team.",
+      "Extend the original pilot for a month and compare successive weekly averages.",
+      "Ask the evening team to review the morning data and estimate likely barriers."
     ],
     "ans": 1,
-    "why": "A successful initial test supports another PDSA cycle under different conditions. Evening staff can identify workflow problems and measure the effect before wider implementation. More morning observations can improve precision about mornings but cannot demonstrate fit on the evening shift.",
+    "why": "Testing under different operating conditions reveals problems a repeat of the morning pilot would miss. A small test with evening staff provides observations before broader implementation. Asking the evening team for predictions helps planning, but the team also needs to test those predictions.",
     "ref": "IHI, Model for Improvement, Testing Changes"
   },
   {
@@ -2298,15 +2298,15 @@ addQuestions("chatgpt", [
     "exam": 7,
     "d": "dx",
     "topic": "Restarting clozapine safely",
-    "stem": "A patient who was taking clozapine 300 mg nightly missed five consecutive days because of a delivery problem. The PMHNP confirms the last dose, reviews the current ANC and finds no contraindication to restarting. Which first-day order best reduces the risk of severe orthostatic hypotension or syncope?",
+    "stem": "A patient stable on clozapine 300 mg nightly missed five consecutive days because of a pharmacy delay. The patient has no new medical illness or interacting medications, and the current ANC permits treatment. After confirming the interruption, what first-day restart order best follows the U.S. label?",
     "opts": [
-      "Restart at 150 mg once that evening.",
-      "Restart at 75 mg once that evening.",
-      "Restart at 12.5 mg once or twice that day.",
-      "Restart at 300 mg divided across that day."
+      "Restart 150 mg once and assess for orthostatic symptoms.",
+      "Restart 75 mg once and check seated and standing pressure.",
+      "Restart 12.5 mg once or twice and monitor blood pressure.",
+      "Restart 100 mg twice and monitor for sedation and dizziness."
     ],
     "ans": 2,
-    "why": "After an interruption this long, restart clozapine at 12.5 mg once or twice daily and monitor tolerability during retitration. Tolerance to cardiovascular effects can be lost quickly. Using a fraction of the former dose can apply after a shorter lapse, but even a quarter of this patient’s dose is too high after five days.",
+    "why": "After a gap longer than two days, restart at 12.5 mg once or twice daily because cardiovascular tolerance can be lost. At this maintenance dose, 75 mg would correspond to the approximate quarter-dose restart after two missed days. A five-day interruption requires the lower restart dose even with a reassuring ANC.",
     "ref": "FDA prescribing information, clozapine, Restarting Treatment After Interrupting Dosing"
   },
   {
@@ -2346,15 +2346,15 @@ addQuestions("chatgpt", [
     "exam": 7,
     "d": "dx",
     "topic": "Switching to a long-acting risperidone formulation",
-    "stem": "An adult with schizophrenia responds to oral risperidone but often forgets doses. After discussing long-acting options, the patient chooses Risperdal Consta 25 mg intramuscularly every two weeks. How should the PMHNP manage oral antipsychotic coverage when the first injection is given?",
+    "stem": "A patient with schizophrenia responds to oral risperidone but often misses tablets. The patient receives a first 25 mg injection of Risperdal Consta and returns on day 14 for the next injection. Oral coverage has continued at the prior dose with good tolerability. What oral coverage is still needed under this product’s initiation schedule?",
     "opts": [
-      "Stop oral coverage on the day of the first injection.",
-      "Continue oral coverage until the second injection at two weeks.",
-      "Continue oral coverage for three weeks, then discontinue it.",
-      "Continue oral coverage for six weeks, then discontinue it."
+      "Stop oral treatment today when the second injection is given.",
+      "Continue oral treatment for another two weeks, through injection three.",
+      "Continue oral treatment for one more week, then discontinue it.",
+      "Continue oral treatment for another three weeks, then discontinue it."
     ],
     "ans": 2,
-    "why": "Risperdal Consta has a lag before the main release of medication. The oral antipsychotic continues for three weeks after the first injection, extending beyond the second injection. Other injectable formulations have different initiation schedules, so verify the exact product.",
+    "why": "Risperdal Consta requires oral antipsychotic coverage for the first three weeks after the initial injection because the main drug release is delayed. Two weeks have elapsed, leaving one more week of oral coverage. The second injection does not restart the overlap period.",
     "ref": "FDA prescribing information, Risperdal Consta, Dosage and Administration"
   },
   {
@@ -2362,15 +2362,15 @@ addQuestions("chatgpt", [
     "exam": 7,
     "d": "dx",
     "topic": "Starting extended-release naltrexone",
-    "stem": "An adult requesting injectable naltrexone for alcohol use disorder has stopped drinking and completed alcohol withdrawal management. The patient also reports physical dependence on short-acting oxycodone and last used it three days ago. There is no current need for opioid analgesia. What should the PMHNP do about the first injection?",
+    "stem": "An adult requests extended-release naltrexone for alcohol use disorder after completing alcohol withdrawal management. Daily short-acting oxycodone use with physical dependence ended three days ago. The patient has no current signs of withdrawal, a negative urine screen and normal liver tests. Which plan best addresses the remaining risk?",
     "opts": [
-      "Defer it, review opioid treatment options and verify an adequate opioid-free interval.",
-      "Give it today if the patient reports no current symptoms of opioid withdrawal.",
-      "Give an oral treatment dose of naltrexone now and inject tomorrow if tolerated.",
-      "Give it today if the liver panel and a single urine opioid screen are normal."
+      "Defer injection and reassess after an adequate opioid-free interval while discussing opioid treatment options.",
+      "Give the injection today because both the withdrawal examination and urine screen are negative.",
+      "Give a standard oral naltrexone treatment dose today to establish tolerance before tomorrow’s injection.",
+      "Repeat the urine screen in 24 hours and give the injection if both screens have been negative."
     ],
     "ans": 0,
-    "why": "An opioid antagonist can precipitate severe withdrawal even when prescribed for alcohol use disorder. The label recommends at least 7–10 opioid-free days after dependence on short-acting opioids, with clinical reassessment before dosing. A reassuring history of symptoms or a single negative urine result cannot establish readiness.",
+    "why": "An opioid antagonist can precipitate severe withdrawal despite a negative urine test or few current symptoms. The label recommends at least 7–10 opioid-free days after dependence on short-acting opioids. An oral treatment dose can also precipitate withdrawal, so changing formulations does not solve the timing problem.",
     "ref": "FDA prescribing information, Vivitrol, Prevention of Precipitated Opioid Withdrawal"
   },
   {
@@ -2474,15 +2474,15 @@ addQuestions("chatgpt", [
     "exam": 7,
     "d": "dx",
     "topic": "Changing antipsychotics for metabolic risk",
-    "stem": "An adult with stable schizophrenia has gained 13 kg on olanzapine despite structured lifestyle treatment. Non-HDL cholesterol and fasting triglycerides have risen. After discussing relapse risk and alternatives, the patient requests a switch to an oral antipsychotic with lower metabolic liability. Which strategy has direct trial support?",
+    "stem": "A patient with stable schizophrenia has gained 13 kg on olanzapine and has rising non-HDL cholesterol despite lifestyle treatment. The patient asks what to expect from a monitored switch to aripiprazole. Which counseling statement best reflects the evidence?",
     "opts": [
-      "Add aripiprazole indefinitely while keeping the full dose of olanzapine.",
-      "Change to clozapine with gradual titration and blood count monitoring.",
-      "Cross-titrate to aripiprazole with close symptom and metabolic follow-up.",
-      "Replace oral olanzapine with a long-acting injection of olanzapine."
+      "“People who switched lost weight but had similar cholesterol levels and were more likely to stay on treatment.”",
+      "“People who switched had better cholesterol levels and were less likely to lose control of their symptoms.”",
+      "“People who switched saw metabolic benefits, but more stopped the new treatment. We’d follow you closely.”",
+      "“People who stayed on their medication had similar lipid improvements and fewer relapses with lifestyle support.”"
     ],
     "ans": 2,
-    "why": "In the CAMP trial, a monitored switch to aripiprazole improved metabolic measures including non-HDL cholesterol. More patients discontinued assigned treatment in the switch group, making follow-up for efficacy and tolerability important. A different formulation of olanzapine retains the same metabolic liability.",
+    "why": "In CAMP, switching improved non-HDL cholesterol, triglycerides and weight compared with staying on the original antipsychotic. Efficacy failure rates were similar, while discontinuation of the assigned treatment was more frequent with switching. That distinction supports a monitored switch when aligned with patient priorities.",
     "ref": "Stroup et al., Comparison of Antipsychotics for Metabolic Problems (CAMP), PMID 21768610"
   },
   {
@@ -2506,15 +2506,127 @@ addQuestions("chatgpt", [
     "exam": 2,
     "d": "psy",
     "topic": "Object constancy",
-    "stem": "After an argument, a patient says, “My partner is away this week. I’m still angry about what happened, but I can remember how much she cares about me. I don’t need her to call every hour to feel close to her.” In object relations theory, which capacity does this illustrate?",
+    "stem": "A patient who was upset when the therapist set a limit returns after a two-week break. “I was angry and missed you, but I could still draw on how you’ve helped me. I wanted to come back and work out what happened.” In object relations theory, which capacity best accounts for this change?",
     "opts": [
       "Object permanence",
-      "Splitting",
+      "Identification with the therapist",
       "Object constancy",
-      "Projective identification"
+      "Differentiation of self"
     ],
     "ans": 2,
-    "why": "Object constancy allows a person to maintain a stable emotional connection to someone through absence or frustration. Object permanence is the cognitive understanding that someone or something still exists out of sight. Holding affection and anger together also contrasts with splitting, in which the person is seen as all good or all bad.",
-    "ref": "APA Dictionary of Psychology, Object Constancy, Object Permanence and Splitting"
+    "why": "Object constancy lets a person sustain an emotional bond through absence or frustration while holding both positive and negative feelings about the same person. Object permanence is the cognitive understanding that someone still exists when out of sight. Identification involves taking on another’s attributes. Seeing the therapist as entirely good or entirely bad would suggest splitting.",
+    "ref": "APA Dictionary of Psychology, Object Constancy, Object Permanence, Identification and Splitting"
+  },
+  {
+    "id": "gpt-163",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Choosing a long-acting injectable",
+    "stem": "An adult with schizophrenia has responded well to oral aripiprazole. Refills are consistent and there has been no relapse. The patient dislikes taking a tablet at work and asks about a long-acting injectable (LAI). Which response best reflects the APA guideline?",
+    "opts": [
+      "Continue the tablets until there is evidence of missed doses or an increase in positive symptoms.",
+      "Reserve an injectable for persistent symptoms after two adequate oral antipsychotic trials.",
+      "Discuss a switch now, including the patient’s preference, prior tolerability and visit schedule.",
+      "First arrange supervised oral administration to document adherence before discussing a switch."
+    ],
+    "ans": 2,
+    "why": "Patient preference is an independent reason to consider a long-acting injectable. A history of poor or uncertain adherence is another reason, but the patient does not have to relapse first. Two unsuccessful medication trials raise a different question about treatment resistance.",
+    "ref": "APA Practice Guideline for the Treatment of Patients With Schizophrenia, 3rd ed., Long-Acting Injectable Antipsychotics"
+  },
+  {
+    "id": "gpt-164",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Renal function and once-monthly paliperidone",
+    "stem": "An adult with schizophrenia tolerates oral risperidone and elects to start once-monthly paliperidone palmitate (Invega Sustenna). Cockcroft–Gault creatinine clearance is stable at 64 mL/min. Which initiation orders match the U.S. label?",
+    "opts": [
+      "156 mg on day 1 and 117 mg on day 8, both in the deltoid",
+      "234 mg on day 1 and 156 mg on day 8, both in the deltoid",
+      "156 mg on day 1 and 117 mg on day 8, both in the gluteal muscle",
+      "117 mg on day 1 and 78 mg on day 8, both in the deltoid"
+    ],
+    "ans": 0,
+    "why": "A creatinine clearance of 50 to less than 80 mL/min calls for reduced initiation doses of 156 mg and 117 mg, both deltoid. The 234 mg and 156 mg sequence is used with normal renal function. The recommended monthly maintenance starting dose here is 78 mg. This formulation is not recommended below 50 mL/min.",
+    "ref": "FDA prescribing information, Invega Sustenna §§2.2 and 2.5"
+  },
+  {
+    "id": "gpt-165",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Initiating aripiprazole monohydrate",
+    "stem": "An adult with schizophrenia doing well on oral aripiprazole 15 mg daily will receive a single 400 mg injection of Abilify Maintena today. The patient takes no interacting medications. Which oral aripiprazole order completes this initiation regimen?",
+    "opts": [
+      "Give 20 mg once on injection day, then discontinue.",
+      "Continue 15 mg daily for 7 consecutive days.",
+      "Continue 15 mg daily for 21 consecutive days.",
+      "Continue 15 mg daily for 14 consecutive days."
+    ],
+    "ans": 3,
+    "why": "With a single first injection of Abilify Maintena, oral aripiprazole 10–20 mg daily continues for 14 consecutive days to provide coverage. The alternative one-day start requires two separate 400 mg injections and one oral 20 mg dose. A single injection with only one oral dose combines parts of two different regimens.",
+    "ref": "FDA prescribing information, Abilify Maintena §2.2"
+  },
+  {
+    "id": "gpt-166",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Missed paliperidone maintenance injection",
+    "stem": "A patient with normal renal function was stable for a year on Invega Sustenna 234 mg monthly. The last maintenance injection was nine weeks ago, and no other antipsychotic was started. After reassessment, the PMHNP plans to resume treatment. Which reinitiation schedule follows the U.S. label?",
+    "opts": [
+      "Give 234 mg once now, then resume 234 mg monthly.",
+      "Give 156 mg deltoid now and in one week, then 234 mg one month after the second dose.",
+      "Give 234 mg deltoid now and in one week, then 234 mg one month after the second dose.",
+      "Give 234 mg deltoid now and 156 mg deltoid in one week, then resume monthly dosing."
+    ],
+    "ans": 1,
+    "why": "For a gap over six weeks and up to six months, give two deltoid doses a week apart. Patients previously stabilized on 234 mg are the exception to using the previous dose for both injections. They receive 156 mg for each of the two doses and resume 234 mg one month after the second. A gap over six months calls for the full initiation regimen.",
+    "ref": "FDA prescribing information, Invega Sustenna, Table 3, Management of a Missed Maintenance Dose"
+  },
+  {
+    "id": "gpt-167",
+    "exam": 7,
+    "d": "dx",
+    "topic": "Similar generic names in ADHD treatment",
+    "stem": "Which drug is FDA-approved as a nonstimulant for ADHD?",
+    "opts": [
+      "Vilazodone",
+      "Vortioxetine",
+      "Viloxazine",
+      "Valbenazine"
+    ],
+    "ans": 2,
+    "why": "Extended-release viloxazine (Qelbree) is a nonstimulant ADHD medication. Vilazodone (Viibryd) and vortioxetine (Trintellix) are antidepressants. Valbenazine (Ingrezza) is a VMAT2 inhibitor used for tardive dyskinesia.",
+    "ref": "FDA prescribing information, Qelbree, Viibryd, Trintellix and Ingrezza"
+  },
+  {
+    "id": "gpt-168",
+    "exam": 7,
+    "d": "sci",
+    "topic": "Similar brand names in psychopharmacology",
+    "stem": "Which drug is a dopamine D3 and D2 partial agonist?",
+    "opts": [
+      "Vraylar",
+      "Vivitrol",
+      "Vistaril",
+      "Vyvanse"
+    ],
+    "ans": 0,
+    "why": "Vraylar is cariprazine, an antipsychotic with partial agonist activity at D3 and D2 receptors. Vyvanse is the stimulant lisdexamfetamine. Vivitrol is extended-release injectable naltrexone, and Vistaril is hydroxyzine pamoate.",
+    "ref": "FDA prescribing information, Vraylar, Vivitrol, Vistaril and Vyvanse"
+  },
+  {
+    "id": "gpt-169",
+    "exam": 7,
+    "d": "sci",
+    "topic": "Distinguishing serotonergic antidepressants",
+    "stem": "Which antidepressant antagonizes 5-HT3 receptors?",
+    "opts": [
+      "Venlafaxine",
+      "Vilazodone",
+      "Viloxazine",
+      "Vortioxetine"
+    ],
+    "ans": 3,
+    "why": "Vortioxetine (Trintellix) inhibits serotonin reuptake and antagonizes 5-HT3 receptors. Vilazodone (Viibryd) combines serotonin reuptake inhibition with partial agonism at 5-HT1A receptors. Venlafaxine is an SNRI, and viloxazine is used for ADHD.",
+    "ref": "FDA prescribing information, Trintellix and Viibryd §12.2, venlafaxine and Qelbree"
   }
 ]);

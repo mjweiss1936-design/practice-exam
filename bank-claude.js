@@ -5,10 +5,10 @@ addQuestions("claude", [
     "exam": 1,
     "d": "adv",
     "topic": "Gathering data for an ADHD evaluation",
-    "stem": "A mother brings her 8-year-old son for evaluation because he cannot finish homework, loses belongings and interrupts constantly at home. She completed a Vanderbilt parent rating scale that is strongly positive for inattention and hyperactivity. His vision, hearing and sleep are normal. What should the PMHNP obtain before making a diagnosis?",
-    "opts": ["A quantitative EEG to measure the theta-to-beta ratio", "A trial of methylphenidate to see whether symptoms improve", "Rating scales and observations from the child's teacher", "Brain MRI to look for frontal-striatal abnormalities"],
+    "stem": "An 8-year-old often loses assignments, interrupts and needs repeated prompts to finish homework. His parent reports eight months of impairment and completes a strongly positive Vanderbilt parent scale. Hearing, vision and sleep are normal. Which additional information would most directly address a missing ADHD criterion?",
+    "opts": ["A second caregiver’s independent ratings of behavior at home", "Scores on a standardized test of sustained attention", "Teacher ratings and examples of functioning in class", "School testing of reading and mathematics achievement"],
     "ans": 2,
-    "why": "DSM-5-TR requires several ADHD symptoms in two or more settings, beginning before age 12, so information from teachers or other adults outside the home is essential. The Vanderbilt teacher form also screens for learning and conduct problems that affect the diagnosis. Neuroimaging and EEG measures are not recommended for routine diagnosis, and a good response to a stimulant does not confirm ADHD.",
+    "why": "ADHD requires several symptoms in at least two settings. A teacher can describe both symptoms and their effect on classroom functioning. A second observer at home can corroborate severity but still describes only one setting. Achievement testing may identify a coexisting learning disorder.",
     "ref": "AAP Clinical Practice Guideline for ADHD (2019) · DSM-5-TR, Attention-Deficit/Hyperactivity Disorder"
   },
   {
@@ -126,10 +126,10 @@ addQuestions("claude", [
     "exam": 1,
     "d": "sci",
     "topic": "Sleep architecture in depression",
-    "stem": "A patient with melancholic major depression has overnight polysomnography for suspected sleep apnea, and no apnea is found. Which additional finding is most characteristic of the patient's depression?",
-    "opts": ["Increased slow-wave (N3) sleep early in the night", "Shortened time from sleep onset to the first REM period", "Loss of normal muscle atonia during REM sleep", "Frequent periodic limb movements during N2 sleep"],
+    "stem": "A patient with untreated melancholic depression has overnight polysomnography for suspected sleep apnea. No apnea is found. Which combination of sleep findings is most characteristic of depression?",
+    "opts": ["Longer REM latency and increased REM density", "Shorter REM latency and increased REM density", "Shorter REM latency and decreased REM density", "Longer REM latency and decreased REM density"],
     "ans": 1,
-    "why": "Depression is associated with shortened REM latency, increased REM density and more REM sleep early in the night, along with reduced slow-wave sleep and poor sleep continuity. Most antidepressants suppress REM sleep and lengthen REM latency. Loss of REM atonia defines REM sleep behavior disorder, which can precede Parkinson disease and Lewy body dementia.",
+    "why": "The first REM period often occurs earlier in depression, and rapid eye movements are more frequent during REM sleep. Latency measures time until REM begins, whereas density measures eye movements during REM. Many antidepressants delay REM onset, which can obscure the pattern.",
     "ref": "Palagini et al., REM sleep dysregulation in depression: state of the art, Sleep Medicine Reviews (2013)"
   },
   {
@@ -138,9 +138,9 @@ addQuestions("claude", [
     "d": "dx",
     "topic": "Clozapine-induced myocarditis",
     "stem": "Three weeks into clozapine (Clozaril) titration, a 28-year-old with treatment-resistant schizophrenia reports fatigue and a vague chest pressure. Temperature is 38.3 °C (100.9 °F), resting heart rate is 128/min, and the absolute neutrophil count is normal. What is the most appropriate action?",
-    "opts": ["Continue clozapine and add propranolol for the tachycardia", "Continue the titration and repeat the ANC in one week", "Lower the dose and treat the fever with acetaminophen", "Hold clozapine and obtain troponin, CRP and an ECG urgently"],
+    "opts": ["Pause titration, give a beta blocker and recheck the resting pulse", "Hold clozapine and repeat the blood count to assess for neutropenia", "Reduce clozapine and check a trough level for dose-related toxicity", "Stop clozapine and arrange emergency cardiac evaluation"],
     "ans": 3,
-    "why": "Clozapine-induced myocarditis usually appears within the first 1 to 2 months and presents with fever, persistent tachycardia, chest pain, dyspnea or flu-like symptoms. Suspected myocarditis requires holding clozapine and urgent cardiac evaluation, including troponin, CRP and an ECG, because it can be fatal. Tachycardia and transient fever are common early in titration, but they cannot be assumed benign when they occur together with chest symptoms.",
+    "why": "Fever, persistent tachycardia and chest pressure during early clozapine titration raise concern for myocarditis. Discontinue clozapine and obtain emergency medical evaluation, including ECG, troponin and inflammatory markers. An adequate neutrophil count offers no reassurance about myocarditis. Treating the pulse alone could delay recognition of a life-threatening reaction.",
     "ref": "Clozapine prescribing information, Boxed Warning and Warnings and Precautions"
   },
   {
@@ -160,9 +160,9 @@ addQuestions("claude", [
     "d": "psy",
     "topic": "Expressed emotion and relapse",
     "stem": "A 23-year-old with schizophrenia has been rehospitalized twice this year despite receiving a long-acting injectable antipsychotic on schedule and testing negative for substances. At home, one parent often calls the patient lazy, and the other checks on the patient constantly and answers questions for them during visits. Which intervention most directly targets this patient's relapse risk?",
-    "opts": ["Adding a second antipsychotic to the injectable", "Family psychoeducation on communication and problem solving", "Individual psychodynamic therapy to explore early conflicts", "Advising the family to avoid discussing the illness at home"],
+    "opts": ["Social skills training with practice responding to criticism", "Family psychoeducation with communication and problem solving", "Individual CBT to reduce distress from residual symptoms", "A peer-led relapse prevention group with weekly check-ins"],
     "ans": 1,
-    "why": "Criticism, hostility and emotional overinvolvement make up high expressed emotion, a well-replicated predictor of relapse in schizophrenia. Family psychoeducation that teaches the family about the illness, communication and problem solving lowers expressed emotion and relapse rates. Adding a second antipsychotic does not address this environmental trigger and adds side effects.",
+    "why": "Frequent criticism and emotional overinvolvement are features of high expressed emotion, a family pattern associated with relapse in schizophrenia. Family work teaches relatives and the patient to reduce conflict and solve problems together. Individual skills training may help the patient respond to criticism but leaves the family interaction largely unchanged.",
     "ref": "Butzlaff & Hooley, Expressed emotion and psychiatric relapse: a meta-analysis, Archives of General Psychiatry (1998) · APA Practice Guideline for the Treatment of Patients With Schizophrenia, 3rd ed. (2020)"
   },
   {
@@ -192,11 +192,11 @@ addQuestions("claude", [
     "exam": 1,
     "d": "dx",
     "topic": "Wernicke encephalopathy",
-    "stem": "A 47-year-old with heavy daily alcohol use is brought to the emergency department confused and unsteady. Examination shows horizontal nystagmus and a wide-based gait, with no tremor, sweating or tachycardia. Fingerstick glucose is 64 mg/dL. Which treatment should be given first?",
-    "opts": ["Intravenous thiamine", "Intravenous dextrose", "Oral folic acid", "Intramuscular haloperidol"],
+    "stem": "A 47-year-old with heavy daily alcohol use and several weeks of poor intake arrives in the emergency department confused and unable to walk steadily. Examination shows horizontal nystagmus without tremor or diaphoresis. Glucose is 98 mg/dL and vital signs are stable. Which treatment should begin while the workup proceeds?",
+    "opts": ["Intravenous thiamine at a treatment dose", "Symptom-triggered intravenous lorazepam", "Oral thiamine with the first full meal", "Intravenous dextrose in normal saline"],
     "ans": 0,
-    "why": "Confusion, ataxia and nystagmus or ophthalmoplegia in a person with heavy alcohol use or malnutrition suggest Wernicke encephalopathy, caused by thiamine deficiency that damages the mammillary bodies and medial thalamus. Give parenteral thiamine before or together with glucose, because glucose metabolism uses up thiamine and can worsen the encephalopathy. Untreated, it can progress to Korsakoff syndrome, with lasting amnesia and confabulation.",
-    "ref": "StatPearls, Wernicke Encephalopathy · ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (2020)"
+    "why": "Confusion, gait ataxia and nystagmus with poor nutrition warrant immediate parenteral thiamine for suspected Wernicke encephalopathy. Oral absorption can be unreliable, and lorazepam for withdrawal would leave the deficiency untreated. If hypoglycemia is present, treat it promptly. Glucose and thiamine can be given concurrently.",
+    "ref": "EFNS guidelines for diagnosis, therapy and prevention of Wernicke encephalopathy (2010) · ASAM Alcohol Withdrawal Management guideline, V.7 and discussion (2020)"
   },
   {
     "id": "cl-019",
@@ -402,9 +402,9 @@ addQuestions("claude", [
     "d": "adv",
     "topic": "Responding to command hallucinations",
     "stem": "During an interview on an inpatient unit, a 26-year-old with schizophrenia stops mid-sentence, stares at an empty corner and whispers, “Stop it. I won't.” What is the best initial response by the PMHNP?",
-    "opts": ["“There's no one in the corner. The voices are part of your illness.”", "“Let's set the voices aside and keep talking about your discharge plan.”", "“What do the voices sound like? Is it a man or a woman speaking?”", "“I don't hear anyone, but you look upset. What are the voices telling you?”"],
+    "opts": ["“You look frightened. What has helped you get through this before?”", "“Would you feel more comfortable talking with me in a quieter room?”", "“I don’t hear the voice. Do you recognize who is speaking to you?”", "“You seem upset. What is the voice asking you to do?”"],
     "ans": 3,
-    "why": "The best response does three things: it responds to the distress, states the PMHNP's own reality without arguing (“I don't hear anyone”) and asks what the voices are saying. “Stop it. I won't” suggests command hallucinations, so assess the content for instructions to harm self or others and whether the patient feels able to resist them.\nWhy not the others: Insisting that no one is there and labeling the illness invalidates the experience and damages trust. Changing the subject leaves a possible danger unassessed. Asking what the voices sound like is useful later, but it skips the safety question.\nRemember: Hallucinations: acknowledge the experience, don't argue or agree, offer your own reality, focus on the feeling, and always ask about commands (content, intent, ability to resist).",
+    "why": "The patient’s refusal suggests a possible command hallucination. Ask about the content now, then assess intent, ability to resist and immediate risk to the patient or others. A quieter setting and familiar coping skills can help, but neither establishes whether the patient is being urged to act.",
     "ref": "Halter, Varcarolis' Foundations of Psychiatric-Mental Health Nursing · APA Practice Guideline for the Treatment of Patients With Schizophrenia (3rd ed., 2020)"
   },
   {
@@ -456,10 +456,10 @@ addQuestions("claude", [
     "exam": 2,
     "d": "adv",
     "topic": "MoCA vs MMSE",
-    "stem": "A 69-year-old retired attorney says she “just isn't as sharp,” and her husband says she recently struggled to plan a holiday dinner she used to handle easily. Her MMSE score is 29/30. What is the most appropriate next step?",
-    "opts": ["Reassure her that the score is normal and recheck in 2 years", "Give the MoCA, which is more sensitive to mild and executive deficits", "Repeat the MMSE in 6 months to look for a decline", "Order an amyloid PET scan to confirm Alzheimer disease"],
+    "stem": "A 69-year-old retired attorney scores 29/30 on the MMSE. Her husband describes new difficulty organizing a familiar holiday dinner, and she reports losing track of steps when paying bills. Which brief office screen would best probe for mild deficits in executive function?",
+    "opts": ["Repeat the Mini-Mental State Examination", "Administer the Montreal Cognitive Assessment", "Perform a three-item delayed recall test", "Obtain a Clinical Dementia Rating from an informant"],
     "ans": 1,
-    "why": "The MMSE has a ceiling effect, especially in highly educated people, and puts little weight on executive function, so it often misses mild cognitive impairment. The Montreal Cognitive Assessment adds trail-making, clock drawing, verbal fluency and abstraction and is more sensitive to MCI (normal is 26 or higher). A decline in a complex task like planning a big meal, noticed by her and her husband, is a real change that deserves a more sensitive test.\nWhy not the others: Reassurance, or simply repeating the MMSE, ignores a credible change reported by two people. Amyloid PET isn't a first-line test; it's used in specialist evaluation when the result would change management, such as before anti-amyloid therapy.\nRemember: High education + normal MMSE + real-world decline → MoCA. Clock drawing tests visuospatial and executive skills; the MMSE's interlocking pentagons test constructional praxis.",
+    "why": "The MoCA samples set shifting, verbal fluency and abstraction and can detect mild impairment missed on the MMSE. High premorbid ability can mask decline on a test with a ceiling effect. An informant can document functional change, but that history does not directly test executive skills. A screen alone cannot establish the diagnosis.",
     "ref": "Nasreddine et al., The Montreal Cognitive Assessment, MoCA: a brief screening tool for mild cognitive impairment, Journal of the American Geriatrics Society (2005)"
   },
   {
@@ -523,9 +523,9 @@ addQuestions("claude", [
     "d": "dx",
     "topic": "Clinical high risk for psychosis",
     "stem": "A 17-year-old has become withdrawn over 6 months, and his grades have dropped. He sometimes hears his name whispered when no one is there and wonders whether classmates are talking about him, but he says it's “probably my mind playing tricks,” and the experiences are brief. He has no mood episode or substance use. He and his parents are worried. What is the most appropriate plan?",
-    "opts": ["Start risperidone to prevent conversion to schizophrenia", "Diagnose schizophreniform disorder and begin an antipsychotic", "Reassure the family that this is typical adolescent behavior", "Offer CBT, family support and close monitoring, and advise avoiding cannabis"],
+    "opts": ["Start low-dose aripiprazole and reassess frequency of the experiences in a month", "Begin supportive counseling and defer referral until sustained hallucinations appear", "Treat presumed social anxiety with an SSRI and follow academic performance", "Refer promptly for early psychosis assessment, CBT and ongoing monitoring"],
     "ans": 3,
-    "why": "Brief, attenuated psychotic experiences with insight preserved, plus a recent decline in functioning, describe a clinical high-risk state (attenuated psychosis syndrome, a DSM-5-TR condition for further study). Most young people at clinical high risk never develop psychosis, but their risk is well above average. Recommended care is psychosocial: CBT, family support, treatment of anxiety or depression, avoiding cannabis and regular monitoring, ideally in an early psychosis program.\nWhy not the others: Antipsychotics aren't recommended for attenuated symptoms; they haven't been shown to reliably prevent psychosis, and they add metabolic and motor side effects. Schizophreniform disorder requires full psychotic symptoms. Calling this typical adolescence misses a real risk state and a chance for early help.\nRemember: Clinical high risk = attenuated symptoms + insight + falling function → CBT and monitoring, no cannabis. Antipsychotics only if full psychosis develops.",
+    "why": "Brief perceptual changes with retained doubt and declining function warrant specialist assessment for possible psychosis. CBT, family support and follow-up can address distress while the diagnosis becomes clearer. Waiting for sustained hallucinations delays useful care. Preventive antipsychotic treatment is not recommended for attenuated symptoms alone.",
     "ref": "NICE CG155, Psychosis and schizophrenia in children and young people · DSM-5-TR, Conditions for Further Study: Attenuated Psychosis Syndrome"
   },
   {
@@ -555,10 +555,10 @@ addQuestions("claude", [
     "exam": 2,
     "d": "psy",
     "topic": "CBT for psychosis",
-    "stem": "A 31-year-old with schizophrenia has done well on clozapine for a year, but he still believes neighbors watch him through the walls and feels too anxious to leave his apartment. He agrees to CBT for psychosis. Which statement by the PMHNP best reflects this approach?",
-    "opts": ["“Let's look together at what makes you think they're watching, and what else might explain it.”", "“There's no evidence anyone is watching you, so let's focus on getting you outside.”", "“Since clozapine hasn't removed the belief, we should add a second antipsychotic.”", "“Let's agree not to talk about the neighbors, so the belief doesn't grow stronger.”"],
+    "stem": "A 31-year-old with schizophrenia remains afraid to leave home because he believes the neighbors are watching him through the walls. He agrees to CBT for psychosis. Which response most directly helps him reappraise the belief?",
+    "opts": ["“What have you noticed, and what else might explain those observations?”", "“How could you schedule a short outing with someone you trust this week?”", "“When you feel watched, what helps you bring your anxiety back down?”", "“Would you tell me about the first time you felt this unsafe at home?”"],
     "ans": 0,
-    "why": "CBT for psychosis is collaborative and curious, not confrontational. The therapist builds the alliance, normalizes the experience, explores the evidence and other explanations together, and tests beliefs with small behavioral experiments. The goal is less distress and better functioning, not winning an argument about reality. It is added to antipsychotic treatment, not used instead of it.\nWhy not the others: Flatly telling him no one is watching confronts the delusion, which usually hardens the belief and harms the alliance. Adding a second antipsychotic has limited evidence and adds side effects; residual symptoms on clozapine are a recognized reason to add CBTp. Refusing to discuss the belief leaves the distress untreated and signals that the topic is off-limits.\nRemember: Don't argue with a delusion and don't agree with it. Explore it together, and target the distress and function.",
+    "why": "Reappraisal involves examining the evidence together and generating alternative interpretations without endorsing or attacking the belief. Planning an outing could become a behavioral experiment if the patient first identified a prediction to test. As stated, the outing targets avoidance and the coping question targets distress.",
     "ref": "APA Practice Guideline for the Treatment of Patients With Schizophrenia (3rd ed., 2020) · NICE CG178, Psychosis and schizophrenia in adults"
   },
   {
@@ -621,11 +621,11 @@ addQuestions("claude", [
     "exam": 2,
     "d": "psy",
     "topic": "Contingency management",
-    "stem": "A 34-year-old with severe methamphetamine use disorder wants to stop using and asks which treatment works best. Which psychosocial intervention has the strongest evidence for reducing stimulant use?",
-    "opts": ["Twelve-step facilitation therapy", "Cue-exposure therapy to extinguish cravings", "Contingency management with rewards for negative urine tests", "A single session of motivational interviewing"],
+    "stem": "An adult seeking treatment for methamphetamine use disorder can attend a program that offers several behavioral treatments. Which intervention does the ASAM/AAAP guideline recommend as a primary component of the treatment plan based on the strongest evidence for reducing stimulant use?",
+    "opts": ["The community reinforcement approach", "Cognitive behavioral relapse prevention", "Contingency management", "The Matrix Model of outpatient treatment"],
     "ans": 2,
-    "why": "Contingency management uses operant conditioning: patients earn immediate, tangible rewards, such as vouchers or prize draws, for objectively verified abstinence like a stimulant-negative urine test. Rewards often escalate with consecutive negative tests and reset after a positive one. Across trials and meta-analyses, it has the strongest evidence for stimulant use disorders, which have no FDA-approved medication. It is often combined with CBT or the community reinforcement approach.\nWhy not the others: Twelve-step facilitation and motivational interviewing support engagement but have weaker evidence for reducing stimulant use on their own. Cue-exposure therapy hasn't shown reliable benefit.\nRemember: Stimulants (methamphetamine, cocaine) → contingency management. The reward must be immediate, consistent and tied to verified behavior.",
-    "ref": "De Crescenzo et al., Comparative efficacy and acceptability of psychosocial interventions for cocaine and amphetamine addiction, PLoS Medicine (2018) · SAMHSA, Treatment of Stimulant Use Disorders (2020)"
+    "why": "Contingency management provides timely rewards for a verified behavior, such as a stimulant-negative urine test. It has the strongest evidence for reducing stimulant use. CBT, community reinforcement and the Matrix Model are recommended options to use alongside it.",
+    "ref": "ASAM/AAAP Clinical Practice Guideline on the Management of Stimulant Use Disorder (2024), recommendations 5–6"
   },
   {
     "id": "cl-058",
@@ -687,11 +687,11 @@ addQuestions("claude", [
     "exam": 3,
     "d": "adv",
     "topic": "Clozapine and mild neutropenia",
-    "stem": "A 34-year-old man has taken clozapine for 9 months with a good response. His routine absolute neutrophil count (ANC) is 1,250/µL; 2 weeks ago it was 2,600/µL. He feels well and has no fever or sore throat. He doesn't have benign ethnic neutropenia. According to the clozapine label, what should the PMHNP do?",
-    "opts": ["Continue clozapine and check the ANC three times a week", "Stop clozapine permanently and never rechallenge", "Hold clozapine and check the ANC every day", "Continue clozapine and keep checking every 2 weeks"],
+    "stem": "A patient has responded to clozapine for nine months and has no history of benign ethnic neutropenia (Duffy-null associated neutrophil count). The absolute neutrophil count (ANC) falls from 2,600 to 1,250/µL. A repeat count the next morning is 1,220/µL. The patient is afebrile and feels well. Which plan follows the U.S. label?",
+    "opts": ["Continue clozapine and obtain an ANC three times weekly", "Continue clozapine and return to weekly ANC testing", "Interrupt clozapine and obtain an ANC daily", "Interrupt clozapine and repeat the ANC in one week"],
     "ans": 0,
-    "why": "For patients without benign ethnic neutropenia, the clozapine label calls an ANC of 1,000–1,499/µL mild neutropenia. The plan is to continue clozapine and check the ANC three times a week until it's back to 1,500 or higher, then return to the usual schedule. At each check, ask about fever and signs of infection, and look for other causes, such as a viral illness or another drug.\nWhy not the others: Even severe neutropenia (below 500) doesn't rule out ever using clozapine again; a rechallenge can be considered when the benefit outweighs the risk. Holding clozapine and checking daily is the plan for moderate neutropenia (500–999). Keeping the every-2-week schedule ignores a real drop into the neutropenic range.\nRemember: Clozapine ANC: 1,500 or more is normal. 1,000–1,499 is mild (continue, check 3 times a week). 500–999 is moderate (hold, check daily, consult hematology). Below 500 is severe (hold, consult hematology). With benign ethnic neutropenia, 1,000 or more is that patient's normal.",
-    "ref": "Clozapine (Clozaril) US prescribing information: ANC monitoring tables for the general population and for benign ethnic neutropenia"
+    "why": "Confirm an initial ANC below 1,500/µL within 24 hours, as was done here. In the general monitoring algorithm, 1,000–1,499/µL is mild neutropenia. Continue clozapine and obtain an ANC three times weekly until it reaches at least 1,500/µL, then return to the prior interval. Interruption, hematology consultation and daily counts apply to moderate neutropenia (500–999/µL).",
+    "ref": "Clozapine U.S. prescribing information, Table 1, ANC-based dosage modifications and testing frequency"
   },
   {
     "id": "cl-064",
@@ -720,11 +720,11 @@ addQuestions("claude", [
     "exam": 3,
     "d": "adv",
     "topic": "QTc above 500 ms",
-    "stem": "A 58-year-old woman has taken citalopram 40 mg daily for a year. After she starts ondansetron for nausea, an ECG shows a QTc of 512 ms; 3 months ago it was 448 ms. Her potassium is 3.2 mEq/L. She has no palpitations or fainting. What is the best plan?",
-    "opts": ["Continue both drugs, since a QTc under 520 ms is normal in women", "Stop ondansetron, correct potassium and magnesium, and lower or switch citalopram", "Replace ondansetron with haloperidol and keep the same citalopram dose", "Continue both drugs and repeat the ECG at her yearly physical"],
+    "stem": "A 58-year-old on citalopram 40 mg daily is being monitored in the hospital after a QTc of 512 ms. Ondansetron has been stopped and potassium and magnesium normalized. Two subsequent ECGs show QTc intervals of 508 and 510 ms. She denies palpitations and syncope. Which citalopram plan follows FDA guidance?",
+    "opts": ["Reduce to 20 mg and repeat the ECG before discharge", "Discontinue citalopram and continue urgent cardiac evaluation", "Resume 40 mg once the QTc is below 520 ms on telemetry", "Maintain the dose with daily ECGs while she is asymptomatic"],
     "ans": 1,
-    "why": "A QTc above 500 ms, or a rise of more than 60 ms from baseline, signals a high risk of torsades de pointes. She has both, plus low potassium and two QT-prolonging drugs: citalopram, whose effect is dose-dependent, and ondansetron. Stop what can be stopped, correct potassium and magnesium, lower citalopram or switch to an antidepressant with less QT effect, such as sertraline, and repeat the ECG.\nWhy not the others: A QTc over 500 ms is abnormal for anyone; prolongation starts at about 450 ms in men and 460 ms in women. Haloperidol also prolongs the QT interval, so that swap keeps the risk. Waiting a year leaves a high-risk finding untreated.\nRemember: QTc: prolonged at about 450 ms (men) or 460 ms (women). Over 500 ms, or a rise of more than 60 ms, means high torsades risk: stop or switch the drug and correct potassium and magnesium. Citalopram maximum: 40 mg a day, or 20 mg a day over age 60.",
-    "ref": "Drew et al., Prevention of Torsade de Pointes in Hospital Settings: AHA/ACCF Scientific Statement, Circulation (2010) · FDA Drug Safety Communication: citalopram and abnormal heart rhythms (2011, revised 2012)"
+    "why": "Persistent QTc measurements above 500 ms warrant discontinuing citalopram because of the risk of torsades de pointes. This threshold still applies after correcting electrolytes and removing a second QT-prolonging drug. Reducing to 20 mg addresses dose-related risk but falls short of the labeled action for persistent prolongation.",
+    "ref": "FDA citalopram prescribing information §5.2 · AHA/ACCF, Prevention of Torsade de Pointes in Hospital Settings (2010)"
   },
   {
     "id": "cl-067",
@@ -786,11 +786,11 @@ addQuestions("claude", [
     "exam": 3,
     "d": "adv",
     "topic": "Prediabetes and weight gain on antipsychotics",
-    "stem": "A 27-year-old man with schizophrenia started olanzapine 12 weeks ago and is doing much better. His weight has gone from 70 kg to 76 kg. His fasting glucose is 112 mg/dL, hemoglobin A1c is 6.1% and triglycerides are 190 mg/dL. How should the PMHNP interpret these results?",
-    "opts": ["Type 2 diabetes; start insulin and stop olanzapine today", "Normal for someone on an antipsychotic; recheck in 5 years", "Expected early weight gain that will reverse on its own", "Prediabetes and significant weight gain; consider a switch or metformin"],
+    "stem": "Twelve weeks after starting olanzapine, a 27-year-old weighs 76 kg, up from 70 kg. Fasting plasma glucose is 112 mg/dL and A1c is 6.1%. The clinic tracks weight increases of at least 7% from baseline. How should the PMHNP classify these findings?",
+    "opts": ["Both glucose measures indicate diabetes and weight gain meets the threshold", "Only the A1c indicates prediabetes and weight gain meets the threshold", "Both glucose measures indicate prediabetes and weight gain is below threshold", "Both glucose measures indicate prediabetes and weight gain meets the threshold"],
     "ans": 3,
-    "why": "A fasting glucose of 100–125 mg/dL or an A1c of 5.7–6.4% is prediabetes; diabetes starts at 126 mg/dL or 6.5%. His weight is up about 9% (6 of 70 kg), and a gain of 5% or more is clinically significant. It's time to act: lifestyle support, a switch to a lower-risk antipsychotic (weighed against his good response) or adding metformin, which can limit antipsychotic weight gain. A triglyceride level of 150 or more is also a criterion for metabolic syndrome.\nWhy not the others: His values don't reach the diabetes thresholds, and insulin isn't the first step. These results aren't normal just because he takes an antipsychotic, and waiting 5 years would miss progression to diabetes. Weight gain on olanzapine usually continues rather than reversing.\nRemember: Prediabetes: fasting glucose 100–125 or A1c 5.7–6.4%. Diabetes: 126 or more, or 6.5% or more. Weight gain of 5% or more means act. Weigh monthly for 3 months, then every 3 months; check glucose and lipids at about 3 months, then yearly.",
-    "ref": "American Diabetes Association, Standards of Care in Diabetes: Diagnosis and Classification · Consensus development conference on antipsychotic drugs and obesity and diabetes (ADA/APA/AACE/NAASO), Diabetes Care (2004)"
+    "why": "Fasting glucose of 100–125 mg/dL and A1c of 5.7–6.4% are both in the prediabetes range. Dividing the 6 kg gain by the starting weight of 70 kg gives 8.6%, above the clinic’s threshold. The absolute change of 6 kg can be misleading if read as a percentage. Address metabolic risk while reviewing how well olanzapine is working.",
+    "ref": "ADA Standards of Care in Diabetes, Diagnosis and Classification · Zyprexa U.S. prescribing information, Metabolic Changes"
   },
   {
     "id": "cl-073",
@@ -852,11 +852,11 @@ addQuestions("claude", [
     "exam": 3,
     "d": "adv",
     "topic": "CIWA-Ar score thresholds",
-    "stem": "A medical unit uses a symptom-triggered protocol for alcohol withdrawal. Four patients have just been scored on the CIWA-Ar. Which patient most clearly needs a benzodiazepine dose now?",
-    "opts": ["Score 3: mild anxiety, no tremor, normal vital signs", "Score 7: slight tremor with arms out, moist palms", "Score 4: asks for diazepam; no tremor or sweating", "Score 18: obvious tremor, drenching sweats, pacing"],
+    "stem": "A medically monitored patient in alcohol withdrawal is oriented, communicates reliably and has no hallucinations or seizure history. The CIWA-Ar score has risen from 8 to 18. The unit uses the ASAM example severity ranges and symptom-triggered treatment. There is no contraindication to benzodiazepines. Which assessment and plan fit best?",
+    "opts": ["Moderate withdrawal, continue supportive care until the score reaches 19", "Severe withdrawal, initiate the unit’s front-loading regimen", "Complicated withdrawal, switch to the delirium monitoring protocol", "Moderate withdrawal, give a benzodiazepine and reassess"],
     "ans": 3,
-    "why": "The CIWA-Ar rates 10 signs and symptoms, for a maximum score of 67. In typical symptom-triggered protocols, scores under about 8–10 mean minimal withdrawal: no medication, but keep reassessing. Scores of about 8–15 mean moderate withdrawal and are treated. Scores over 15 mean severe withdrawal, with a higher risk of seizures and delirium tremens. A score of 18 meets every common threshold, so give the dose now and reassess often.\nWhy not the others: Scores of 3, 7 and 4 fall below the usual dosing threshold, so the plan is to reassess, not to medicate. Asking for diazepam isn't a sign of withdrawal; the scale rates observed signs and reported symptoms.\nRemember: CIWA-Ar: under 8–10 minimal; about 8–15 moderate; over 15 severe (risk of seizures and delirium tremens). It measures current withdrawal and needs a patient who can communicate. Give thiamine.",
-    "ref": "Sullivan et al., Assessment of alcohol withdrawal: the revised Clinical Institute Withdrawal Assessment for Alcohol scale (CIWA-Ar), British Journal of Addiction (1989) · ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (2020)"
+    "why": "In ASAM’s example ranges, 10–18 is moderate and 19 or higher is severe. Pharmacotherapy is indicated for moderate withdrawal, with benzodiazepines first line. Waiting for a score of 19 delays treatment. Clinical findings such as seizures or delirium can change management regardless of the score.",
+    "ref": "ASAM Clinical Practice Guideline on Alcohol Withdrawal Management (2020), Table 1 and recommendations V.16, V.23–24"
   },
   {
     "id": "cl-079",
@@ -941,9 +941,9 @@ addQuestions("claude", [
     "d": "adv",
     "topic": "PDSA cycle",
     "stem": "A clinic wants more patients seen within 7 days of a psychiatric hospital discharge. The team predicts that a reminder call 2 days before the appointment will raise the rate from 45% to 60%, and one nurse makes the calls for 3 weeks. In the Plan-Do-Study-Act model, what should the team do next?",
-    "opts": ["Roll out the reminder calls across the whole system right away", "Compare the 3-week results with the team's prediction", "Start over with a new plan, since 3 weeks is too short to learn from", "Write a policy requiring the calls before reviewing any data"],
+    "opts": ["Repeat the test with a second nurse on the evening shift", "Compare the observed follow-up rate with the predicted rate", "Move the reminder call closer to the appointment date", "Extend the trial to include discharges from a second unit"],
     "ans": 1,
-    "why": "PDSA cycles test changes on a small scale. Plan: describe the change, predict the result and decide how to measure it. Do: run the test and collect the data. Study: compare the results with the prediction and note what was learned. Act: adopt, adapt or abandon the change, then plan the next cycle. The test has been done, so the next step is Study.\nWhy not the others: Spreading the change system-wide before studying it skips Study and Act and can spread something that doesn't work. Short tests are the point of PDSA, and their data are worth studying. Writing a policy before reviewing results means acting without evidence.\nRemember: PDSA: Plan (predict), Do (small test), Study (compare with the prediction), Act (adopt, adapt or abandon). Use small, fast, repeated cycles.",
+    "why": "The team has finished the Do step of its first test. During Study, it compares actual results with its prediction and examines unexpected findings. Changing call timing or testing on another shift can follow once the team uses those findings to plan its next cycle.",
     "ref": "Institute for Healthcare Improvement, How to Improve: Model for Improvement and PDSA cycles · Langley et al., The Improvement Guide (2nd ed., 2009)"
   },
   {
@@ -962,11 +962,11 @@ addQuestions("claude", [
     "exam": 4,
     "d": "eth",
     "topic": "Just Culture",
-    "stem": "A staff nurse gives a patient hydroxyzine instead of the ordered hydralazine. The two drugs have similar names, are stored in neighboring bins and were pulled during a rushed shift. The patient isn't harmed. The PMHNP is the unit's clinical leader. Using a Just Culture approach, what is the best response?",
-    "opts": ["Console the nurse, report the event and fix the storage and labeling", "Discipline the nurse so staff know errors won't be tolerated", "Handle it quietly so the nurse isn't embarrassed", "Require retraining as a penalty before the nurse works again"],
+    "stem": "A nurse gives hydroxyzine instead of hydralazine from an adjacent bin. After the patient is assessed and the event reported, a review confirms an unintended selection error despite following the required checks. Using Just Culture, which response best fits the findings?",
+    "opts": ["Support the nurse and redesign the storage layout", "Coach the nurse about the risk of bypassing checks", "Require remediation for a drug knowledge deficit", "Issue a formal warning for disregard of a known risk"],
     "ans": 0,
-    "why": "Just Culture separates three kinds of behavior. Human error, an unintended slip like this mix-up, calls for consoling the person and fixing the system. At-risk behavior, a shortcut whose risk the person doesn't recognize, calls for coaching. Reckless behavior, consciously ignoring a substantial risk, calls for discipline. Here the error grew out of look-alike names and side-by-side storage, so the fix belongs in the system: separate the drugs, use tall-man lettering and report the event so others learn from it.\nWhy not the others: Punishing an honest error discourages reporting and leaves the hazard in place. Hiding the error blocks the learning that prevents the next one; errors and near misses should be reported. Retraining as a penalty treats a system problem as a knowledge problem.\nRemember: Just Culture: human error, console; at-risk behavior, coach; reckless behavior, discipline. Report errors and near misses, and fix the system.",
-    "ref": "Marx, Patient Safety and the “Just Culture”: A Primer for Health Care Executives (2001) · Institute for Safe Medication Practices, List of Confused Drug Names"
+    "why": "An unintended selection slip despite following the process is human error. Support the nurse and reduce the chance of recurrence by separating the products and making labels easier to distinguish. Coaching fits a risky shortcut, while discipline addresses conscious disregard of substantial risk. The review found neither behavior.",
+    "ref": "AHRQ Patient Safety Network, Culture of Safety · ISMP List of Confused Drug Names"
   },
   {
     "id": "cl-089",
@@ -1028,10 +1028,10 @@ addQuestions("claude", [
     "exam": 4,
     "d": "eth",
     "topic": "Social media and confidentiality",
-    "stem": "A PMHNP in a small town posts on a personal social media account after a long shift: “So proud of my patient, the high school's star goalie, for finally getting sober!” No name is included. What is the main professional problem?",
-    "opts": ["None, because the patient's name wasn't used", "None, as long as the account's privacy settings are on", "The details could identify the patient, breaching confidentiality", "Only that the tone is too informal for a clinician"],
+    "stem": "A PMHNP posts a story about a patient’s substance use recovery to a closed online group of clinicians outside the treatment team. The post omits names and dates but describes the patient as the sole goalie on a small town’s championship team. The PMHNP has no authorization to share the story. Which issue most directly determines whether the patient’s identity is protected?",
+    "opts": ["Whether the site verifies the professional licenses of members", "Whether the author removed the patient’s name and service dates", "Whether the remaining details could identify the patient", "Whether group rules prohibit copying or sharing the post"],
     "ans": 2,
-    "why": "Confidentiality protects any information that could identify a patient, not just a name. In a small town, a detail like “the high school's star goalie,” combined with who the PMHNP is and where they work, can reveal both who the patient is and that the patient is in treatment for substance use. Guidance from NCSBN and ANA is clear: don't post patient information or images, even without names.\nWhy not the others: Leaving out the name isn't enough when other details point to the patient. Privacy settings don't stop screenshots or sharing, and the duty of confidentiality doesn't depend on the audience. The tone isn't the core problem; the disclosure is.\nRemember: Social media: never post patient information, photos or identifying details; don't “friend” patients; report breaches you see. A HIPAA breach can also lead to discipline by the board of nursing.",
+    "why": "A distinctive role and community can identify a patient when combined, even after direct identifiers are removed. The disclosure links that person to sensitive treatment information. Professional membership and restrictions on reposting do not prevent recognition by someone who sees the original post.",
     "ref": "NCSBN, A Nurse's Guide to the Use of Social Media · ANA, Code of Ethics for Nurses with Interpretive Statements (2015), Provision 3.1"
   },
   {
@@ -1105,10 +1105,10 @@ addQuestions("claude", [
     "exam": 5,
     "d": "dx",
     "topic": "ADHD in preschoolers",
-    "stem": "A 4½-year-old boy has severe hyperactivity and impulsivity at home and at preschool, and he meets the criteria for ADHD. His parents ask about treatment. What does the American Academy of Pediatrics (AAP) recommend first?",
-    "opts": ["Methylphenidate, starting at a low dose", "Guanfacine extended-release at bedtime", "Parent training in behavior management", "Waiting until kindergarten, when ADHD can be confirmed"],
+    "stem": "A 4½-year-old meets criteria for ADHD with significant impairment at home and preschool. The family has tried a sticker chart on its own for two weeks. A trained parent coach and classroom behavioral support are available. What should the PMHNP recommend next under AAP guidance?",
+    "opts": ["Begin low-dose methylphenidate while the family continues the chart", "Start extended-release guanfacine and track behavior at preschool", "Arrange parent behavior training and a coordinated preschool plan", "Refer for individual play therapy and reassess with teacher ratings"],
     "ans": 2,
-    "why": "For children aged 4 to 5 with ADHD, the AAP recommends parent training in behavior management, plus behavioral help in the classroom when available, as the first treatment. Parents learn to use specific praise, clear commands, consistent consequences and routines. If behavioral treatment doesn't help enough and impairment stays moderate to severe, methylphenidate can be added.\nWhy not the others: Methylphenidate has the best medication evidence in preschoolers, but at this age it comes after behavioral treatment. Guanfacine has little evidence in preschoolers and isn't first-line. Waiting leaves an impaired child untreated; ADHD can be diagnosed from age 4, and the AAP guideline covers ages 4 to 18.\nRemember: AAP ADHD treatment by age: 4–5, parent training first, then methylphenidate if needed; 6–11, FDA-approved medication plus behavioral treatment; 12–18, medication, ideally with behavioral treatment. Parent training is also first-line for ODD.",
+    "why": "For preschool ADHD, begin with evidence-based parent training in behavior management and classroom interventions when available. Trying a sticker chart alone does not constitute an adequate trial of that treatment. Methylphenidate can be considered if impairment remains moderate to severe despite behavioral intervention.",
     "ref": "Wolraich et al., Clinical Practice Guideline for the Diagnosis, Evaluation, and Treatment of ADHD in Children and Adolescents, Pediatrics (2019)"
   },
   {
@@ -1116,11 +1116,11 @@ addQuestions("claude", [
     "exam": 5,
     "d": "eth",
     "topic": "Explaining confidentiality to a teen",
-    "stem": "A PMHNP is treating a 15-year-old boy for anxiety. After meeting with him and his mother together, the PMHNP asks to talk with him alone. Which statement best explains confidentiality to him?",
-    "opts": ["It's private, unless I'm worried you or someone else could be seriously hurt. Then I'd tell you before telling anyone.", "Everything you tell me stays just between the two of us, no matter what you tell me.", "Since you're under 18, I'll need to share what we talk about with your mom after each visit.", "Your mom has the right to read your chart, so only tell me things you'd want her to know."],
+    "stem": "A 15-year-old asks, “If I tell you something when Mom leaves, will you tell her afterward?” Which response sets appropriate expectations before the private interview?",
+    "opts": ["“Let’s go over what can stay private, when I must share information and how I can involve you.”", "“We can decide together at the end which details I have permission to share for your safety.”", "“I’ll share the part that affects your treatment with your mom and keep the personal details private.”", "“You can keep things off the record by telling me which topics you want left out of today’s note.”"],
     "ans": 0,
-    "why": "Teens share more when they know what stays private. Seeing them alone for part of each visit, and explaining confidentiality and its limits at the start, is standard practice. What they say stays private unless there's a risk of serious harm, such as suicidal intent, a plan to hurt someone, or abuse. Promising to tell the teen first, and to involve him in what's shared, keeps his trust even then.\nWhy not the others: Promising total secrecy is a promise the PMHNP can't keep if someone's safety is at risk. Telling him everything goes to his mother means he'll likely hold back. Warning him that she reads his chart discourages honesty; how much parents can see depends on state law, and many states protect some of what teens share.\nRemember: With teens: see them alone, explain confidentiality and its limits up front, and break it only for safety (danger to self or others, or abuse), telling the teen first when possible.",
-    "ref": "Society for Adolescent Health and Medicine, Confidential Health Care for Adolescents: position paper · AMA Code of Medical Ethics, Opinion 2.2.2, Confidential Health Care for Minors"
+    "why": "Explain privacy and its legal and safety limits before asking sensitive questions. Involve the adolescent in any necessary disclosure whenever possible. The adolescent’s permission cannot be a condition of required reporting, and parental access varies with the applicable law and type of care.",
+    "ref": "AAP, Confidentiality in the Care of Adolescents (2024) · AMA Code of Medical Ethics, Opinion 2.2.2"
   },
   {
     "id": "cl-103",
@@ -1149,11 +1149,11 @@ addQuestions("claude", [
     "exam": 5,
     "d": "psy",
     "topic": "Responding to self-harm in a teen",
-    "stem": "A 14-year-old girl rolls up her sleeve to show fresh, shallow cuts on her forearm and says, “It's the only thing that helps when I feel like this.” Which response by the PMHNP is most therapeutic?",
-    "opts": ["You need to promise me that you won't cut yourself again before our next visit.", "Why would you want to hurt yourself like that when you have so much going for you?", "A lot of teens go through a cutting phase like this, and it usually passes on its own.", "Cutting seems to help you get through really painful feelings. What happens right before you cut?"],
+    "stem": "After wound care and a suicide risk assessment, a 14-year-old who reports self-injury says, “It’s the only thing that helps when I feel like this.” The PMHNP wants to understand how the most recent episode unfolded before selecting a coping skill. Which response best begins that work?",
+    "opts": ["“When that feeling comes back, who would be easiest to reach for support?”", "“What helped on a day when you felt this way and got through it safely?”", "“Could we try a grounding exercise together and see what changes for you?”", "“That sounds painful. What was happening just before the urge began?”"],
     "ans": 3,
-    "why": "Nonsuicidal self-injury often works as a way to relieve overwhelming emotions. A calm, nonjudgmental response that validates the feeling (not the behavior) and explores what triggers it keeps her talking. Asking what happens just before she cuts starts a chain analysis, the basis for teaching safer coping skills. The PMHNP should also ask directly about suicidal thoughts, since self-injury raises later suicide risk, and check the wounds.\nWhy not the others: No-harm promises don't keep patients safe and can lead them to hide self-injury. A “why” question, especially with a lecture attached, sounds judgmental and puts her on the defensive. Calling it a phase minimizes real distress and a real risk factor.\nRemember: Self-injury: stay calm, validate the feeling, explore triggers, always assess suicide risk, and involve caregivers in a safety plan. Treat with DBT-informed skills. Safety plans have replaced no-harm contracts.",
-    "ref": "Nock, Self-injury, Annual Review of Clinical Psychology (2010) · Stanley & Brown, Safety Planning Intervention: a brief intervention to mitigate suicide risk, Cognitive and Behavioral Practice (2012)"
+    "why": "A behavior chain analysis reconstructs a specific episode, including the prompting event, thoughts, feelings, actions and consequences. This response validates the distress and identifies where the sequence began. Exploring exceptions, arranging support and practicing skills can help once the sequence is understood. Continue to reassess safety.",
+    "ref": "Linehan, Cognitive-Behavioral Treatment of Borderline Personality Disorder, behavioral analysis · NICE NG225, Self-harm, psychosocial assessment"
   },
   {
     "id": "cl-106",
@@ -1193,10 +1193,10 @@ addQuestions("claude", [
     "exam": 5,
     "d": "adv",
     "topic": "When a child discloses abuse",
-    "stem": "During a session, an 8-year-old girl says her mother's boyfriend touches her private parts and told her it's their secret. What is the PMHNP's best response?",
-    "opts": ["Are you sure? Sometimes kids mix up what really happened, so let's think about it.", "Thank you for telling me. It's not your fault, and I'm going to get help to keep you safe.", "Can you show me on this doll exactly where and how he touched you?", "I promise I won't tell anyone about this unless you tell me it's OK."],
+    "stem": "An 8-year-old tells the PMHNP that a caregiver touched her private parts and told her to keep it secret. She asks, “Am I in trouble for telling?” Which response is most appropriate as the PMHNP arranges protection and required reporting?",
+    "opts": ["“You did well to tell me. Could we go through it again so I get the details right?”", "“I’m glad you told me. It wasn’t your fault. I’ll get help to keep you safe.”", "“I understand you’re worried. Let’s decide together whether to tell another adult.”", "“You’re safe here. Would it help to tell the story to your caregiver with me?”"],
     "ans": 1,
-    "why": "When a child discloses abuse, stay calm, believe and thank her, tell her it isn't her fault, and be honest that you'll get help to keep her safe. Don't promise secrecy, and keep questions to what's needed for the report; detailed questioning belongs to a trained forensic interviewer, because leading questions can distress the child and weaken the case. Write down her exact words, then report to child protective services or the police as state law requires.\nWhy not the others: Doubting her can silence her, and she may not tell anyone again. Asking her to demonstrate on a doll is leading, and it's the forensic interviewer's job. Promising secrecy is a promise the PMHNP can't keep, because the report is mandatory.\nRemember: When a child discloses abuse: listen, believe, thank, reassure (“it's not your fault”), don't promise secrecy, don't interrogate, write down her exact words, and report. Reasonable suspicion is enough to report.",
+    "why": "Respond to fear and self-blame, explain that help is coming and avoid promising secrecy. Obtain the minimal facts needed for immediate care and reporting, and document the child’s own words. Repeated questioning can add distress and complicate a later forensic interview. Reporting suspected abuse follows applicable law.",
     "ref": "Jenny & Crawford-Jakubiak, The evaluation of children in the primary care setting when sexual abuse is suspected, AAP clinical report, Pediatrics (2013) · Child Welfare Information Gateway, Mandatory Reporters of Child Abuse and Neglect"
   },
   {
@@ -1237,11 +1237,11 @@ addQuestions("claude", [
     "exam": 5,
     "d": "psy",
     "topic": "Explaining death to a young child",
-    "stem": "A 5-year-old girl's father died suddenly last night. Her mother asks the PMHNP how to tell her. Which explanation should the PMHNP suggest?",
-    "opts": ["Daddy went to sleep last night, and he won't be waking up again.", "Daddy went away on a very long trip, but he's still watching over you.", "Daddy died. His body stopped working, and he can't come back. It wasn't because of anything you did.", "God needed Daddy in heaven even more than we needed him here."],
+    "stem": "A 5-year-old whose father died says, “I was mad at Daddy. If I’m good today will he come back?” Which reply best addresses both parts of the child’s thinking?",
+    "opts": ["“Daddy loved you even when you got angry. We can look at his pictures whenever you want.”", "“Daddy’s body stopped working and he can’t come back. I’m here to take care of you.”", "“Being angry didn’t make Daddy die. His body stopped working and he can’t come back.”", "“You didn’t do anything wrong. Lots of children feel angry and sad when a parent dies.”"],
     "ans": 2,
-    "why": "Children aged about 2 to 7 are in Piaget's preoperational stage. They think concretely, take words literally, and use magical, egocentric thinking, so they may believe their thoughts or behavior caused a death. Simple, honest words (“died”), a concrete explanation that the body stopped working and he can't come back, and reassurance that it isn't her fault fit how she thinks. Expect the same questions again and again; young children are still learning that death is permanent.\nWhy not the others: Saying he went to sleep can make her afraid of going to sleep. A long trip implies he'll come back, and she may wait for him. Saying God needed him more can confuse or frighten her, or make her worry that others she loves will be taken too.\nRemember: Piaget: sensorimotor (0–2, object permanence), preoperational (2–7, magical and egocentric thinking), concrete operational (7–11, conservation and logic about real things), formal operational (12 and up, abstract thinking). Most children understand that death is permanent and universal by about age 7.",
-    "ref": "Piaget & Inhelder, The Psychology of the Child (1969) · Schonfeld & Demaria, Supporting the grieving child and family, AAP clinical report, Pediatrics (2016)"
+    "why": "The child connects an angry thought with the death and believes good behavior might reverse it. Address both magical thinking and the permanence of death with simple language. Explaining that the body stopped working addresses permanence but can leave the child feeling responsible.",
+    "ref": "AAP, Supporting the Grieving Child and Family · HealthyChildren.org, How Children Understand Death"
   },
   {
     "id": "cl-114",
@@ -1281,11 +1281,11 @@ addQuestions("claude", [
     "exam": 5,
     "d": "sci",
     "topic": "Talking with a parent about what causes ADHD",
-    "stem": "The mother of a 7-year-old boy who was just diagnosed with ADHD says, “I keep thinking I caused this by letting him have so much screen time.” Which response by the PMHNP is best?",
-    "opts": ["Screen time is the main cause, so cutting it back should fix most of his symptoms.", "ADHD is largely inherited, not caused by parenting or screens. Let's focus on what will help him now.", "Don't worry about it. What's done is done, and you can't change the past.", "Why did you let him have so much screen time in the first place?"],
+    "stem": "A 7-year-old with ADHD now sleeps longer and finishes more homework after the family moved gaming to earlier in the day. His father also has ADHD. His mother asks, “Does this mean I caused his ADHD by letting him play at night?” Which response best interprets the change?",
+    "opts": ["“The improvement suggests that sleep loss was the primary cause of his inattention at home and school.”", "“The new routine may be helping his attention. It doesn’t tell us what caused his ADHD.”", "“Because his attention improved, we should reconsider the diagnosis before continuing treatment.”", "“Because ADHD runs in his family, his screen habits are unlikely to have affected his attention.”"],
     "ans": 1,
-    "why": "ADHD is one of the most heritable psychiatric disorders: twin studies put heritability at about 70 to 80%. Other risk factors include prematurity, low birth weight, and prenatal exposure to tobacco or alcohol. Parenting style and screen time don't cause ADHD, though structure and routines help manage it. Correcting the misbelief with accurate information, while acknowledging her worry and moving to the plan, eases her guilt and strengthens the treatment alliance.\nWhy not the others: Blaming screen time is inaccurate and sets up false hopes. “Don't worry” brushes off her concern without correcting the misbelief. A “why” question sounds accusing and adds to her guilt.\nRemember: ADHD heritability is about 70–80%, so parents and siblings are often affected; ask about family history. Psychoeducation for the family is part of every ADHD treatment plan.",
-    "ref": "Faraone & Larsson, Genetics of attention deficit hyperactivity disorder, Molecular Psychiatry (2019) · Faraone et al., The World Federation of ADHD International Consensus Statement, Neuroscience & Biobehavioral Reviews (2021)"
+    "why": "Genetic susceptibility and the effect of sleep on attention can coexist. Associations between digital media use and ADHD symptoms can run in both directions. Improvement after a schedule change cannot establish a single cause or rule out ADHD. Acknowledge the parent’s effort and continue tracking functioning at home and school.",
+    "ref": "Longitudinal associations between digital media use and ADHD symptoms, systematic review, PMID 36562860 · CDC, ADHD in Children · Faraone & Larsson, Genetics of ADHD, PMID 29892054"
   },
   {
     "id": "cl-118",
@@ -1314,11 +1314,11 @@ addQuestions("claude", [
     "exam": 5,
     "d": "adv",
     "topic": "Stopping guanfacine",
-    "stem": "A 12-year-old girl with ADHD and tics takes guanfacine extended-release 3 mg daily. Her family is leaving on a 2-week summer trip, and her mother asks whether she can skip the medicine while they're away. What should the PMHNP advise?",
-    "opts": ["Don't stop it suddenly; blood pressure and heart rate can rebound, so it needs a taper", "Stopping it all at once is fine, because it isn't a stimulant", "Double the dose on travel days to make up for any missed doses", "Switch to clonidine for the trip, at the same milligram dose"],
+    "stem": "A 12-year-old taking guanfacine extended-release 3 mg daily for ADHD will discontinue it because of persistent daytime sedation. Blood pressure and pulse are stable. Which plan follows the U.S. prescribing information?",
+    "opts": ["Reduce by 1 mg every 3 to 7 days and monitor blood pressure and pulse", "Reduce by 1 mg every day and monitor blood pressure and pulse", "Give 3 mg on alternate days for a week, then stop and recheck vital signs", "Reduce to 1 mg daily for a week, then stop and recheck vital signs"],
     "ans": 0,
-    "why": "Guanfacine and clonidine are alpha-2 agonists that lower blood pressure and heart rate. Stopping them abruptly can cause rebound high blood pressure, a fast heart rate and anxiety, so they're tapered; for guanfacine extended-release, by no more than 1 mg every 3 to 7 days. Unlike a stimulant, an alpha-2 agonist shouldn't get a “drug holiday.” Common side effects are sleepiness, fatigue, dizziness and low blood pressure.\nWhy not the others: Not being a stimulant is exactly why a sudden stop is risky: the rebound comes from its effect on blood pressure. Doubling doses risks low blood pressure, fainting and heavy sedation. Clonidine is much more potent per milligram (doses are in tenths of a milligram), so a same-milligram switch would be dangerous.\nRemember: Alpha-2 agonists (guanfacine ER, clonidine ER): non-controlled ADHD medicines that also help tics. Check blood pressure and pulse, warn about sedation, and taper to stop. Stimulants, by contrast, can be paused for breaks.",
-    "ref": "Guanfacine extended-release (Intuniv) US prescribing information · Clonidine extended-release (Kapvay) US prescribing information"
+    "why": "Taper extended-release guanfacine by no more than 1 mg every 3 to 7 days, monitoring pulse and blood pressure. Starting at 3 mg, the first step is 2 mg daily. Going straight to 1 mg removes 2 mg at once and increases the risk of rebound hypertension and tachycardia.",
+    "ref": "Intuniv U.S. prescribing information, Discontinuation of Treatment and Rebound Hypertension"
   },
   {
     "id": "cl-121",

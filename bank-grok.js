@@ -21,16 +21,16 @@ addQuestions("grok", [
     "exam": 1,
     "d": "adv",
     "topic": "AIMS monitoring for tardive movements",
-    "stem": "A 64-year-old with schizophrenia has taken risperidone for five years. During today's visit the patient has new repetitive lip puckering and the tongue pushes into the cheek. Psychosis has been stable. Which tool is designed to rate these movements?",
+    "stem": "A patient taking risperidone has mild arm rigidity and new repetitive chewing, lip puckering and tongue movements. The patient denies inner restlessness. Which instrument is best suited to follow the oral movements over successive visits?",
     "opts": [
-      "CIWA-Ar",
-      "PHQ-9",
-      "MMSE",
-      "AIMS"
+      "Simpson–Angus Scale",
+      "Barnes Akathisia Rating Scale",
+      "Brief Psychiatric Rating Scale",
+      "Abnormal Involuntary Movement Scale"
     ],
     "ans": 3,
-    "why": "The Abnormal Involuntary Movement Scale (AIMS) rates tongue, face, jaw, trunk, and limb movements so tardive dyskinesia can be found and followed. CIWA-Ar rates alcohol withdrawal, the PHQ-9 rates depression, and the MMSE is a cognitive screen. A stable psychiatric illness does not replace a movement exam once these signs appear.",
-    "ref": "Abnormal Involuntary Movement Scale (NIMH)"
+    "why": "The Abnormal Involuntary Movement Scale (AIMS) rates dyskinetic movements, including those of the lips, jaw and tongue. The Simpson–Angus Scale could help quantify the coexisting parkinsonian rigidity. The Barnes scale focuses on akathisia, a different movement syndrome.",
+    "ref": "APA schizophrenia practice guideline, Tardive Dyskinesia · AIMS, Simpson–Angus and Barnes rating scales"
   },
   {
     "id": "grok-003",
@@ -85,48 +85,48 @@ addQuestions("grok", [
     "exam": 1,
     "d": "sci",
     "topic": "NMDA hypofunction and psychosis",
-    "stem": "A healthy volunteer receives a single dose of ketamine in a research lab. Within an hour the volunteer hears voices, withdraws from the interviewer, and cannot hold a thought. Which drug action best accounts for this schizophrenia-like state?",
+    "stem": "In a research study a healthy volunteer develops transient perceptual changes, social withdrawal and disorganized thinking after receiving ketamine. Which receptor action is most closely linked to the use of ketamine as a model for these symptoms?",
     "opts": [
-      "NMDA-glutamate receptor blockade",
-      "Opening of the GABA-A chloride channel",
-      "Tuberoinfundibular dopamine D2 blockade",
-      "Blockade of histamine H1 receptors"
+      "Noncompetitive antagonism at NMDA receptors",
+      "Positive allosteric modulation at GABA-A receptors",
+      "Partial agonism at dopamine D2 receptors",
+      "Agonism at serotonin 5-HT2A receptors"
     ],
     "ans": 0,
-    "why": "Drugs that block NMDA receptors, such as phencyclidine and ketamine, can produce both positive and negative psychotic symptoms in people without schizophrenia. That finding is the basis of the glutamate-hypofunction model. GABA-A opening is the benzodiazepine mechanism and is calming rather than psychotogenic. Histamine blockade causes sedation, not this syndrome.",
-    "ref": "NMDA hypofunction model of schizophrenia"
+    "why": "Ketamine blocks NMDA receptor channels and can transiently produce several features of psychosis. Serotonergic hallucinogens can also alter perception, but their characteristic 5-HT2A mechanism differs from ketamine’s. Benzodiazepines enhance the response to GABA at GABA-A receptors.",
+    "ref": "Krystal et al., Subanesthetic Effects of the Noncompetitive NMDA Antagonist, Ketamine, in Humans · PMC3852889"
   },
   {
     "id": "grok-007",
     "exam": 1,
     "d": "adv",
     "topic": "Delirium versus a chronic cognitive disorder",
-    "stem": "An 86-year-old is one day after hip-fracture repair. Last week the patient paid bills and followed conversations. Today attention drifts, the patient is lucid at breakfast, and by noon the patient cannot say where they are. Which finding most supports delirium rather than Alzheimer disease?",
+    "stem": "A 79-year-old with documented Alzheimer disease becomes intermittently disoriented after surgery. Family members disagree about whether the dementia has progressed. Which finding most strongly supports a superimposed delirium?",
     "opts": [
-      "The change started yesterday and waxes and wanes.",
-      "Recent events are harder to recall than childhood events.",
-      "Thinking has slipped gradually over the past six years.",
-      "The patient can sustain attention throughout the interview."
+      "Since yesterday, attention varies from following a conversation to losing track of each question.",
+      "The patient needs reminders about recent visits but accurately describes events from early adulthood.",
+      "The patient repeats questions about the operation and has difficulty recalling new staff members’ names.",
+      "The patient cannot manage bills or medications independently and needs cues during familiar routines."
     ],
     "ans": 0,
-    "why": "Delirium is an acute change in attention and awareness that often fluctuates over hours. A six-year decline, with recent memory fading before remote memory and with attention relatively spared, fits a chronic neurocognitive disorder such as Alzheimer disease instead. The sudden course is the feature that should drive an immediate search for a medical cause.",
-    "ref": "DSM-5-TR, Delirium; Confusion Assessment Method"
+    "why": "The key is an acute, fluctuating decline in attention relative to baseline. Memory and functional deficits can reflect the patient’s underlying dementia. A new disturbance of attention after surgery warrants prompt evaluation for a medical cause even when dementia is already established.",
+    "ref": "Merck Manual Professional, Delirium · DSM-5-TR, Delirium"
   },
   {
     "id": "grok-008",
     "exam": 1,
     "d": "eth",
     "topic": "Civil commitment criteria",
-    "stem": "Which adult best meets the usual criteria for involuntary psychiatric hospitalization?",
+    "stem": "A jurisdiction permits involuntary evaluation for inability to meet basic needs when mental illness creates a substantial risk of serious physical harm and effective community protection is unavailable. Four adults with psychosis decline admission. Which finding most strongly supports using this criterion?",
     "opts": [
-      "A person who will not eat because food is \"poisoned,\" has eaten almost nothing for days, walks into traffic, and refuses voluntary care.",
-      "A person with long-standing false beliefs who lives in a staffed home, eats, takes medicine, and has hurt no one.",
-      "A person with no mental disorder who consistently declines shelter and sleeps outdoors.",
-      "A person who disputes the charted diagnosis, keeps every appointment, and is safe at home."
+      "The patient refuses all fluids as contaminated, is becoming dehydrated and rejects even sealed drinks brought by family.",
+      "The patient will eat only factory-sealed meals, which a relative supplies daily, and weight and hydration remain stable.",
+      "The patient has an eviction notice and declines a shelter but accepts an available supervised room with meals.",
+      "The patient cannot shop independently but accepts delivered meals and has a home visit scheduled for tomorrow."
     ],
     "ans": 0,
-    "why": "Civil commitment generally requires a mental disorder plus danger to self, danger to others, or an inability to meet basic needs, when voluntary care is refused. Starvation driven by a delusion, plus walking into traffic, meets that standard. A person who can live safely cannot be confined for an unusual belief alone, and homelessness without a mental disorder is not a commitment criterion.",
-    "ref": "O'Connor v. Donaldson; typical state civil-commitment standards"
+    "why": "The belief about contaminated fluids is preventing adequate fluid intake despite a concrete attempt to provide a safe alternative. Emerging dehydration also requires urgent medical care. The other patients are using supports that address the need in question. Laws vary, so apply the criteria stated in the case.",
+    "ref": "SAMHSA, Civil Commitment and the Mental Health Care Continuum · Massachusetts General Laws, ch. 123, §1"
   },
   {
     "id": "grok-009",
@@ -149,15 +149,15 @@ addQuestions("grok", [
     "exam": 1,
     "d": "psy",
     "topic": "All-or-nothing thinking",
-    "stem": "A parent in cognitive behavioral therapy says, \"If this birthday dinner is not perfect, I have failed completely as a parent.\" The parent can see no middle ground. Which cognitive distortion is this?",
+    "stem": "After a family dinner, a parent in CBT says, “I believe my family when they praise the dinner, but I burned one dish. Unless every dish was right, the evening was a complete failure.” Which distortion is most directly expressed?",
     "opts": [
-      "Mind reading",
-      "Personalization",
-      "All-or-nothing thinking",
-      "A should statement"
+      "Discounting the positive",
+      "Overgeneralization",
+      "Dichotomous thinking",
+      "Catastrophizing"
     ],
     "ans": 2,
-    "why": "All-or-nothing thinking sorts an event into extremes, here perfect success or total failure, with no room for a flawed but adequate dinner. A should statement would sound like \"I must never disappoint anyone.\" Mind reading assumes you know another person's thoughts, and personalization takes blame for an outcome outside your control.",
+    "why": "The parent allows only two outcomes, perfection or failure. Discounting the positive would involve dismissing the favorable evidence itself, while here the parent acknowledges it. The statement makes no prediction about future dinners or lasting harm.",
     "ref": "Beck, Cognitive Therapy and the Emotional Disorders, dichotomous thinking"
   },
   {
@@ -181,16 +181,16 @@ addQuestions("grok", [
     "exam": 1,
     "d": "adv",
     "topic": "Brief intervention for hazardous drinking",
-    "stem": "A 44-year-old comes for trouble falling asleep and daytime worry. The AUDIT score is 10. The patient has no withdrawal, blackouts, or missed work, and has not asked for addiction treatment. Which response best fits this result?",
+    "stem": "An adult’s full 10-item AUDIT score is 10. Assessment finds no withdrawal, prior treatment or evidence of alcohol dependence. The patient says, “I hadn’t thought my drinking could matter for sleep.” Which intervention best matches this screening result?",
     "opts": [
-      "Arrange inpatient monitoring for alcohol withdrawal.",
-      "Start disulfiram and require supervised daily dosing.",
-      "Discuss the drinking and ask what change the patient will try.",
-      "Hold all anxiety care until 90 AA meetings are completed."
+      "Ask the patient to keep a sleep diary and postpone discussing alcohol until the diary is complete.",
+      "Arrange a specialty addiction intake before recommending any change in drinking.",
+      "Link alcohol to sleep and agree on a goal for reducing use.",
+      "Repeat screening with the AUDIT-C before deciding whether to give advice."
     ],
     "ans": 2,
-    "why": "An AUDIT score in the hazardous range, without withdrawal or loss of control, calls for a brief intervention: link the drinking to sleep and worry, and elicit a change the patient is willing to try. Inpatient detoxification is for withdrawal risk that is not present here. Disulfiram requires a clear decision to abstain and is not the first response. Anxiety care does not have to wait for a set number of meetings.",
-    "ref": "SAMHSA, SBIRT; Babor et al., AUDIT manual, zones of use"
+    "why": "A full AUDIT score of 10 generally falls in the range for brief advice about hazardous drinking. Connecting the result to the patient’s concern can make the discussion relevant. The AUDIT-C is a shorter screen, and repeating it would add little after the full assessment.",
+    "ref": "WHO, AUDIT, Guidelines for Use in Primary Care, 2nd ed., Intervention Zones"
   },
   {
     "id": "grok-013",
@@ -341,32 +341,32 @@ addQuestions("grok", [
     "exam": 1,
     "d": "adv",
     "topic": "Private interview when abuse is possible",
-    "stem": "An 82-year-old is brought by an adult daughter, who answers every question and will not leave the room. The patient has bruises on both forearms at different stages of healing and looks at the daughter before speaking. There is no immediate medical emergency. What should the PMHNP do first?",
+    "stem": "An alert 82-year-old with bruises of different ages repeatedly looks at an adult daughter before answering. The daughter says she handles the medical details and offers to explain the bruises. There is no immediate medical emergency. Which approach best supports an accurate history?",
     "opts": [
-      "Record the daughter's account as the history of record.",
-      "Ask the daughter to stay, because a release would be required to meet alone.",
-      "Finish a cognitive screen while the daughter remains in the room.",
-      "Speak with the patient alone before completing the history."
+      "Invite both to describe each bruise together, then interview them separately about any discrepancies.",
+      "Ask the daughter for a timeline outside the room and have the patient confirm it afterward.",
+      "Perform a cognitive screen with both present before deciding whether to speak privately.",
+      "Make private time routine and obtain the two accounts separately."
     ],
     "ans": 3,
-    "why": "When a companion controls the interview and unexplained bruises are present, the first step is a private conversation with the patient. A release is not required to examine and interview your own patient alone. Accepting only the daughter's story, or finishing the visit without privacy, can hide coercion. A report follows if the private interview supports suspected abuse of a vulnerable adult.",
-    "ref": "Standard elder-abuse assessment: interview the patient alone"
+    "why": "Routine private interview time can make disclosure safer without confronting the companion. Starting with a joint account can inhibit the patient and anchor later questions to the caregiver’s story. Assess safety and follow applicable reporting requirements without waiting for proof.",
+    "ref": "American Family Physician, Detecting Elder Abuse and Neglect, Assessment and Intervention"
   },
   {
     "id": "grok-023",
     "exam": 1,
     "d": "eth",
     "topic": "Telehealth and the patient's location",
-    "stem": "A PMHNP is licensed only in Texas. An established patient is staying in Colorado this week and asks for a video visit today to refill a mood stabilizer. The patient will be physically in Colorado during the visit. What should the PMHNP do?",
+    "stem": "A patient established with a Texas PMHNP is temporarily in Colorado and requests a nonurgent video follow-up. The PMHNP holds only Texas licensure. The patient’s insurer covers the visit and the clinic has telehealth consent. What must the PMHNP verify before providing care?",
     "opts": [
-      "Hold the visit, because a Texas license covers established patients in any state.",
-      "Ask the patient to say, on camera, that they are in Texas.",
-      "Confirm that Colorado authorizes the visit before conducting it.",
-      "Send the refill with no visit, because prescribing across state lines needs no license."
+      "Whether the patient’s Texas residence keeps follow-up care under the original state’s rules",
+      "Whether the clinic’s malpractice carrier covers follow-up with patients traveling out of state",
+      "Whether Colorado law authorizes the visit by license, registration or exception",
+      "Whether the payer classifies a temporary out-of-state visit as continuity of an existing treatment plan"
     ],
     "ans": 2,
-    "why": "Telehealth is treated as occurring where the patient is located. A Texas-only license does not by itself authorize a visit with someone who is in Colorado. The PMHNP needs a Colorado license or another authorization that Colorado recognizes. Asking the patient to misstate the location does not create that authority, and a refill is still the practice of prescribing.",
-    "ref": "NCSBN guidance: nursing practice occurs where the patient is located"
+    "why": "The patient’s physical location at the time of the visit determines which additional state authority must be checked. A home address and established treatment relationship do not by themselves establish an exception. Insurance and liability coverage are separate considerations.",
+    "ref": "HHS Telehealth, Licensing Across State Lines"
   },
   {
     "id": "grok-024",
@@ -405,16 +405,16 @@ addQuestions("grok", [
     "exam": 1,
     "d": "adv",
     "topic": "Delusion versus obsession",
-    "stem": "A 36-year-old says, \"A device in my molar broadcasts my thoughts to the waiting room.\" A dental film is normal. The patient is not reassured, does not view the belief as excessive, and makes no effort to dismiss it. How should this thought content be documented?",
+    "stem": "A patient refuses to ride the bus, explaining, “When I think about something private, the passengers know exactly what went through my mind, even when I’m silent.” The patient is certain of this despite contrary evidence. Which term best describes the belief?",
     "opts": [
-      "A delusion of thought broadcasting",
-      "An obsession about dental hardware",
-      "A specific phobia of dental films",
-      "Flight of ideas set off by the word molar"
+      "Thought broadcasting",
+      "Thought insertion",
+      "Thought withdrawal",
+      "Ideas of reference"
     ],
     "ans": 0,
-    "why": "A delusion is a fixed false belief that the person does not recognize as a product of their own mind and does not try to resist. Thought broadcasting is that kind of belief. An obsession is intrusive, unwanted, and usually resisted, and the person typically senses that it is unreasonable. A normal dental film that does not shake the belief supports a delusion rather than a fear of the procedure.",
-    "ref": "DSM-5-TR glossary: delusion and obsession"
+    "why": "Thought broadcasting is the belief that other people can access one’s thoughts. Insertion and withdrawal involve thoughts being placed into or removed from the mind. Ideas of reference involve interpreting external events as personally significant.",
+    "ref": "APA Dictionary of Psychology, Thought Broadcasting, Thought Insertion and Ideas of Reference"
   },
   {
     "id": "grok-027",
@@ -469,32 +469,32 @@ addQuestions("grok", [
     "exam": 1,
     "d": "adv",
     "topic": "Benzodiazepine taper after falls",
-    "stem": "An 81-year-old has fallen twice in two months. The only psychotropic is lorazepam 1 mg at bedtime, taken for eight years for sleep. The patient is not depressed or psychotic, and a medical fall workup is underway. Which plan best reduces further harm?",
+    "stem": "An 81-year-old taking lorazepam nightly for eight years has fallen twice. A prior attempt to cut the dose in half produced tremor and severe insomnia. A medical fall evaluation is underway and there is no acute withdrawal. Which initial plan best addresses both risks?",
     "opts": [
-      "Raise lorazepam to 2 mg so nighttime waking stops.",
-      "Taper lorazepam and treat the insomnia without a new sedative.",
-      "Switch lorazepam to an equivalent bedtime dose of diazepam.",
-      "Add quetiapine 50 mg at bedtime for sleep."
+      "Convert to diazepam routinely and complete withdrawal over the next two weeks.",
+      "Start a slow, monitored taper and behavioral insomnia therapy.",
+      "Keep the current dose until sleep improves, then switch to alternate-night dosing.",
+      "Replace lorazepam with nightly zolpidem during a one-week reduction in lorazepam."
     ],
     "ans": 1,
-    "why": "Benzodiazepines are potentially inappropriate in older adults because they raise the risk of falls, confusion, and next-day sedation. A slow taper, plus behavioral treatment of insomnia, is the safer plan. Raising the dose increases risk. Diazepam lasts even longer in this age group. Adding an antipsychotic for ordinary insomnia exposes the patient to metabolic and mortality risks without treating the cause of the falls.",
-    "ref": "AGS Beers Criteria, benzodiazepines in older adults"
+    "why": "Long exposure and prior withdrawal favor an individualized slow taper with support for sleep. The joint guideline generally starts with reductions of 5% to 10% every two to four weeks, adjusted to response. Automatically switching an older adult to a longer-acting agent can add accumulation risk, and another sedative may perpetuate falls.",
+    "ref": "Joint Clinical Practice Guideline on Benzodiazepine Tapering, 2025 · AGS Beers Criteria, 2023"
   },
   {
     "id": "grok-031",
     "exam": 2,
     "d": "sci",
     "topic": "Lithium level rises after delivery",
-    "stem": "Lithium was increased during the third trimester so the level would stay near 0.8 mEq/L. The higher dose is still in place two weeks after an uncomplicated delivery. The patient now has slurred speech, vomiting, and a level of 1.8 mEq/L. Why did the level rise?",
+    "stem": "A patient needed a lithium increase late in pregnancy to maintain the same trough concentration. Two weeks after delivery, the unchanged higher dose produces a rising trough with a modest rise in creatinine toward its prepregnancy value. Hydration and sodium intake are stable. Which pharmacokinetic change best explains the trend?",
     "opts": [
-      "Breastfeeding pulls lithium out of the parent's blood, so the level should have fallen.",
-      "Kidney filtration falls after delivery, so the pregnancy dose is now too high.",
-      "Oxytocin induces CYP3A4 and concentrates lithium in the blood.",
-      "Prolactin blocks lithium absorption, which raises the measured level."
+      "An increase in oral bioavailability as gastric motility returns to baseline",
+      "A decline in glomerular filtration toward the prepregnancy rate",
+      "A fall in protein binding as pregnancy-related changes in albumin resolve",
+      "A reduction in hepatic metabolism as pregnancy-related enzyme induction wanes"
     ],
     "ans": 1,
-    "why": "Glomerular filtration rises in pregnancy, so a lithium level falls unless the dose is increased. After delivery, filtration returns toward baseline within days and the higher dose can become toxic. The postpartum plan should lower the dose and check a level soon after birth. Lithium is cleared by the kidney, not by CYP3A4, and breastfeeding does not explain a toxic level in the parent.",
-    "ref": "Lithium prescribing information, pregnancy and renal clearance"
+    "why": "Pregnancy can increase renal lithium clearance. As filtration falls back toward baseline after delivery, the higher dose can lead to a higher trough and warrants prompt monitoring and dose review. Lithium is cleared by the kidneys, undergoes little protein binding and is not hepatically metabolized.",
+    "ref": "Wesseloo et al., Lithium Dosing Strategies During Pregnancy and the Postpartum Period · Lithium prescribing information"
   },
   {
     "id": "grok-032",
@@ -517,16 +517,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "dx",
     "topic": "Flumazenil in a person who takes a benzodiazepine",
-    "stem": "A patient who takes clonazepam every day is hard to arouse after midazolam was given for a procedure. Breathing is adequate with a simple airway maneuver. A colleague suggests flumazenil to wake the patient. What is the main risk of giving it?",
+    "stem": "A patient is unusually sedated after procedural midazolam. Ventilation is supported and the team is considering flumazenil. Which additional history most strongly increases the risk of a withdrawal seizure if the reversal agent is used?",
     "opts": [
-      "It can precipitate a seizure in someone who takes a benzodiazepine daily.",
-      "It is dangerous only when the patient is also on an opioid.",
-      "It deepens benzodiazepine sedation for several hours.",
-      "It has no seizure risk and is the preferred first step."
+      "Clonazepam taken on a scheduled basis for the past four years",
+      "A prior episode of prolonged drowsiness after procedural midazolam",
+      "Nightly use of ramelteon for chronic sleep-onset insomnia",
+      "A previous paradoxical reaction to a single dose of lorazepam"
     ],
     "ans": 0,
-    "why": "Flumazenil antagonizes benzodiazepines at the GABA-A receptor and can precipitate acute withdrawal, including seizures, in a person who is physiologically dependent. Support the airway instead of reversing a daily clonazepam user. The seizure risk is from benzodiazepine dependence itself, not only from an opioid combination. Flumazenil does not deepen sedation.",
-    "ref": "Flumazenil prescribing information, seizure warning"
+    "why": "Regular long-term benzodiazepine use can produce physical dependence. Abrupt receptor antagonism by flumazenil can precipitate withdrawal and seizures. Prolonged sedation after an isolated procedure is important for monitoring but does not by itself establish dependence.",
+    "ref": "FDA prescribing information, flumazenil, Risk of Seizures"
   },
   {
     "id": "grok-034",
@@ -549,16 +549,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "dx",
     "topic": "Venlafaxine and blood pressure",
-    "stem": "Venlafaxine extended release is raised from 75 mg to 225 mg daily. Two weeks later blood pressure is 170/102 mm Hg. It had been 122/74 mm Hg. The patient is not on an MAOI and ate no aged foods. Which plan fits the cause?",
+    "stem": "After venlafaxine XR is increased from 75 to 225 mg daily, a patient’s depression improves. Blood pressure rises from 122/74 to approximately 154/96 mm Hg at three visits and on home checks. Other medications are unchanged. Which interpretation and prescribing response are most appropriate?",
     "opts": [
-      "Treat this as a tyramine reaction and add phenelzine.",
-      "The higher dose blocks norepinephrine reuptake and can raise pressure. Lower the dose or switch.",
-      "Venlafaxine dilates blood vessels, so repeat the reading next year.",
-      "The rise means the level is too low. Increase the dose to 375 mg."
+      "Suspect white-coat hypertension and maintain the dose pending the next routine visit.",
+      "Consider a dose-related pressor effect and coordinate dose reduction or a switch.",
+      "Attribute the rise to residual anxiety and increase venlafaxine to improve symptom control.",
+      "Suspect an acute tyramine interaction and retain the dose with dietary restrictions."
     ],
     "ans": 1,
-    "why": "At higher doses venlafaxine blocks norepinephrine reuptake as well as serotonin reuptake, and blood pressure can rise. Check pressure when the dose goes up, and lower the dose or change drugs if hypertension appears. This is not a tyramine reaction, and phenelzine would be dangerous with an SNRI still in the body. Raising the dose further would not fix a norepinephrine-related pressure increase.",
-    "ref": "Venlafaxine prescribing information, hypertension warning"
+    "why": "Venlafaxine can raise blood pressure in a dose-related fashion. Persistent elevation merits medical assessment and consideration of dose reduction or discontinuation with an appropriate taper. Concordant home readings weaken a white-coat explanation.",
+    "ref": "FDA prescribing information, Effexor XR, Elevated Blood Pressure and Discontinuation Syndrome"
   },
   {
     "id": "grok-036",
@@ -613,16 +613,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "dx",
     "topic": "Trazodone priapism",
-    "stem": "A patient who takes trazodone 150 mg at bedtime calls to report a painful erection that has lasted four hours. Pain is increasing. What instruction is correct?",
+    "stem": "A patient taking trazodone calls after an erection has persisted for five hours. It has become somewhat less painful but has not resolved. Which recommendation is most appropriate?",
     "opts": [
-      "Wait until morning, because this effect fades on its own.",
-      "Go to the emergency department now.",
-      "Double tonight's dose so sleep is deeper.",
-      "Add diphenhydramine and call back tomorrow."
+      "Hold the next dose and arrange urgent assessment in the office this afternoon.",
+      "Discontinue trazodone and seek emergency evaluation immediately.",
+      "Arrange a urology visit today and take the next dose only if symptoms resolve.",
+      "Stop trazodone and seek emergency evaluation if the pain begins to increase."
     ],
     "ans": 1,
-    "why": "Trazodone can cause priapism, and a painful erection lasting about four hours is an emergency. Delayed treatment can produce permanent erectile injury. It is not an expected sedative effect to sleep off, and more trazodone or an antihistamine does not treat it. The patient needs urologic care now, and trazodone should not be continued without that evaluation.",
-    "ref": "Trazodone prescribing information, priapism warning"
+    "why": "An erection lasting more than four hours during trazodone treatment requires immediate emergency care and drug discontinuation. Improving pain does not exclude a time-sensitive injury. Stopping the drug alone is insufficient when the erection persists.",
+    "ref": "FDA prescribing information, trazodone, Priapism"
   },
   {
     "id": "grok-040",
@@ -645,16 +645,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "dx",
     "topic": "Lamotrigine and serious rash",
-    "stem": "Ten days after lamotrigine is started at 100 mg daily, with no slow titration, a patient has fever, a painful rash, and sores on the lips and inside the mouth. Which action is required?",
+    "stem": "On day 12 of a standard lamotrigine titration, a patient reports a spreading rash, malaise and a painful sore inside the mouth. A household contact recently had a viral illness. Which instruction should the PMHNP give?",
     "opts": [
-      "Continue lamotrigine and add diphenhydramine.",
-      "Halve the dose and recheck the skin in one week.",
-      "Stop lamotrigine and arrange urgent evaluation.",
-      "Add divalproex to treat the rash."
+      "Omit the next increase and have the rash examined before advancing the dose.",
+      "Reduce to the last tolerated dose and arrange assessment within 24 hours.",
+      "Stop lamotrigine now and obtain emergency evaluation for a serious reaction.",
+      "Hold the drug until the rash clears, then resume the same dose if the sore heals."
     ],
     "ans": 2,
-    "why": "Fever plus mucosal sores after a fast lamotrigine start is a possible Stevens-Johnson reaction. Stop the drug and get an urgent exam. Antihistamines and a short observation do not make it safe to continue. Adding divalproex raises the lamotrigine level and increases rash risk. If several days of doses are missed later, titration starts over rather than resuming the full dose.",
-    "ref": "Lamotrigine prescribing information, boxed warning on serious rash"
+    "why": "A spreading rash with mucosal involvement and systemic symptoms is concerning for a severe reaction even with standard titration. Stop lamotrigine and arrange emergency assessment. A possible viral exposure does not establish a benign cause or make restarting without evaluation appropriate.",
+    "ref": "FDA prescribing information, Lamictal, Boxed Warning and Serious Skin Rashes"
   },
   {
     "id": "grok-042",
@@ -677,16 +677,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "dx",
     "topic": "Antipsychotic mortality warning in dementia",
-    "stem": "An 84-year-old with Alzheimer disease paces and calls out each evening. There is no hitting, no fear of being harmed, and no hallucination. A daughter asks for haloperidol \"to quiet things down.\" What is the best response?",
+    "stem": "An 84-year-old with Alzheimer disease has started pacing and calling out at dinner. The pattern began after a room change. The patient settles with a familiar aide, has no psychosis or severe distress and is not endangering anyone. The family asks for medication. Which approach is most appropriate initially?",
     "opts": [
-      "Start low-dose haloperidol, the first-line treatment for this behavior.",
-      "Use non-drug steps first, and explain the mortality risk of an antipsychotic.",
-      "Start clozapine, which avoids the dementia warning attached to other antipsychotics.",
-      "Start nightly benztropine for the calling out."
+      "Begin low-dose risperidone before dinner with a scheduled review of the response.",
+      "Assess pain, acute illness and environmental triggers, then tailor the evening routine.",
+      "Offer an as-needed benzodiazepine during the adjustment period and monitor for falls.",
+      "Schedule a sedating antidepressant before dinner and track the frequency of pacing."
     ],
     "ans": 1,
-    "why": "Every antipsychotic carries a boxed warning of higher mortality in older adults with dementia-related psychosis, mostly from cardiovascular and infectious causes. Calling out and pacing, without danger or psychosis, are approached with a search for pain, illness, and environmental triggers, plus non-drug measures. Clozapine does not escape that class warning. An antipsychotic is not the first step for this presentation.",
-    "ref": "Antipsychotic prescribing information, boxed warning on dementia-related psychosis"
+    "why": "A new behavior warrants assessment for reversible contributors and individualized psychosocial or environmental care. A room change and benefit from a familiar aide provide useful clues. Antipsychotics carry increased mortality risk in older adults with dementia-related psychosis and are generally reserved for substantial risk of harm or severe distress after assessment.",
+    "ref": "NICE NG97, Managing Distress in Dementia · FDA antipsychotic boxed warning"
   },
   {
     "id": "grok-044",
@@ -757,16 +757,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "sci",
     "topic": "Muscarinic blockade from a tricyclic",
-    "stem": "A patient on amitriptyline has a dry mouth, constipation, blurred vision, and new trouble starting a urine stream. Which receptor blockade best explains this cluster?",
+    "stem": "After an amitriptyline increase, a patient develops dry mouth, difficulty focusing on nearby objects and urinary hesitancy. The patient also feels sleepy and lightheaded on standing. Which receptor action best explains the first three symptoms together?",
     "opts": [
-      "Muscarinic M1 receptors",
-      "Alpha-1 adrenergic receptors",
-      "Histamine H1 receptors",
-      "Dopamine D2 receptors"
+      "Muscarinic acetylcholine receptor blockade",
+      "Peripheral alpha-1 adrenergic receptor blockade",
+      "Central histamine H1 receptor blockade",
+      "Presynaptic norepinephrine reuptake inhibition"
     ],
     "ans": 0,
-    "why": "Muscarinic M1 blockade causes dry mouth, constipation, blurred vision, and urinary retention. Alpha-1 blockade is the source of orthostatic drops in blood pressure, which is the effect most often confused with this cluster. Histamine H1 blockade causes sedation and weight gain. Amitriptyline has little dopamine D2 blockade, so this is not an extrapyramidal effect.",
-    "ref": "Tricyclic receptor profile: M1, H1, and alpha-1 effects"
+    "why": "Muscarinic blockade impairs salivation, accommodation and bladder emptying. Several muscarinic subtypes contribute, including M3 in glandular and smooth-muscle effects. H1 blockade better explains sedation, and alpha-1 blockade can account for orthostatic symptoms.",
+    "ref": "Amitriptyline prescribing information, Anticholinergic Effects · Muscarinic receptor pharmacology, PMC3411204"
   },
   {
     "id": "grok-049",
@@ -821,16 +821,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "dx",
     "topic": "Bupropion contraindicated in bulimia",
-    "stem": "A 26-year-old with bulimia nervosa purges several times a week and asks to replace sertraline with bupropion because of low sexual desire. There is no seizure history. Which decision is correct?",
+    "stem": "A patient with depression requests bupropion because of sexual adverse effects on an SSRI. The patient completed treatment for bulimia nervosa eight years ago and reports no subsequent symptoms. Electrolytes are normal, with no seizure history. Which prescribing decision follows U.S. labeling?",
     "opts": [
-      "Switch to bupropion, because it avoids sexual side effects and is safe during purging.",
-      "Start bupropion immediate-release 450 mg daily as the first-line bulimia treatment.",
-      "Do not use bupropion. Current bulimia is a contraindication because of seizures.",
-      "Use bupropion only if the patient also stops eating for 24 hours before each dose."
+      "Use extended-release bupropion because remission removes the seizure-related contraindication.",
+      "Start at a lower dose and monitor electrolytes because the prior disorder is in sustained remission.",
+      "Choose a different antidepressant because the prior bulimia diagnosis remains a contraindication.",
+      "Confirm weight stability and absence of purging before starting sustained-release bupropion."
     ],
     "ans": 2,
-    "why": "Bupropion lowers the seizure threshold and is contraindicated in current or past bulimia or anorexia nervosa, even when the patient has never had a seizure. Sexual side effects are less common with bupropion than with sertraline, which is why the request is understandable, but that advantage does not lift the contraindication. A high immediate-release starting dose would raise the seizure risk further. Fluoxetine, not bupropion, is the antidepressant with an indication in bulimia.",
-    "ref": "Bupropion prescribing information, contraindication in bulimia and anorexia"
+    "why": "Bupropion is contraindicated with a current or prior diagnosis of bulimia nervosa or anorexia nervosa because of seizure risk. Normal electrolytes and a prolonged remission do not change that labeling. Selecting an extended-release preparation does not remove the contraindication.",
+    "ref": "FDA prescribing information, Wellbutrin XL, Contraindications"
   },
   {
     "id": "grok-053",
@@ -901,16 +901,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "adv",
     "topic": "Olanzapine long-acting injection observation",
-    "stem": "A patient is due for an olanzapine pamoate long-acting injection in clinic. Which post-injection plan matches the label?",
+    "stem": "An adult has received several uneventful olanzapine pamoate injections (Zyprexa Relprevv). After today’s injection, the patient has been continuously observed for three hours, is alert and oriented and shows no signs of post-injection delirium or sedation. The expected escort has canceled. What should the clinic do?",
     "opts": [
-      "Observe for at least 3 hours after every injection.",
-      "Skip observation if the first injection caused no problem.",
-      "Release the patient once a neutrophil count is checked.",
-      "Let the patient drive home if the injection site is not bleeding."
+      "Arrange an accompanying person and advise against driving for the rest of the day.",
+      "Arrange a taxi for the patient to take alone and advise against driving until tomorrow.",
+      "Observe for an additional hour, then allow unaccompanied travel if the patient remains alert.",
+      "Repeat the mental status examination and allow driving if the repeat examination is normal."
     ],
     "ans": 0,
-    "why": "Olanzapine pamoate can cause post-injection delirium/sedation syndrome, including heavy sedation, delirium, and coma, after any injection, not only the first. The label requires observation at the clinic for at least 3 hours, and the patient needs a ride home. A neutrophil count is the clozapine safety check, not this one. Looking only at the injection site misses the syndrome, which comes from intravascular entry of the drug.",
-    "ref": "Olanzapine pamoate prescribing information, post-injection observation"
+    "why": "Olanzapine pamoate requires continuous observation in a registered setting for at least three hours after every injection and a clinical check before release. Even an asymptomatic patient must be accompanied to the destination and avoid driving for the rest of that day. Additional observation cannot replace the accompaniment requirement.",
+    "ref": "FDA prescribing information, Zyprexa Relprevv, Post-Injection Delirium/Sedation Syndrome"
   },
   {
     "id": "grok-058",
@@ -933,16 +933,16 @@ addQuestions("grok", [
     "exam": 2,
     "d": "adv",
     "topic": "Antidepressant suicidality warning under age 25",
-    "stem": "A 22-year-old is starting fluoxetine for a first major depressive episode. Which counseling matches the boxed warning on antidepressants?",
+    "stem": "A 22-year-old with depression has improved partially after six weeks of fluoxetine. The PMHNP and patient plan a dose increase. Which monitoring recommendation best reflects the antidepressant boxed warning?",
     "opts": [
-      "Fluoxetine is contraindicated at age 22, so it cannot be started.",
-      "The warning says completed suicides become more common after age 65.",
-      "Watch for new suicidal thoughts in the first weeks and after dose changes.",
-      "The warning applies only to monoamine oxidase inhibitors."
+      "Return to routine monitoring because the patient completed the initial month without worsening.",
+      "Arrange additional monitoring only if the next depression score is higher than today’s.",
+      "Watch for worsening mood or suicidal thoughts now and with later dose changes in either direction.",
+      "Focus additional monitoring on dose increases because decreasing the dose ends this concern."
     ],
     "ans": 2,
-    "why": "The boxed warning covers children, adolescents, and young adults through age 24. It calls for close follow-up for worsening mood and suicidal thoughts, especially early and after dose changes. It is not a ban on treating depression at age 22. The same analyses did not show an increased risk over age 24, and they showed a reduced risk at 65 and older. The warning applies to antidepressants as a class, not only to MAOIs.",
-    "ref": "Antidepressant prescribing information, boxed warning on suicidal thoughts in young people"
+    "why": "Young adults are included in the boxed warning about increased risk of suicidal thoughts and behaviors. Monitor closely during the initial months and at dose changes, including decreases. Early improvement is encouraging but does not end the need for monitoring.",
+    "ref": "FDA prescribing information, fluoxetine, Suicidal Thoughts and Behaviors"
   },
   {
     "id": "grok-060",
