@@ -50,8 +50,9 @@ addQuestions("chatgpt", [
 ]);
 ```
 
-- `exam` is 1 or 2. (Claude's bank also holds Mini Exams 7 and 8, as `exam` 3 and 4.)
+- `exam` is 1 or 2. (Claude's bank also holds Mini Exams 7, 8 and 9, as `exam` 3, 4 and 5.)
 - `ans` is the 0-based index of the correct choice.
+- Select all that apply: `ans` is a list of the right choices, such as `[0, 2, 3]`. Give 5 or 6 choices with at least 2 right and 1 wrong, and end the stem with "Select all that apply." Scoring is all or nothing.
 - `why` is a 2–4 sentence rationale, shown right after the learner answers. It should explain why the right answer is right and why the most tempting wrong answer is wrong.
   - Optional longer form: a line break (`\n`) starts a new paragraph, and a paragraph that begins with `Why not the others:` or `Remember:` gets a bold label. Claude's Exam 4 uses this form, with three paragraphs: the explanation, why each wrong choice is wrong, and a one-line takeaway.
 - `ref` is a short source.

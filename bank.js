@@ -20,6 +20,10 @@ const DOMAINS={
 
 const AUTHORS={claude:"cl-", chatgpt:"gpt-", grok:"grok-"};
 const BANK=[];
+/* ans is the index of the right choice. For a select-all-that-apply question it is a list
+   of the right choices instead: 2 or more, with at least one choice left wrong. */
+function validAns(q){const n=q.opts.length,ok=k=>Number.isInteger(k)&&k>=0&&k<n;
+  return Array.isArray(q.ans)?q.ans.length>=2&&q.ans.length<n&&q.ans.every(ok)&&new Set(q.ans).size===q.ans.length:ok(q.ans)}
 /* Each author file calls this once. A broken author file fails on its own
    and does not stop the other files from loading. */
 function addQuestions(author,list){
@@ -28,14 +32,14 @@ function addQuestions(author,list){
   const seen=new Set(BANK.map(q=>q.id));
   for(const q of list){
     const ok=q&&typeof q.id==="string"&&q.id.startsWith(pre)&&!seen.has(q.id)&&DOMAINS[q.d]&&typeof q.stem==="string"
-      &&Array.isArray(q.opts)&&q.opts.length>=2&&Number.isInteger(q.ans)&&q.ans>=0&&q.ans<q.opts.length&&typeof q.why==="string";
+      &&Array.isArray(q.opts)&&q.opts.length>=2&&validAns(q)&&typeof q.why==="string";
     if(!ok){console.warn("Skipped a malformed question from",author,q&&q.id);continue}
     seen.add(q.id);BANK.push({...q,by:author});
   }
 }
 
 /* Each author writes two whole exams; a question's "exam" field (1 or 2) says which.
-   Claude's bank also holds the two mini exams, as exam 3 (Mini Exam 7) and exam 4 (Mini Exam 8).
+   Claude's bank also holds the three mini exams, as exams 3, 4 and 5 (Mini Exams 7, 8 and 9).
    from: [author, that author's exam number]. The app fills q from the bank, in id order.
    To hand-pick instead, list question ids in q (that overrides from). */
 const EXAMS=[
@@ -47,5 +51,6 @@ const EXAMS=[
   {id:6, title:"Practice Exam 6: Pharmacology", from:["grok",2], q:[]},
   {id:7, title:"Mini Exam 7: Numbers, Ranges & Lab Values", from:["claude",3], q:[]},
   {id:8, title:"Mini Exam 8: Professional Role", from:["claude",4], q:[]},
+  {id:9, title:"Mini Exam 9: Children & Teens", from:["claude",5], q:[]},
 ];
 function examIds(e){return e.q.length?e.q:e.from?BANK.filter(q=>q.by===e.from[0]&&q.exam===e.from[1]).map(q=>q.id):[]}

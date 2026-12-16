@@ -39,7 +39,7 @@ for author, pre in AUTHORS.items():
     except json.JSONDecodeError as e:
         bad(f"not valid JSON: {e.msg} at line {text[:m.start(2)].count(chr(10)) + e.lineno}, column {e.colno}"); continue
     print(f"  {len(qs)} questions")
-    doms, pos = Counter(), Counter()
+    doms, pos, multi = Counter(), Counter(), 0
     for k, q in enumerate(qs):
         qid = q.get("id", f"#{k+1}")
         # Most authors write exams 1 and 2; any other number must belong to an exam set up in bank.js.
@@ -51,20 +51,28 @@ for author, pre in AUTHORS.items():
         if qid in bank: bad(f"{qid}: duplicate id")
         if q.get("d") not in domains: bad(f"{qid}: unknown domain {q.get('d')!r}")
         opts = q.get("opts")
-        if not isinstance(opts, list) or len(opts) not in (4, 5): bad(f"{qid}: needs 4 choices (5 only for a full scale, like Schedule I–V)")
-        elif len(set(o.strip().lower() for o in opts)) < len(opts): bad(f"{qid}: two choices are the same")
         a = q.get("ans")
-        if not isinstance(a, int) or not isinstance(opts, list) or not 0 <= a < len(opts): bad(f"{qid}: ans out of range")
-        if re.search(r"\b(all|none) of the above\b", " ".join(map(str, opts or [])), re.I): bad(f"{qid}: uses all/none of the above")
-        if isinstance(opts, list) and isinstance(a, int) and 0 <= a < len(opts):
-            longest = max(len(o) for o in opts)
-            if len(opts[a]) == longest and len(opts[a]) > 1.6 * sorted(map(len, opts))[-2]:
+        if isinstance(a, list):  # select all that apply: ans lists the right choices
+            n = len(opts) if isinstance(opts, list) else 0
+            if n not in (5, 6): bad(f"{qid}: a select-all question needs 5 or 6 choices")
+            elif len(set(o.strip().lower() for o in opts)) < n: bad(f"{qid}: two choices are the same")
+            if not (all(isinstance(k, int) and 0 <= k < n for k in a) and len(set(a)) == len(a) and 2 <= len(a) < n):
+                bad(f"{qid}: a select-all ans must list 2 or more different right choices and leave at least 1 wrong")
+            if "select all that apply" not in str(q.get("stem", "")).lower(): bad(f'{qid}: a select-all stem must end with "Select all that apply."')
+        else:
+            if not isinstance(opts, list) or len(opts) not in (4, 5): bad(f"{qid}: needs 4 choices (5 only for a full scale, like Schedule I–V)")
+            elif len(set(o.strip().lower() for o in opts)) < len(opts): bad(f"{qid}: two choices are the same")
+            if not isinstance(a, int) or not isinstance(opts, list) or not 0 <= a < len(opts): bad(f"{qid}: ans out of range")
+            elif len(opts[a]) == max(map(len, opts)) and len(opts[a]) > 1.6 * sorted(map(len, opts))[-2]:
                 print(f"  ⚠ {qid}: the right answer is much longer than the others")
+        if re.search(r"\b(all|none) of the above\b", " ".join(map(str, opts or [])), re.I): bad(f"{qid}: uses all/none of the above")
         bank[qid] = {**q, "by": author}
-        doms[q.get("d")] += 1; pos[a] += 1
+        doms[q.get("d")] += 1
+        if isinstance(a, int): pos[a] += 1
+        else: multi += 1
     print("  by domain: " + " · ".join(f"{k} {doms[k]}" for k in domains))
-    print("  answer position: " + " · ".join(f"{'ABCDE'[i]} {pos[i]}" for i in range(5 if pos[4] else 4)))
-    if qs and max(pos.values()) > 0.4 * len(qs): print("  ⚠ answer positions are lopsided")
+    print("  answer position: " + " · ".join(f"{'ABCDE'[i]} {pos[i]}" for i in range(5 if pos[4] else 4)) + (f" · select-all {multi}" if multi else ""))
+    if pos and max(pos.values()) > 0.4 * sum(pos.values()): print("  ⚠ answer positions are lopsided")
 
 # near-duplicates across all authors (shared-word overlap of stems)
 def words(s): return set(w for w in re.findall(r"[a-z]{4,}", s.lower()))
@@ -88,11 +96,12 @@ for i, title, ids in exams:
     for q in ids: used[q] += 1
     missing = [q for q in ids if q not in bank]
     dc = Counter(bank[q]["d"] for q in ids if q in bank)
-    pc = Counter(bank[q]["ans"] for q in ids if q in bank)
+    pc = Counter(bank[q]["ans"] for q in ids if q in bank and isinstance(bank[q]["ans"], int))
+    nm = sum(1 for q in ids if q in bank and isinstance(bank[q]["ans"], list))
     line = f"  {title}: {len(ids)} questions"
     if ids: line += " · " + " · ".join(f"{k} {dc[k]}/{n}" for k, (_, n) in domains.items())
     if ids:
-        line += " · answers " + " ".join(f"{'ABCDE'[k]}{pc[k]}" for k in range(5 if pc[4] else 4))
+        line += " · answers " + " ".join(f"{'ABCDE'[k]}{pc[k]}" for k in range(5 if pc[4] else 4)) + (f" · select-all {nm}" if nm else "")
         if len(ids) >= 30 and any(dc[k] != n for k, (_, n) in domains.items()): line += "  ⚠ domain mix off"
     print(line)
     for q in missing: bad(f"{title}: {q} is not in the bank")

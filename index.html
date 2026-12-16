@@ -24,10 +24,12 @@ a{color:var(--accent)}
 .quiz{display:grid;grid-template-columns:1fr 27%;width:min(100%,1440px);height:min(100vh,900px);min-height:560px;background:#fff;container-type:size;box-shadow:0 8px 30px #0000001f}
 .qmain{position:relative;padding:18px 28px 60px 22px;overflow:auto}
 .stem{margin:0;font-size:clamp(22px,2.15cqw,40px);line-height:1.27;font-weight:400;max-width:1200px}
-.opts{margin:clamp(40px,10cqh,170px) 0 0 22px;padding:0;border:0}
-.opt{display:flex;align-items:center;gap:8px;margin:0 0 clamp(10px,2.2cqh,26px);font-size:clamp(19px,1.9cqw,36px);cursor:pointer;width:max-content;max-width:100%}
+/* min-width:0 stops the fieldset from stretching to its longest choice, so long choices wrap instead of running off the edge */
+.opts{margin:clamp(40px,10cqh,170px) 0 0 22px;padding:0;border:0;min-width:0}
+.opt{display:flex;align-items:center;gap:8px;margin:0 0 clamp(10px,2.2cqh,26px);font-size:clamp(19px,1.9cqw,36px);cursor:pointer;width:fit-content;max-width:100%}
 .opt input{width:clamp(18px,1.3cqw,25px);height:clamp(18px,1.3cqw,25px);margin:0;flex:none;accent-color:#0a88c9;cursor:pointer}
 .opt.locked{cursor:default}.opt.locked input{cursor:default}
+.omark{font-weight:700;margin-left:.2em}.omark.ok{color:var(--good)}.omark.no{color:var(--bad)}
 .left{position:absolute;left:34px;bottom:8px;font-size:clamp(13px,1cqw,19px)}
 .clock{position:absolute;right:30px;bottom:8px;font-size:clamp(13px,1cqw,19px);color:#555;font-variant-numeric:tabular-nums}
 .clock b{color:#111}
@@ -36,6 +38,7 @@ a{color:var(--accent)}
 .qhead{background:var(--blue);color:#fff;text-align:center;padding:12px 12px 0;height:clamp(170px,22cqh,236px);flex:none}
 .exitq{background:linear-gradient(#f4f4f4,#cfcfcf);border:1px solid #9a9a9a;border-radius:2px;color:#111;padding:2px 0;width:52%;font-size:clamp(15px,1.4cqw,27px);box-shadow:0 2px 2px #0003}
 .qhead h2{margin:.25em 0 0;font-size:clamp(30px,2.8cqw,52px);line-height:1.1;font-weight:700}
+.qhead h2.mr{font-size:clamp(24px,2.2cqw,42px)}
 .qhead p{margin:.1em 0 0;font-size:clamp(15px,1.4cqw,27px)}
 .fb{flex:1;display:flex;flex-direction:column;padding:12px 14px 0;min-height:0}
 .verdict{display:flex;align-items:center;gap:22px;margin:0 0 14px 28px}
@@ -194,8 +197,8 @@ body.gated{overflow:hidden}
 <button id="tgGo" type="button" disabled>Agree and continue</button>
 </div>
 </div>
-<script src="bank.js?v=5"></script>
-<script src="bank-claude.js?v=6"></script>
+<script src="bank.js?v=6"></script>
+<script src="bank-claude.js?v=7"></script>
 <script src="bank-chatgpt.js?v=4"></script>
 <script src="bank-grok.js?v=4"></script>
 <script>for(const e of EXAMS)e.q=examIds(e)</script>
@@ -208,6 +211,11 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"
    "Why not the others:" or "Remember:" label in bold. */
 const paras=s=>esc(s).split(/\n+/).map(p=>`<p class="wp">${p.replace(/^(Why not the others:|Remember:)/,"<b>$1</b>")}</p>`).join("");
 const byId=new Map(BANK.map(q=>[q.id,q]));
+/* A select-all-that-apply question keeps a list of right choices in "ans". Scoring is all or nothing:
+   every right choice and no wrong one. */
+const multi=q=>Array.isArray(q.ans);
+const hasPick=p=>Array.isArray(p)?p.length>0:p!=null;
+const isRight=(q,p)=>multi(q)?Array.isArray(p)&&p.length===q.ans.length&&q.ans.every(k=>p.includes(k)):p===q.ans;
 const LINKS={board:"https://mjweiss1936-design.github.io/german-emoji-flashcards/pmhnp/",cases:"https://mjweiss1936-design.github.io/cantmiss/"};
 
 /* ---------- storage: cookie first, localStorage as a backup copy ---------- */
@@ -252,7 +260,7 @@ function renderHome(){
   run=null;document.title="PMHNP Practice Exams";
   const res=loadResults(), saved=loadRun(), reps=loadReports();
   app.innerHTML=`<div class="band"><div class="page"><h1>📝 PMHNP Practice Exams</h1>
-    <p class="sub">Six practice exams and two mini exams. There’s no time limit, but a small clock shows how long you’ve been at it. Take one in a sitting or come back later.</p>
+    <p class="sub">Six practice exams and three mini exams. There’s no time limit, but a small clock shows how long you’ve been at it. Take one in a sitting or come back later.</p>
     <div class="links"><a href="${LINKS.board}">🧠 Board Review App</a><a href="${LINKS.cases}">🚨 Cases Practice App</a><button type="button" class="linkbtn" id="terms">📜 Terms of use</button></div></div></div>
   <div class="page"><div class="grid">${EXAMS.map(e=>{
     const n=e.q.length, r=res[e.id], mid=saved&&saved.exam.id===e.id;
@@ -260,7 +268,7 @@ function renderHome(){
     return `<div class="tile"><h3>${esc(e.title)}</h3><p>${n} question${n===1?"":"s"} · no time limit</p>
       <p class="score">${mid?`⏸ In progress · question ${saved.i+1} of ${n} · ${fmtClock(saved.ms)}`:r?`Last score: ${r.right} of ${r.total} (${pct(r.right,r.total)})${r.secs!=null?" in "+fmtClock(r.secs*1000):""}${r.day?" · "+fmtDay(r.day):""}`:"Not taken yet"}</p>
       <div class="row">${mid?`<button type="button" data-resume="${e.id}">Resume</button><button type="button" class="sec" data-start="${e.id}">Start over</button>`:`<button type="button" data-start="${e.id}">${r?"Retake":"Start"}</button>${r&&reps[e.id]?`<button type="button" class="sec" data-report="${e.id}">Report</button>`:""}`}</div></div>`}).join("")}</div>
-  <p class="note">Exams without a subject in the title follow the ANCC PMHNP-BC test content outline: ${Object.values(DOMAINS).map(d=>`${esc(d.name)} ${d.n}`).join(" · ")}. Exams with a subject in the title, like Pharmacology, focus on that area instead. You'll see right or wrong and a rationale after each answer. At the end, a report shows your score in each domain and what you missed, so you know what to practice. This exam screen is built for a computer or tablet. <button type="button" class="linkbtn" id="clear">Clear saved progress</button></p></div>`;
+  <p class="note">Exams without a subject in the title follow the ANCC PMHNP-BC test content outline: ${Object.values(DOMAINS).map(d=>`${esc(d.name)} ${d.n}`).join(" · ")}. Exams with a subject in the title, like Pharmacology, focus on that area instead. You'll see right or wrong and a rationale after each answer. Some questions ask you to select all that apply, as on the real exam; you need every right choice and no wrong ones to get credit. At the end, a report shows your score in each domain and what you missed, so you know what to practice. This exam screen is built for a computer or tablet. <button type="button" class="linkbtn" id="clear">Clear saved progress</button></p></div>`;
   scrollTo(0,0);
 }
 
@@ -274,31 +282,32 @@ function startExam(id,resume){
 const XSVG='<svg viewBox="0 0 40 40"><path d="M6 6L34 34M34 6L6 34" stroke="#9b2f2f" stroke-width="3.4" stroke-linecap="round"/></svg>';
 const OKSVG='<svg viewBox="0 0 40 40"><path d="M6 21l9 9L35 9" fill="none" stroke="#2e7d32" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 function renderQ(){
-  const q=run.qs[run.i], n=run.qs.length, pick=run.picks[q.id], done=run.submitted, right=done&&pick===q.ans;
+  const q=run.qs[run.i], n=run.qs.length, pick=run.picks[q.id], done=run.submitted, right=done&&isRight(q,pick),
+    mr=multi(q), chosen=k=>mr?Array.isArray(pick)&&pick.includes(k):pick===k;
   document.title=`${run.exam.title} · Question ${run.i+1} of ${n}`;
   app.innerHTML=`<div class="stage"><div class="quiz">
   <div class="qmain">
     <h1 class="stem" id="stem">${esc(q.stem)}</h1>
-    <fieldset class="opts" aria-labelledby="stem">${q.opts.map((o,k)=>`<label class="opt${done?" locked":""}"><input type="radio" name="opt" value="${k}"${pick===k?" checked":""}${done?" disabled":""}>${esc(o)}</label>`).join("")}</fieldset>
+    <fieldset class="opts" aria-labelledby="stem">${q.opts.map((o,k)=>`<label class="opt${done?" locked":""}"><input type="${mr?"checkbox":"radio"}" name="opt" value="${k}"${chosen(k)?" checked":""}${done?" disabled":""}><span>${esc(o)}${done&&mr?(q.ans.includes(k)?'<span class="omark ok" title="A right choice">✓</span>':chosen(k)?'<span class="omark no" title="Not a right choice">✕</span>':""):""}</span></label>`).join("")}</fieldset>
     <div class="left">${n-run.i} of ${n} questions remaining</div>
     <div class="clock">You have been taking the exam for <b id="clock">${fmtClock(elapsed())}</b></div>
   </div>
   <aside class="side${done?" done":""}">
-    <div class="qhead"><button class="exitq" id="exit" type="button">Exit Quiz</button><h2>Multiple Choice</h2><p>(Only 1 correct answer)</p></div>
+    <div class="qhead"><button class="exitq" id="exit" type="button">Exit Quiz</button><h2${mr?' class="mr"':""}>${mr?"Multiple Response":"Multiple Choice"}</h2><p>${mr?"(Select all that apply)":"(Only 1 correct answer)"}</p></div>
     ${done?`<div class="fb"><div class="verdict"><span class="mark">${right?OKSVG:XSVG}</span><span class="vlabel">${right?"Correct":"Incorrect"}</span></div>
       <div class="why${q.why.length>600?" long":""}"><span class="qdom">${esc(DOMAINS[q.d]?.name||"")}${q.topic?" · "+esc(q.topic):""}</span>${paras(q.why)}${q.ref?`<small>${esc(q.ref)}</small>`:""}</div>
       <div class="actions"><button class="go" id="cont" type="button">Continue</button></div></div>`
-    :`<div class="fb"><div style="flex:1"></div><div class="actions"><button class="go" id="submit" type="button"${pick==null?" disabled":""}>Submit</button></div></div>`}
+    :`<div class="fb"><div style="flex:1"></div><div class="actions"><button class="go" id="submit" type="button"${hasPick(pick)?"":" disabled"}>Submit</button></div></div>`}
   </aside></div></div>`;
   (done?$("cont"):$("submit")).focus({preventScroll:true});
   clockStart();
 }
-function submit(){const q=run.qs[run.i];if(run.picks[q.id]==null)return;run.submitted=true;saveRun();renderQ()}
+function submit(){const q=run.qs[run.i];if(!hasPick(run.picks[q.id]))return;run.submitted=true;saveRun();renderQ()}
 function next(){
   run.submitted=false;
   if(run.i<run.qs.length-1){run.i++;saveRun();renderQ();return}
   clockStop();
-  const {exam,qs,picks,ms}=run, right=qs.filter(q=>picks[q.id]===q.ans).length;
+  const {exam,qs,picks,ms}=run, right=qs.filter(q=>isRight(q,picks[q.id])).length;
   saveResult(exam.id,right,qs.length,Math.floor(ms/1000));saveReport(exam.id,picks,ms);lsDel(RUN);run=null;
   renderReport(exam,picks,ms,today());
 }
@@ -309,17 +318,18 @@ function showReport(id){const ex=EXAMS.find(e=>e.id===id),rep=loadReports()[id];
 function renderReport(ex,picks,ms,day){
   clockStop();run=null;
   const qs=ex.q.map(i=>byId.get(i)).filter(Boolean), num=new Map(ex.q.map((id,k)=>[id,k+1]));
-  const ok=q=>picks[q.id]===q.ans, right=qs.filter(ok).length, missed=qs.length-right;
+  const ok=q=>isRight(q,picks[q.id]), right=qs.filter(ok).length, missed=qs.length-right;
   const doms=Object.keys(DOMAINS).map((k,o)=>{const all=qs.filter(q=>q.d===k),miss=all.filter(q=>!ok(q));return {o,name:DOMAINS[k].name,n:all.length,r:all.length-miss.length,miss}})
     .filter(d=>d.n).sort((a,b)=>a.r/a.n-b.r/b.n||a.o-b.o);
   const band=p=>p>=.8?"hi":p>=.6?"mid":"lo";
   const low=doms.length?doms[0].r/doms[0].n:1, weakest=doms.filter(d=>d.miss.length&&d.r/d.n===low);
   const secs=Math.floor(ms/1000), per=qs.length?Math.round(secs/qs.length):0;
-  const answer=(q,p)=>p==null||q.opts[p]==null?"No answer":esc(q.opts[p]);
+  const answer=(q,p)=>Array.isArray(p)?(p.length?p.map(k=>esc(q.opts[k]||"")).join("; "):"No answer"):p==null||q.opts[p]==null?"No answer":esc(q.opts[p]);
+  const key=q=>multi(q)?q.ans.map(k=>esc(q.opts[k])).join("; "):esc(q.opts[q.ans]), keyLab=q=>multi(q)?"Correct answers":"Correct answer";
   const card=q=>`<div class="rv" id="m-${esc(q.id)}"><h4>Question ${num.get(q.id)}${q.topic?" · "+esc(q.topic):""}</h4>
     <p class="stemtxt">${esc(q.stem)}</p>
     <p><span class="no lab">✕ Your answer:</span> ${answer(q,picks[q.id])}</p>
-    <p><span class="ok lab">✓ Correct answer:</span> ${esc(q.opts[q.ans])}</p>
+    <p><span class="ok lab">✓ ${keyLab(q)}:</span> ${key(q)}</p>
     ${paras(q.why)}${q.ref?`<p class="reftxt">${esc(q.ref)}</p>`:""}</div>`;
   const buttons=`<div class="btnrow"><button type="button" data-start="${ex.id}">Retake this exam</button><button type="button" class="sec" id="home">Back to all exams</button></div>`;
   document.title=`${ex.title} · Report`;
@@ -337,8 +347,8 @@ function renderReport(ex,picks,ms,day){
   ${buttons}
   ${missed?`<h2>What you missed (${missed})</h2>${doms.filter(d=>d.miss.length).map(d=>`<h3 class="dh">${esc(d.name)} <span>· ${d.miss.length} missed of ${d.n}</span></h3>${d.miss.map(card).join("")}`).join("")}`:""}
   <details class="all"><summary>Review all ${qs.length} questions</summary>
-  ${qs.map((q,k)=>{const p=picks[q.id],good=p===q.ans;return `<div class="rv"><h4><span class="${good?"ok":"no"}">${good?"✓":"✕"}</span> ${k+1}. ${esc(q.stem)}</h4>
-    <p>Your answer: <b class="${good?"ok":"no"}">${answer(q,p)}</b>${good?"":` · Correct answer: <b class="ok">${esc(q.opts[q.ans])}</b>`}</p>${paras(q.why)}<p class="reftxt">${esc(DOMAINS[q.d]?.name||"")}${q.topic?" · "+esc(q.topic):""}${q.ref?" · "+esc(q.ref):""}</p></div>`}).join("")}
+  ${qs.map((q,k)=>{const p=picks[q.id],good=isRight(q,p);return `<div class="rv"><h4><span class="${good?"ok":"no"}">${good?"✓":"✕"}</span> ${k+1}. ${esc(q.stem)}</h4>
+    <p>Your answer: <b class="${good?"ok":"no"}">${answer(q,p)}</b>${good?"":` · ${keyLab(q)}: <b class="ok">${key(q)}</b>`}</p>${paras(q.why)}<p class="reftxt">${esc(DOMAINS[q.d]?.name||"")}${q.topic?" · "+esc(q.topic):""}${q.ref?" · "+esc(q.ref):""}</p></div>`}).join("")}
   </details>
   ${missed?buttons:""}
   </div>`;
@@ -371,7 +381,9 @@ function termsGate(){
 }
 
 /* ---------- events ---------- */
-app.addEventListener("change",e=>{if(e.target.name==="opt"&&run&&!run.submitted){run.picks[run.qs[run.i].id]=+e.target.value;saveRun();const s=$("submit");if(s)s.disabled=false}});
+app.addEventListener("change",e=>{if(e.target.name==="opt"&&run&&!run.submitted){const q=run.qs[run.i];
+  run.picks[q.id]=multi(q)?[...app.querySelectorAll('input[name="opt"]:checked')].map(i=>+i.value):+e.target.value;
+  saveRun();const s=$("submit");if(s)s.disabled=!hasPick(run.picks[q.id])}});
 app.addEventListener("click",e=>{
   const t=e.target.closest("button");if(!t)return;
   if(t.dataset.start)return startExam(+t.dataset.start,false);
