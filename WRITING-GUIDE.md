@@ -23,7 +23,7 @@ Edit only your own file. Use ids 001–030 for your exam 1 and 031–060 for you
 | `eth` | Ethical and Legal Principles | 5 |
 
 Cover the breadth of the current ANCC PMHNP-BC test content outline, and don't repeat topics between your two exams. Write in the style of the real exam:
-- one best answer out of 4 choices
+- one best answer out of 4 choices (5 only when the choices are a full scale, like Schedule I–V)
 - mostly clinical vignettes, with plausible wrong answers
 - correct answers spread evenly across positions
 - current US practice, DSM-5-TR and FDA labeling
@@ -50,7 +50,7 @@ addQuestions("chatgpt", [
 ]);
 ```
 
-- `exam` is 1 or 2.
+- `exam` is 1 or 2. (Claude's bank also holds Mini Exams 7 and 8, as `exam` 3 and 4.)
 - `ans` is the 0-based index of the correct choice.
 - `why` is a 2–4 sentence rationale, shown right after the learner answers. It should explain why the right answer is right and why the most tempting wrong answer is wrong.
   - Optional longer form: a line break (`\n`) starts a new paragraph, and a paragraph that begins with `Why not the others:` or `Remember:` gets a bold label. Claude's Exam 4 uses this form, with three paragraphs: the explanation, why each wrong choice is wrong, and a one-line takeaway.

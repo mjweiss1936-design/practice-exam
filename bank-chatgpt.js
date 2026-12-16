@@ -424,5 +424,625 @@ addQuestions("chatgpt", [
     "ans": 0,
     "why": "Acute stress disorder requires at least nine symptoms lasting from three days to one month after trauma, with significant distress or impairment. This patient has three intrusion symptoms, two forms of avoidance and four arousal symptoms. Posttraumatic stress disorder requires symptoms lasting more than one month, even when impairment is already severe.",
     "ref": "DSM-5-TR, Acute Stress Disorder and Posttraumatic Stress Disorder"
+  },
+  {
+    "id": "gpt-031",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Interpreting a bipolar screen",
+    "stem": "A patient being evaluated for recurrent depression endorses nine symptoms on the Mood Disorder Questionnaire (MDQ) and rates their impact as serious. On review, the patient says the symptoms occurred at different times and no two occurred together. How should the PMHNP interpret the standard adult MDQ?",
+    "opts": [
+      "The screen is positive because the symptom count and impairment thresholds are met.",
+      "The screen is negative because the symptoms did not cluster in time.",
+      "The screen is positive for bipolar II disorder because the symptoms occurred separately.",
+      "The screen is indeterminate until the duration of each symptom is established."
+    ],
+    "ans": 1,
+    "why": "The standard MDQ requires at least seven endorsed symptoms, several occurring together, and at least moderate impairment. The negative result here reflects the missing time cluster. A high symptom count alone cannot establish bipolar disorder, and a negative screen still warrants a clinical history if suspicion persists.",
+    "ref": "Hirschfeld et al., Mood Disorder Questionnaire, standard scoring instructions"
+  },
+  {
+    "id": "gpt-032",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Postpartum thyrotoxicosis",
+    "stem": "Ten weeks after delivery, a patient reports anxiety, heat intolerance and palpitations. TSH is suppressed, free T4 is elevated and TSH receptor antibodies are negative. The thyroid is painless with low blood flow on Doppler ultrasound. Which mechanism best explains the symptoms?",
+    "opts": [
+      "Antibody stimulation of thyroid hormone synthesis",
+      "Autonomous hormone synthesis by a toxic nodule",
+      "Increased pituitary stimulation of the thyroid",
+      "Release of stored hormone from inflamed follicles"
+    ],
+    "ans": 3,
+    "why": "Early postpartum onset, negative TSH receptor antibodies and low thyroid blood flow favor the thyrotoxic phase of postpartum thyroiditis. Injured follicles leak stored hormone. Graves disease usually increases glandular blood flow because antibodies stimulate new hormone synthesis.",
+    "ref": "American Thyroid Association, Postpartum Thyroiditis · Ide et al., Thyroid, 2014"
+  },
+  {
+    "id": "gpt-033",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Mania and duration criteria",
+    "stem": "A 27-year-old with two past major depressive episodes develops four days of expansive mood, increased energy, grandiosity, pressured speech, minimal need for sleep and reckless spending. Hospitalization is necessary on day four because of dangerous behavior. Symptoms resolve with treatment on day six. There is no psychosis, substance exposure or medical cause. Which diagnosis fits best?",
+    "opts": ["Bipolar I disorder", "Bipolar II disorder", "Cyclothymic disorder", "Other specified bipolar and related disorder"],
+    "ans": 0,
+    "why": "The elevated episode qualifies as mania because its severity required hospitalization, even though it lasted less than a week. One manic episode establishes bipolar I disorder. Four days may suggest hypomania, but the need for hospitalization because of the episode rules out that classification.",
+    "ref": "DSM-5-TR, Bipolar I Disorder, manic episode criteria A and C"
+  },
+  {
+    "id": "gpt-034",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Record access under HIPAA",
+    "stem": "An adult requests a copy of the entire outpatient record. The clinic maintains a shared progress note, medication orders, symptom scale results and a therapist’s separate personal notes analyzing the content of counseling sessions. Which material falls outside the patient’s usual HIPAA right of access?",
+    "opts": [
+      "The shared progress note summarizing treatment response",
+      "The symptom scale scores used in treatment planning",
+      "The therapist’s separately maintained analysis of sessions",
+      "The medication orders entered during psychotherapy visits"
+    ],
+    "ans": 2,
+    "why": "HIPAA generally excludes a therapist’s separate analysis of counseling conversations from the patient’s right of access. Routine progress summaries, treatment plans and test results do not become psychotherapy notes simply because a therapist wrote them. State law may give the patient broader access.",
+    "ref": "HHS Office for Civil Rights, psychotherapy notes and access rights, 45 CFR §§ 164.501 and 164.524"
+  },
+  {
+    "id": "gpt-035",
+    "exam": 2,
+    "d": "psy",
+    "topic": "Matching CBT-I techniques to maintaining factors",
+    "stem": "A patient with chronic insomnia dozes on the sofa but becomes alert on getting into bed. The patient then spends hours in bed checking the time and reading work messages. Which CBT-I intervention most directly targets the learned association between bed and wakefulness?",
+    "opts": [
+      "Calculate a shorter sleep window from the average time asleep.",
+      "Challenge the prediction that a poor night will ruin the next day.",
+      "Leave bed when unable to sleep and return only when sleepy.",
+      "Practice progressive muscle relaxation before getting into bed."
+    ],
+    "ans": 2,
+    "why": "Stimulus control rebuilds the association between bed and sleep by moving prolonged wakefulness out of bed. A shorter sleep window is sleep restriction, which increases sleep pressure and consolidates sleep. Both belong in CBT-I, but the conditioned alertness on entering bed points to stimulus control.",
+    "ref": "AASM, Behavioral and Psychological Treatments for Chronic Insomnia Disorder in Adults, 2021"
+  },
+  {
+    "id": "gpt-036",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Registration and delayed recall",
+    "stem": "During a cognitive examination, an older adult repeats only one of three words despite several presentations. Five minutes later the patient recalls that one word without a cue. Which interpretation of the memory findings is most defensible?",
+    "opts": [
+      "Incomplete registration limits conclusions about delayed retention.",
+      "The delayed score demonstrates rapid loss of stored information.",
+      "Recall of the learned word establishes intact new learning.",
+      "The pattern establishes a retrieval deficit that cues will correct."
+    ],
+    "ans": 0,
+    "why": "Delayed recall can test retention only for material the patient registered. The patient retained the one word demonstrably learned, so the other two omissions cannot establish rapid forgetting. Check attention, hearing and comprehension before retesting learning and recall.",
+    "ref": "Merck Manual, Mental Status Testing · Clinical Assessment in Neurology, cognitive examination"
+  },
+  {
+    "id": "gpt-037",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Topiramate and acid–base balance",
+    "stem": "A patient taking topiramate for migraine prevention reports fatigue, tingling and rapid breathing. Serum sodium is 140 mEq/L, chloride 114 mEq/L and bicarbonate 16 mEq/L. Albumin and kidney function are normal. There is no diarrhea. Which process best explains the laboratory pattern?",
+    "opts": [
+      "Increased lactate production from impaired tissue perfusion",
+      "Increased bicarbonate retention in response to hypoventilation",
+      "Accumulation of ketoacids from reduced carbohydrate intake",
+      "Renal bicarbonate loss from carbonic anhydrase inhibition"
+    ],
+    "ans": 3,
+    "why": "The anion gap is 140 − (114 + 16) = 10 mEq/L, consistent with a normal-gap metabolic acidosis. Topiramate inhibits renal carbonic anhydrase, causing bicarbonate loss and a compensatory rise in chloride. Lactic acidosis and ketoacidosis typically raise the anion gap.",
+    "ref": "Topamax prescribing information, Metabolic Acidosis"
+  },
+  {
+    "id": "gpt-038",
+    "exam": 2,
+    "d": "dx",
+    "topic": "A negative home sleep apnea test",
+    "stem": "Despite remission of depressed mood, a patient still falls asleep during meetings. The patient sleeps eight hours nightly, snores loudly and has witnessed breathing pauses and hypertension. A technically adequate home sleep apnea test shows a respiratory event index of 3 per hour. What is the next diagnostic step?",
+    "opts": [
+      "Repeat the same home test on a second night.",
+      "Obtain attended overnight polysomnography.",
+      "Proceed directly to a daytime multiple sleep latency test.",
+      "Use a sleepiness questionnaire to exclude sleep apnea."
+    ],
+    "ans": 1,
+    "why": "Persistent clinical suspicion after one negative home test warrants overnight polysomnography. A home test can underestimate event frequency because monitoring time may exceed actual sleep time. Repeating the home test can miss the same problem, and a daytime latency test does not resolve the breathing question.",
+    "ref": "AASM, Diagnostic Testing for Adult Obstructive Sleep Apnea, recommendation 3"
+  },
+  {
+    "id": "gpt-039",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Effective communication and informed consent",
+    "stem": "A Deaf adult whose primary language is American Sign Language requests an interpreter to discuss treatment risks and alternatives. Written exchanges at the last visit led to misunderstandings. The patient’s hearing partner offers to interpret, but the patient prefers a professional. What should the clinic arrange under the ADA?",
+    "opts": [
+      "A qualified sign language interpreter at no charge to the patient",
+      "Interpretation by the partner after obtaining a confidentiality pledge",
+      "A written consent form supplemented by the clinician’s handwritten answers",
+      "A certified interpreter whose fee is added to the patient’s copayment"
+    ],
+    "ans": 0,
+    "why": "The clinic must provide effective communication, and a qualified interpreter fits this complex discussion when writing has already proved inadequate. The partner’s willingness does not substitute for the patient’s request or establish interpreting skills. The clinic cannot pass the cost of a required communication aid to the patient.",
+    "ref": "US Department of Justice, ADA Requirements, Effective Communication"
+  },
+  {
+    "id": "gpt-040",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Adolescent substance screening and passenger risk",
+    "stem": "On the CRAFFT 2.1, a 15-year-old reports no substance use in the past year but describes riding with an older cousin who had used cannabis. The teen expects the cousin to drive again this weekend. How should the PMHNP interpret and address this result?",
+    "opts": [
+      "Classify the screen as low risk and repeat it at the next annual visit.",
+      "Record one day of cannabis use and complete the remaining use questions.",
+      "Refer for a substance use disorder evaluation based on the positive car item.",
+      "Address riding risk and agree on an alternative way home before the trip."
+    ],
+    "ans": 3,
+    "why": "A positive CAR item despite no personal use places the adolescent in the CRAFFT medium risk group. Discuss impaired driving and make a concrete safe-ride plan. A passenger exposure warrants intervention even though it does not count as the teen’s own substance use.",
+    "ref": "CRAFFT 2.1 Provider Manual, risk levels and recommended actions"
+  },
+  {
+    "id": "gpt-041",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Cortical sensory examination",
+    "stem": "After a stroke, a patient cannot identify a key or coin by touch with the left hand, even when asked to match it to a picture. The patient recognizes both objects on sight and by touch with the right hand. Strength, light touch, position sense and vibration are intact. Where is the lesion most likely located?",
+    "opts": [
+      "Left parietal association cortex",
+      "Right primary motor cortex",
+      "Right parietal association cortex",
+      "Left dorsal columns of the cervical cord"
+    ],
+    "ans": 2,
+    "why": "Failure to recognize a familiar object by touch despite intact basic sensation is astereognosis. With a left-hand deficit, the right parietal association cortex is the best localization. A left dorsal column lesion could disrupt discrimination in that hand but would also be expected to impair vibration or position sense.",
+    "ref": "ANA PMHNP Review and Resource Manual, 5th ed., p. 103 · StatPearls, Astereognosis"
+  },
+  {
+    "id": "gpt-042",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Bereavement in adolescence",
+    "stem": "Eight months after a parent died of cancer, a 15-year-old reports intense yearning, disbelief, loneliness and a sense that life is meaningless nearly every day for the past two months. The teen cannot resume school or activities, and the response exceeds cultural expectations. The teen still enjoys visits with friends and denies pervasive low mood. Which diagnosis best fits?",
+    "opts": [
+      "Adjustment disorder with depressed mood",
+      "Prolonged grief disorder",
+      "Major depressive disorder",
+      "Persistent depressive disorder"
+    ],
+    "ans": 1,
+    "why": "Prolonged grief disorder can be diagnosed in adolescents at least six months after a death, compared with 12 months in adults. Yearning plus several persistent grief symptoms, impairment and distress beyond cultural expectations support the diagnosis. Adjustment disorder is less appropriate when the presentation meets criteria for a more specific disorder.",
+    "ref": "DSM-5-TR, Prolonged Grief Disorder · APA, Prolonged Grief Disorder"
+  },
+  {
+    "id": "gpt-043",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Teach-back after a dosing change",
+    "stem": "A patient correctly repeats the phrase “one tablet twice a day” after a medication change. When asked to fill a sample pill organizer, the patient puts both tablets in the morning compartment. Which response best completes the teach-back process?",
+    "opts": [
+      "“Please read the prescription label aloud once more before we finish.”",
+      "“Would you agree to have a family member fill the organizer each week?”",
+      "“I’ll write ‘twice daily’ in larger letters so you can check it at home.”",
+      "“I’ll explain it another way. Then show me how you’d fill it for tomorrow.”"
+    ],
+    "ans": 3,
+    "why": "The demonstration reveals a misunderstanding that repeating the label did not detect. Explain the schedule differently, then ask the patient to demonstrate it again. A larger label may improve readability without correcting the patient’s interpretation of the directions.",
+    "ref": "AHRQ Health Literacy Universal Precautions Toolkit, Use the Teach-Back Method"
+  },
+  {
+    "id": "gpt-044",
+    "exam": 2,
+    "d": "psy",
+    "topic": "Countertransference and treatment boundaries",
+    "stem": "A patient reminds the PMHNP of a sibling who died after years of addiction. Although the patient follows the agreed treatment plan and has no new safety concerns, the PMHNP repeatedly extends sessions and feels compelled to make nightly check-in calls. Which action best protects the therapeutic relationship?",
+    "opts": [
+      "Explore the patient’s transference as the cause of the longer sessions.",
+      "Review the urge to rescue in supervision and restore the agreed limits.",
+      "Disclose the sibling’s history so the patient understands the extra contact.",
+      "Transfer the patient to a colleague as soon as the strong feelings emerge."
+    ],
+    "ans": 1,
+    "why": "The clinician’s personal history is shaping the urge to rescue, a sign of countertransference. Supervision helps distinguish the clinician’s needs from the patient’s clinical needs while restoring predictable boundaries. Transference would refer to feelings the patient brings to the relationship.",
+    "ref": "ANA PMHNP Review and Resource Manual, 5th ed., pp. 48–50"
+  },
+  {
+    "id": "gpt-045",
+    "exam": 2,
+    "d": "sci",
+    "topic": "SSRI-associated bleeding",
+    "stem": "A patient hospitalized with an upper gastrointestinal bleed takes escitalopram and recently began regular naproxen. Platelet count, INR and activated partial thromboplastin time are normal. Which action of escitalopram most likely contributed to bleeding?",
+    "opts": [
+      "Reduced serotonin uptake into platelets impairs aggregation.",
+      "Reduced hepatic synthesis of clotting factors slows coagulation.",
+      "Irreversible platelet cyclooxygenase inhibition reduces thromboxane.",
+      "Suppression of megakaryocytes reduces platelet production."
+    ],
+    "ans": 0,
+    "why": "SSRIs block serotonin uptake into platelets, reducing the serotonin available to amplify aggregation. Platelet function can be impaired despite a normal count and normal routine coagulation tests. Irreversible platelet cyclooxygenase inhibition describes aspirin, while naproxen adds gastrointestinal and reversible platelet effects.",
+    "ref": "Escitalopram prescribing information, Increased Risk of Bleeding · Saraghi et al., Anesthetic Considerations, Part II"
+  },
+  {
+    "id": "gpt-046",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Therapeutic misconception in research",
+    "stem": "During consent for a randomized trial of two active treatments, a patient accurately recalls the side effects and the right to withdraw. The patient adds, “Since you’re my clinician, you’ll put me in whichever group is better for me.” What should the PMHNP do next?",
+    "opts": [
+      "Compare the adverse effect profiles again to clarify the relative risks.",
+      "Confirm that both study treatments are clinically reasonable options.",
+      "Explain random assignment and have the patient describe how it works.",
+      "Ask the patient to explain how to withdraw if the treatment is ineffective."
+    ],
+    "ans": 2,
+    "why": "The patient assumes the study assignment will be individualized, a therapeutic misconception. Clarify randomization and check understanding before obtaining consent. Reassuring the patient that both treatments are reasonable leaves the specific misunderstanding intact.",
+    "ref": "FDA, Informed Consent Guidance for IRBs, Clinical Investigators, and Sponsors, research procedures"
+  },
+  {
+    "id": "gpt-047",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Verbal de-escalation",
+    "stem": "An alert patient in a crowded crisis center is pacing and shouting, “You keep asking the same questions.” Three staff members are speaking at once. The patient follows simple requests, has made no threats and agrees to talk. What is the best initial adjustment?",
+    "opts": [
+      "Choose one speaker, allow personal space and have others step back.",
+      "Have each clinician explain their role and take turns finishing the interview.",
+      "Move closer to maintain eye contact and repeat the questions more slowly.",
+      "Ask the patient to sit between two staff members before discussing the concern."
+    ],
+    "ans": 0,
+    "why": "One designated speaker and adequate personal space reduce stimulation and make it easier to engage the patient. Team members can remain available without crowding the interaction. Taking turns still requires the patient to track several people when competing voices are already a trigger.",
+    "ref": "American Association for Emergency Psychiatry, Project BETA, Verbal De-escalation of the Agitated Patient"
+  },
+  {
+    "id": "gpt-048",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Personality traits versus compulsions",
+    "stem": "Since early adulthood, a supervisor has missed deadlines while perfecting minor details, refused to delegate unless others follow exact rules and sacrificed friendships to work despite financial security. At home the supervisor insists on equally rigid routines and views them as the only proper way to live. There are no intrusive unwanted thoughts or feared consequences to neutralize. Which diagnosis best fits?",
+    "opts": [
+      "Obsessive-compulsive disorder",
+      "Generalized anxiety disorder",
+      "Narcissistic personality disorder",
+      "Obsessive-compulsive personality disorder"
+    ],
+    "ans": 3,
+    "why": "Obsessive-compulsive personality disorder involves pervasive rigidity, perfectionism and control that interfere with functioning across settings. The patient considers these exacting standards appropriate. OCD can occur with poor insight, but the history here lacks obsessions or rituals performed to relieve distress or avert a feared outcome.",
+    "ref": "DSM-5-TR, Obsessive-Compulsive Personality Disorder"
+  },
+  {
+    "id": "gpt-049",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Focal seizures presenting as fear",
+    "stem": "A patient referred for panic attacks describes identical 45-second spells beginning with a rising abdominal sensation and intense fear. A partner observes staring, chewing movements and failure to respond, followed by several minutes of confusion. Which site of onset best explains the sequence?",
+    "opts": ["Dorsolateral prefrontal cortex", "Mesial temporal structures", "Primary occipital cortex", "Dominant inferior parietal cortex"],
+    "ans": 1,
+    "why": "Mesial temporal seizures can begin with a rising epigastric sensation and fear, then progress to impaired awareness and oral automatisms. The stereotyped sequence and confusion afterward warrant neurologic evaluation. Frontal seizures can also be brief, but the visceral and emotional onset followed by chewing favors a temporal focus.",
+    "ref": "ILAE EpilepsyDiagnosis.org, Temporal Lobe Seizure and Focal Emotional Seizure"
+  },
+  {
+    "id": "gpt-050",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Medical instability during weight loss",
+    "stem": "A 16-year-old has lost 18% of body weight in three months through severe restriction and compulsive exercise. BMI remains at the 58th percentile. Electrolytes are normal, but the awake resting pulse is 44/min. On standing, the patient becomes dizzy and the pulse rises to a sustained 88/min. Which disposition is most appropriate?",
+    "opts": [
+      "Begin outpatient family-based treatment with weekly vital signs.",
+      "Refer to an eating disorder day program for supervised meals.",
+      "Arrange immediate hospital evaluation for medical stabilization.",
+      "Arrange exercise restriction and repeat orthostatic vital signs in 48 hours."
+    ],
+    "ans": 2,
+    "why": "An awake pulse below 50/min and a sustained orthostatic increase over 40/min in an adolescent are markers of medical instability. Hospital evaluation is warranted even at a normal BMI and with normal electrolytes. Outpatient family-based therapy may be valuable once the patient is medically stable.",
+    "ref": "Society for Adolescent Health and Medicine, Medical Management of Restrictive Eating Disorders, table 4"
+  },
+  {
+    "id": "gpt-051",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Intermittent leave and confidentiality",
+    "stem": "An eligible employee of a covered employer needs intermittent leave for treatment of a qualifying serious mental health condition. The employer requests federal FMLA certification. The patient wants to document the need for leave without naming the diagnosis. Which approach meets that goal?",
+    "opts": [
+      "Include the DSM diagnosis and prognosis but omit the treatment schedule.",
+      "Certify a need for continuous leave because visits occur every week.",
+      "Provide only dates of attendance without information about medical necessity.",
+      "Give relevant medical facts and estimate leave frequency and duration."
+    ],
+    "ans": 3,
+    "why": "Federal FMLA certification can establish the medical need for intermittent leave without naming the diagnosis. Include supporting medical facts and the anticipated frequency and duration of absences. Attendance dates alone may fail to establish the need for future leave.",
+    "ref": "US Department of Labor, Fact Sheets 28G and 28O"
+  },
+  {
+    "id": "gpt-052",
+    "exam": 2,
+    "d": "psy",
+    "topic": "Readiness for behavior change",
+    "stem": "A patient who vapes nicotine daily has set a quit date ten days from now, enrolled in a cessation program and arranged support from a roommate. The patient continues to vape at the usual rate. In the transtheoretical model, which stage and intervention best match the goal of quitting?",
+    "opts": [
+      "Contemplation. Explore whether the benefits of quitting outweigh the costs.",
+      "Preparation. Rehearse a plan for cravings on the first day without nicotine.",
+      "Action. Review the strategies that have sustained abstinence so far.",
+      "Maintenance. Identify early warning signs of a return to regular vaping."
+    ],
+    "ans": 1,
+    "why": "Preparation involves a commitment to change soon and concrete planning, even while the target behavior continues. The quit date and support arrangements go beyond weighing options in contemplation. Action for the stated goal begins when the patient implements cessation.",
+    "ref": "SAMHSA TIP 35, chapter 6 · ANA PMHNP Review and Resource Manual, 5th ed., p. 58"
+  },
+  {
+    "id": "gpt-053",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Urgent treatment of psychotic depression",
+    "stem": "An inpatient with severe major depression believes the intestines have disappeared and has stopped eating and drinking. The medical team is treating dehydration and has excluded gastrointestinal disease. There is no history of mania. Once medically stabilized, which treatment should the PMHNP recommend for the most rapid definitive psychiatric response?",
+    "opts": [
+      "Electroconvulsive therapy",
+      "Repetitive transcranial magnetic stimulation",
+      "An antidepressant plus an antipsychotic",
+      "An antidepressant plus cognitive therapy"
+    ],
+    "ans": 0,
+    "why": "Electroconvulsive therapy is particularly appropriate for severe psychotic depression when refusal of food and fluids makes a rapid response essential. An antidepressant and antipsychotic together are an evidence-based alternative, but waiting for a medication trial can prolong medical danger. Prior failed medication trials are unnecessary in this emergency.",
+    "ref": "VA/DoD Clinical Practice Guideline for Major Depressive Disorder, 2022, ECT recommendation"
+  },
+  {
+    "id": "gpt-054",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Recognizing an inherited neurodevelopmental disorder",
+    "stem": "A 7-year-old boy has intellectual disability, language delay, gaze avoidance and prominent ears. His mother experienced primary ovarian insufficiency at 33. His maternal grandfather developed intention tremor and gait ataxia in his late 60s. Which genetic finding in the child best unifies this family history?",
+    "opts": [
+      "A deletion in chromosome region 22q11.2",
+      "A pathogenic variant in the MECP2 gene",
+      "A full CGG repeat expansion in FMR1",
+      "An extra copy of chromosome 21"
+    ],
+    "ans": 2,
+    "why": "An FMR1 full mutation causes fragile X syndrome. Premutation carriers in the same family can develop ovarian insufficiency or late-onset tremor and ataxia, and the repeat can expand during maternal transmission. A 22q11.2 deletion can cause developmental difficulties but does not explain this pattern of premutation-associated syndromes.",
+    "ref": "GeneReviews, FMR1 Disorders · CDC, Fragile X-Associated Disorders"
+  },
+  {
+    "id": "gpt-055",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Two-stage autism screening",
+    "stem": "A 20-month-old scores 5 on the M-CHAT-R. After the structured follow-up interview, two items still indicate elevated likelihood of autism. The child makes eye contact during the visit and has started combining words. What is the next step under the M-CHAT-R/F algorithm?",
+    "opts": [
+      "Repeat screening at 24 months because the follow-up score is below 3.",
+      "Refer for diagnostic assessment and early intervention evaluation now.",
+      "Arrange diagnostic testing and defer early intervention until confirmation.",
+      "Record an autism diagnosis and refer for autism-specific treatment."
+    ],
+    "ans": 1,
+    "why": "An initial score of 3 to 7 calls for follow-up, and a follow-up score of 2 or more is positive. Refer for both diagnostic evaluation and early intervention assessment without waiting for the next visit. The initial cutoff of 3 does not apply to the second stage, and a positive screen alone cannot establish a diagnosis.",
+    "ref": "M-CHAT-R/F scoring algorithm, Robins, Fein and Barton"
+  },
+  {
+    "id": "gpt-056",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Billing psychotherapy with medication management",
+    "stem": "A PMHNP spends 45 minutes with an established outpatient. Medication management with separately documented moderate medical decision making takes 25 minutes. The remaining 20 minutes are distinct, documented individual psychotherapy. Under standard office E/M and psychotherapy coding rules, how should the services be reported?",
+    "opts": [
+      "Select the E/M level using all 45 minutes and add 90833.",
+      "Select the E/M level using 25 minutes and add 90833.",
+      "Select the E/M level by medical decision making and add 90833.",
+      "Select the E/M level by medical decision making and add 90836."
+    ],
+    "ans": 2,
+    "why": "For an office E/M visit with add-on psychotherapy, medical decision making determines the E/M level. The 20 psychotherapy minutes support 90833, which covers 16 to 37 minutes. Code 90836 begins at 38 psychotherapy minutes. Counting the entire 45 minutes as E/M would also double-count the psychotherapy time.",
+    "ref": "APA, Quick Guide to Office/Outpatient E/M Coding · CMS article A57520"
+  },
+  {
+    "id": "gpt-057",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Sleep–wake regulation",
+    "stem": "A 19-year-old with nine months of irresistible daytime sleep episodes reports hearing voices only while falling asleep. Laughter sometimes causes the jaw to sag and both knees to buckle for several seconds while awareness remains intact. Which physiologic abnormality most likely accounts for this pattern?",
+    "opts": [
+      "Loss of nigrostriatal dopamine neurons",
+      "Reduced melatonin secretion by the pineal gland",
+      "Failure of normal muscle inhibition during REM sleep",
+      "Loss of hypothalamic neurons that produce orexin"
+    ],
+    "ans": 3,
+    "why": "Emotion-triggered loss of muscle tone with preserved awareness is cataplexy, which points to narcolepsy type 1 and loss of orexin-producing neurons. REM features can intrude into wakefulness or sleep transitions. Failure of normal muscle suppression during REM sleep instead produces dream enactment.",
+    "ref": "NHLBI, Narcolepsy · NINDS, Orexin Receptor Therapies for Insomnia and Narcolepsy Type 1"
+  },
+  {
+    "id": "gpt-058",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Anxiety criteria across the lifespan",
+    "stem": "For eight months, an 11-year-old has worried excessively on most days about grades, storms, family finances and getting sick. The worries are hard to control and interfere with schoolwork. Irritability has been the only associated symptom throughout. Medical and substance causes have been excluded. Which diagnosis is best supported?",
+    "opts": [
+      "Generalized anxiety disorder",
+      "Other specified anxiety disorder",
+      "Separation anxiety disorder",
+      "Adjustment disorder with anxiety"
+    ],
+    "ans": 0,
+    "why": "Children need only one associated symptom for generalized anxiety disorder, compared with three for adults. Persistent irritability satisfies that requirement alongside impairing, hard-to-control worry across several domains for at least six months. Applying the adult symptom threshold would incorrectly suggest a subthreshold disorder.",
+    "ref": "DSM-5-TR, Generalized Anxiety Disorder, criterion C"
+  },
+  {
+    "id": "gpt-059",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Classifying suicidal behavior",
+    "stem": "A patient describes an episode during which a roommate intervened just as the patient was about to act with intent to die. No potentially injurious act had begun. The patient says, “I would have gone through with it if my roommate hadn’t come in.” How should the PMHNP record the event on the C-SSRS?",
+    "opts": [
+      "Interrupted attempt",
+      "Aborted or self-interrupted attempt",
+      "Actual attempt without physical injury",
+      "Suicidal ideation without behavior"
+    ],
+    "ans": 0,
+    "why": "An outside intervention immediately prevented the act, which defines an interrupted attempt. In an aborted attempt, the patient stops independently. An actual attempt can occur without injury, but it requires that a potentially self-injurious act has begun.",
+    "ref": "Columbia–Suicide Severity Rating Scale, Suicidal Behavior definitions"
+  },
+  {
+    "id": "gpt-060",
+    "exam": 2,
+    "d": "psy",
+    "topic": "Operant conditioning in school avoidance",
+    "stem": "Each morning a child protests going to school. The parent develops intense anxiety during the protests and lets the child stay home. The parent’s anxiety subsides immediately, and the parent starts allowing absences more readily. Which process most directly strengthens the parent’s decision to allow an absence?",
+    "opts": ["Positive reinforcement", "Negative punishment", "Negative reinforcement", "Positive punishment"],
+    "ans": 2,
+    "why": "The parent becomes more likely to allow an absence because that behavior removes an unpleasant feeling. This is negative reinforcement. Negative punishment also removes something, but it decreases the target behavior. The key here is the immediate relief the parent experiences when the protests end.",
+    "ref": "OpenStax Psychology 2e, section 6.3, Operant Conditioning"
+  },
+  {
+    "id": "gpt-061",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Decisions by a health care surrogate",
+    "stem": "An adult with advanced dementia lacks capacity for a nonurgent treatment decision. The legally authorized surrogate asks which of two medically reasonable options to choose. No written directive addresses this situation, but the patient consistently told family and clinicians that staying alert mattered more than complete symptom relief. Which ethical standard should guide the surrogate first?",
+    "opts": [
+      "Best interests, using the option with the greatest average symptom reduction",
+      "Substituted judgment, using what the surrogate would personally choose",
+      "Best interests, using the option that places the least burden on caregivers",
+      "Substituted judgment, using the patient’s prior values to weigh the options"
+    ],
+    "ans": 3,
+    "why": "Substituted judgment asks what the patient would choose in light of known values, including reliably expressed oral preferences. The wish to preserve alertness offers guidance even without a specific written instruction. A best-interests assessment becomes central when the patient’s own preferences cannot reasonably be inferred.",
+    "ref": "AMA Code of Medical Ethics, opinion 2.1.2, Decisions for Adult Patients Who Lack Capacity"
+  },
+  {
+    "id": "gpt-062",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Interpreting a positive screening result",
+    "stem": "A clinic validates a screen against diagnostic interviews in 1,000 patients. Of the 100 who have the disorder, 80 screen positive. Of the 900 without the disorder, 90 screen positive. For a patient drawn from this clinic who screens positive, what is the estimated probability of having the disorder?",
+    "opts": ["10%", "47%", "80%", "90%"],
+    "ans": 1,
+    "why": "Positive predictive value uses everyone who screened positive as the denominator. Of 170 positive screens, 80 are true positives, so 80 divided by 170 is about 47%. The tempting 80% is sensitivity, which starts with patients known to have the disorder. When prevalence is low, false positives can outnumber true positives.",
+    "ref": "National Cancer Institute, Cancer Screening Overview, predictive values"
+  },
+  {
+    "id": "gpt-063",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Behavioral change with hepatic and neurologic signs",
+    "stem": "A 19-year-old referred for a personality change has declining grades, irritability and newly slurred speech. Examination reveals a coarse postural tremor and mild rigidity. AST and ALT are elevated. The patient takes no medication, and slit-lamp examination shows no corneal rings. Which abnormality merits targeted evaluation despite the eye findings?",
+    "opts": [
+      "Reduced glucocerebrosidase activity in lysosomes",
+      "Excess iron absorption from impaired hepcidin regulation",
+      "Abnormal huntingtin from a CAG repeat expansion",
+      "Impaired biliary copper excretion from ATP7B dysfunction"
+    ],
+    "ans": 3,
+    "why": "Wilson disease can combine psychiatric changes, movement abnormalities and liver injury in a young person. ATP7B dysfunction impairs copper excretion into bile, and absence of Kayser–Fleischer rings does not exclude it. Serum ceruloplasmin and 24-hour urinary copper help evaluate the possibility. Iron overload can injure the liver but less readily explains this adolescent movement disorder.",
+    "ref": "AASLD, Wilson Disease Practice Guidance, 2022"
+  },
+  {
+    "id": "gpt-064",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Psychotherapy selection for binge-eating disorder",
+    "stem": "An adult with binge-eating disorder declines medication and cannot attend the local eating disorder CBT program. Binges frequently follow conflict with a partner. Which available alternative has a specific American Psychiatric Association recommendation as a first-line psychotherapy for this disorder?",
+    "opts": [
+      "Group interpersonal psychotherapy",
+      "Individual dialectical behavior therapy",
+      "Individual supportive psychotherapy",
+      "Group mindfulness-based stress reduction"
+    ],
+    "ans": 0,
+    "why": "The APA recommends eating disorder-focused CBT or interpersonal therapy in individual or group formats for binge-eating disorder. Interpersonal therapy can address the link between conflict and binges. DBT skills may help regulate emotions, but DBT does not share this particular first-line recommendation.",
+    "ref": "APA Practice Guideline for the Treatment of Patients With Eating Disorders, statement 15"
+  },
+  {
+    "id": "gpt-065",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Responding to a trauma flashback",
+    "stem": "While recounting an assault at intake, a patient suddenly grips the chair, stares past the PMHNP and says, “I’m back in that room.” The patient can hear and follow brief directions. Which response best helps the patient regain awareness of the present?",
+    "opts": [
+      "“Stay with that memory and describe what you notice as the fear begins to settle.”",
+      "“Feel your feet on the floor. Name three things you can see here in my office.”",
+      "“What thought about yourself came up just before you began to feel frightened?”",
+      "“Picture a safe place from your past and describe what it looked like to you.”"
+    ],
+    "ans": 1,
+    "why": "Sensory grounding uses immediate physical and visual cues to help the patient distinguish the present from the trauma memory. Continuing a detailed narrative during an unplanned flashback may intensify disorientation. Exploring beliefs can wait until the patient is fully oriented and ready.",
+    "ref": "VA National Center for PTSD, Coping with Traumatic Stress Reactions, Flashbacks"
+  },
+  {
+    "id": "gpt-066",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Religious fasting and shared decisions",
+    "stem": "A patient with bipolar I disorder plans to fast from dawn to sunset during Ramadan. The patient previously relapsed after several nights of little sleep and now proposes taking both daily medication doses together at sunset. Which response best integrates spiritual needs and relapse prevention?",
+    "opts": [
+      "“Ask your religious adviser whether you qualify for an exemption before we discuss treatment.”",
+      "“Keeping the daily amount unchanged should allow both doses to be taken at sunset.”",
+      "“Let’s review your planned routine, safe dose timing and ways to protect your sleep.”",
+      "“Because sleep loss preceded your last episode, I recommend you forgo fasting every year.”"
+    ],
+    "ans": 2,
+    "why": "Collaborative planning respects the patient’s religious goals while addressing a known relapse trigger and the medication’s dosing requirements. Combining doses may alter peak concentrations even when the daily total stays the same. Offer spiritual consultation if the patient wants it, alongside a clinical review of risks and alternatives.",
+    "ref": "Clinical Considerations While Providing Care for Patients During Ramadan · CANMAT/ISBD bipolar guidelines"
+  },
+  {
+    "id": "gpt-067",
+    "exam": 2,
+    "d": "psy",
+    "topic": "Sustaining a practice change",
+    "stem": "A clinic has already addressed staff resistance and successfully piloted a new follow-up process after psychiatric discharge. Adherence drops when the pilot nurse rotates off service. Under Lewin’s change theory, which step most directly addresses the current problem?",
+    "opts": [
+      "Present baseline readmission data to build agreement that change is necessary.",
+      "Build the process into assigned duties, orientation and routine audits.",
+      "Invite a second team to test several alternative follow-up schedules.",
+      "Ask staff to identify forces supporting and opposing the proposed change."
+    ],
+    "ans": 1,
+    "why": "The clinic needs refreezing, the stage in which a successful change becomes routine practice. Assigned responsibilities, onboarding and feedback help the process survive staffing changes. Presenting baseline data to establish a need for change belongs to unfreezing, which this team has already completed.",
+    "ref": "ANA PMHNP Review and Resource Manual, 5th ed., p. 58, Lewin’s change theory"
+  },
+  {
+    "id": "gpt-068",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Herbal products and transplant medications",
+    "stem": "A kidney transplant recipient started taking St. John’s wort for low mood three weeks ago. Despite consistent cyclosporine dosing, the patient now has a markedly lower trough level and rising creatinine. While coordinating urgent evaluation with the transplant team, which mechanism should the PMHNP suspect?",
+    "opts": [
+      "Induction of CYP3A4 and intestinal P-glycoprotein",
+      "Inhibition of CYP3A4 and intestinal P-glycoprotein",
+      "Reduced protein binding and slower hepatic clearance",
+      "Inhibition of intestinal drug efflux with greater absorption"
+    ],
+    "ans": 0,
+    "why": "St. John’s wort induces CYP3A4 and P-glycoprotein, increasing metabolism and drug efflux. This can lower cyclosporine exposure enough to jeopardize the graft. Inhibiting these pathways would tend to raise the trough level. Rising creatinine requires prompt evaluation because it cannot by itself distinguish rejection from other causes of graft dysfunction.",
+    "ref": "NCCIH, St. John’s Wort · Cyclosporine prescribing information, Drug Interactions"
+  },
+  {
+    "id": "gpt-069",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Physiologic dependence and opioid use disorder",
+    "stem": "A patient on long-term prescribed opioid therapy develops tolerance and experiences withdrawal during a supervised taper. The patient reports craving the opioid but has taken it only as directed under medical supervision. A careful 12-month review identifies no other criteria. Which conclusion is best supported?",
+    "opts": [
+      "Mild opioid use disorder based on tolerance, withdrawal and craving",
+      "Moderate opioid use disorder because symptoms persisted during tapering",
+      "Physiologic dependence with too few criteria for opioid use disorder",
+      "Opioid use disorder in early remission because only craving counts now"
+    ],
+    "ans": 2,
+    "why": "Tolerance and withdrawal do not count toward opioid use disorder when opioids are taken solely under appropriate medical supervision. That leaves craving as one criterion, below the threshold of two in 12 months. Early remission would require a prior period in which the full disorder was present. The craving still warrants follow-up.",
+    "ref": "CDC, Opioid Use Disorder, Diagnosis · DSM-5-TR, Opioid Use Disorder"
+  },
+  {
+    "id": "gpt-070",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Premenstrual worsening of mood symptoms",
+    "stem": "An adult with an ongoing major depressive episode reports severe premenstrual mood changes. Daily ratings across three cycles show the same six depressive symptoms at clinically significant levels throughout each month, with an increase before menses. No additional symptoms appear, and symptoms never become minimal after menses. Which interpretation best fits?",
+    "opts": [
+      "Premenstrual dysphoric disorder alone",
+      "Major depressive disorder and a separate premenstrual dysphoric disorder",
+      "Bipolar II disorder with rapid cycling",
+      "Premenstrual exacerbation of major depressive disorder"
+    ],
+    "ans": 3,
+    "why": "Persistent symptoms throughout the cycle with worsening of the same symptoms before menses indicate premenstrual exacerbation of depression. PMDD requires a distinct cyclic pattern with symptoms becoming minimal or absent in the postmenstrual week. A premenstrual increase in symptom intensity alone does not establish a second disorder.",
+    "ref": "DSM-5-TR, Premenstrual Dysphoric Disorder, criteria A, E and F"
   }
 ]);

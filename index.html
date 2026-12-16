@@ -194,10 +194,10 @@ body.gated{overflow:hidden}
 <button id="tgGo" type="button" disabled>Agree and continue</button>
 </div>
 </div>
-<script src="bank.js?v=4"></script>
-<script src="bank-claude.js?v=5"></script>
-<script src="bank-chatgpt.js?v=3"></script>
-<script src="bank-grok.js?v=3"></script>
+<script src="bank.js?v=5"></script>
+<script src="bank-claude.js?v=6"></script>
+<script src="bank-chatgpt.js?v=4"></script>
+<script src="bank-grok.js?v=4"></script>
 <script>for(const e of EXAMS)e.q=examIds(e)</script>
 <script>
 'use strict';
@@ -252,7 +252,7 @@ function renderHome(){
   run=null;document.title="PMHNP Practice Exams";
   const res=loadResults(), saved=loadRun(), reps=loadReports();
   app.innerHTML=`<div class="band"><div class="page"><h1>📝 PMHNP Practice Exams</h1>
-    <p class="sub">Six practice exams. There’s no time limit, but a small clock shows how long you’ve been at it. Take one in a sitting or come back later.</p>
+    <p class="sub">Six practice exams and two mini exams. There’s no time limit, but a small clock shows how long you’ve been at it. Take one in a sitting or come back later.</p>
     <div class="links"><a href="${LINKS.board}">🧠 Board Review App</a><a href="${LINKS.cases}">🚨 Cases Practice App</a><button type="button" class="linkbtn" id="terms">📜 Terms of use</button></div></div></div>
   <div class="page"><div class="grid">${EXAMS.map(e=>{
     const n=e.q.length, r=res[e.id], mid=saved&&saved.exam.id===e.id;

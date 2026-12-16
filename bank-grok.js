@@ -479,5 +479,485 @@ addQuestions("grok", [
     "ans": 1,
     "why": "Benzodiazepines are potentially inappropriate in older adults because they raise the risk of falls, confusion, and next-day sedation. A slow taper, plus behavioral treatment of insomnia, is the safer plan. Raising the dose increases risk. Diazepam lasts even longer in this age group. Adding an antipsychotic for ordinary insomnia exposes the patient to metabolic and mortality risks without treating the cause of the falls.",
     "ref": "AGS Beers Criteria, benzodiazepines in older adults"
+  },
+  {
+    "id": "grok-031",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Lithium level rises after delivery",
+    "stem": "Lithium was increased during the third trimester so the level would stay near 0.8 mEq/L. The higher dose is still in place two weeks after an uncomplicated delivery. The patient now has slurred speech, vomiting, and a level of 1.8 mEq/L. Why did the level rise?",
+    "opts": [
+      "Breastfeeding pulls lithium out of the parent's blood, so the level should have fallen.",
+      "Kidney filtration falls after delivery, so the pregnancy dose is now too high.",
+      "Oxytocin induces CYP3A4 and concentrates lithium in the blood.",
+      "Prolactin blocks lithium absorption, which raises the measured level."
+    ],
+    "ans": 1,
+    "why": "Glomerular filtration rises in pregnancy, so a lithium level falls unless the dose is increased. After delivery, filtration returns toward baseline within days and the higher dose can become toxic. The postpartum plan should lower the dose and check a level soon after birth. Lithium is cleared by the kidney, not by CYP3A4, and breastfeeding does not explain a toxic level in the parent.",
+    "ref": "Lithium prescribing information, pregnancy and renal clearance"
+  },
+  {
+    "id": "grok-032",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Akathisia treated with propranolol",
+    "stem": "Two weeks after a risperidone increase, a patient cannot stay seated, paces the hall, and describes severe inner restlessness. There is no fever, no muscle spasm, and no tongue or jaw movement. Psychosis has just cleared, so the dose needs to stay. Which medicine best treats this restlessness?",
+    "opts": [
+      "Benztropine",
+      "Valbenazine",
+      "Propranolol",
+      "A higher risperidone dose"
+    ],
+    "ans": 2,
+    "why": "This is akathisia. A beta blocker such as propranolol is a first-line medicine for it when the antipsychotic dose cannot be lowered. Benztropine treats acute dystonia and parkinsonism, not akathisia, and is the usual wrong choice. Valbenazine is for tardive dyskinesia. Raising the antipsychotic treats the restlessness as if it were worsening psychosis and often makes akathisia worse.",
+    "ref": "Akathisia management; propranolol as a first-line adjunct"
+  },
+  {
+    "id": "grok-033",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Flumazenil in a person who takes a benzodiazepine",
+    "stem": "A patient who takes clonazepam every day is hard to arouse after midazolam was given for a procedure. Breathing is adequate with a simple airway maneuver. A colleague suggests flumazenil to wake the patient. What is the main risk of giving it?",
+    "opts": [
+      "It can precipitate a seizure in someone who takes a benzodiazepine daily.",
+      "It is dangerous only when the patient is also on an opioid.",
+      "It deepens benzodiazepine sedation for several hours.",
+      "It has no seizure risk and is the preferred first step."
+    ],
+    "ans": 0,
+    "why": "Flumazenil antagonizes benzodiazepines at the GABA-A receptor and can precipitate acute withdrawal, including seizures, in a person who is physiologically dependent. Support the airway instead of reversing a daily clonazepam user. The seizure risk is from benzodiazepine dependence itself, not only from an opioid combination. Flumazenil does not deepen sedation.",
+    "ref": "Flumazenil prescribing information, seizure warning"
+  },
+  {
+    "id": "grok-034",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Carbamazepine and contraceptive failure",
+    "stem": "A patient who takes a combined estrogen-progestin pill correctly becomes pregnant two months after carbamazepine is started. Which action of carbamazepine best explains the contraceptive failure?",
+    "opts": [
+      "It inhibits CYP3A4 and raises the estrogen level.",
+      "It blocks progesterone receptors in the ovary.",
+      "It raises the pill's level into a range that causes ovulation.",
+      "It induces CYP3A4 and lowers the contraceptive hormone levels."
+    ],
+    "ans": 3,
+    "why": "Carbamazepine is a strong CYP3A4 inducer, including of its own metabolism. Induction lowers ethinyl estradiol and progestin levels, so a combined pill can fail. The interaction is not inhibition, and it does not work by blocking ovarian receptors. Patients who can become pregnant need a contraception plan that still works with an inducer, often a nonhormonal method.",
+    "ref": "Carbamazepine prescribing information, CYP3A4 induction and hormonal contraceptives"
+  },
+  {
+    "id": "grok-035",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Venlafaxine and blood pressure",
+    "stem": "Venlafaxine extended release is raised from 75 mg to 225 mg daily. Two weeks later blood pressure is 170/102 mm Hg. It had been 122/74 mm Hg. The patient is not on an MAOI and ate no aged foods. Which plan fits the cause?",
+    "opts": [
+      "Treat this as a tyramine reaction and add phenelzine.",
+      "The higher dose blocks norepinephrine reuptake and can raise pressure. Lower the dose or switch.",
+      "Venlafaxine dilates blood vessels, so repeat the reading next year.",
+      "The rise means the level is too low. Increase the dose to 375 mg."
+    ],
+    "ans": 1,
+    "why": "At higher doses venlafaxine blocks norepinephrine reuptake as well as serotonin reuptake, and blood pressure can rise. Check pressure when the dose goes up, and lower the dose or change drugs if hypertension appears. This is not a tyramine reaction, and phenelzine would be dangerous with an SNRI still in the body. Raising the dose further would not fix a norepinephrine-related pressure increase.",
+    "ref": "Venlafaxine prescribing information, hypertension warning"
+  },
+  {
+    "id": "grok-036",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Fluoxetine washout before an MAOI",
+    "stem": "A patient took fluoxetine 40 mg this morning and will switch to phenelzine for treatment-resistant depression. How long after this last fluoxetine dose should phenelzine be delayed?",
+    "opts": [
+      "2 days",
+      "14 days",
+      "5 weeks",
+      "6 months"
+    ],
+    "ans": 2,
+    "why": "Fluoxetine and its active metabolite leave the body slowly, so an MAOI is delayed at least 5 weeks after the last fluoxetine dose. Fourteen days is the wait after most other serotonergic antidepressants, and it is also the wait after stopping an MAOI before starting one. Starting phenelzine sooner risks serotonin syndrome. Six months is longer than the label requires.",
+    "ref": "Fluoxetine and phenelzine prescribing information, MAOI washout"
+  },
+  {
+    "id": "grok-037",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Clozapine and bowel obstruction",
+    "stem": "A patient on a stable clozapine dose for five months has had no bowel movement for six days, with vomiting, abdominal pain, and a distended abdomen. Temperature is normal, there is no chest pain, and the neutrophil count is normal. What is the priority?",
+    "opts": [
+      "Hold clozapine and get an urgent evaluation for bowel obstruction.",
+      "Add docusate and continue the same clozapine dose.",
+      "Order a troponin and keep the dose, because this is myocarditis.",
+      "Add benztropine for the abdominal cramping."
+    ],
+    "ans": 0,
+    "why": "Clozapine slows the gut, and constipation can progress to ileus or obstruction, which can be fatal. No stool for days plus vomiting, pain, and distension is an emergency, not a reason to add a stool softener and continue. Benztropine is anticholinergic and would slow the bowel further. Myocarditis is a different early emergency and does not fit a normal temperature and no chest symptoms.",
+    "ref": "Clozapine prescribing information, gastrointestinal hypomotility"
+  },
+  {
+    "id": "grok-038",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Memantine mechanism",
+    "stem": "A patient with moderate Alzheimer disease is already taking donepezil. Memantine is added. Which mechanism describes memantine, and not donepezil?",
+    "opts": [
+      "Inhibition of acetylcholinesterase",
+      "Partial agonism at dopamine D2 receptors",
+      "Inhibition of monoamine oxidase type B",
+      "Antagonism at NMDA glutamate receptors"
+    ],
+    "ans": 3,
+    "why": "Memantine is an NMDA-receptor antagonist used in moderate to severe Alzheimer disease. Donepezil, rivastigmine, and galantamine inhibit acetylcholinesterase, so a second drug from that class is not what memantine adds. Memantine does not block monoamine oxidase or act as a dopamine partial agonist. Dizziness and constipation are common effects.",
+    "ref": "Memantine prescribing information, clinical pharmacology"
+  },
+  {
+    "id": "grok-039",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Trazodone priapism",
+    "stem": "A patient who takes trazodone 150 mg at bedtime calls to report a painful erection that has lasted four hours. Pain is increasing. What instruction is correct?",
+    "opts": [
+      "Wait until morning, because this effect fades on its own.",
+      "Go to the emergency department now.",
+      "Double tonight's dose so sleep is deeper.",
+      "Add diphenhydramine and call back tomorrow."
+    ],
+    "ans": 1,
+    "why": "Trazodone can cause priapism, and a painful erection lasting about four hours is an emergency. Delayed treatment can produce permanent erectile injury. It is not an expected sedative effect to sleep off, and more trazodone or an antihistamine does not treat it. The patient needs urologic care now, and trazodone should not be continued without that evaluation.",
+    "ref": "Trazodone prescribing information, priapism warning"
+  },
+  {
+    "id": "grok-040",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Disulfiram and aldehyde dehydrogenase",
+    "stem": "A patient on disulfiram has two drinks and within 20 minutes develops flushing, a throbbing headache, vomiting, and a pulse of 120. Which enzyme inhibition explains this reaction?",
+    "opts": [
+      "Aldehyde dehydrogenase",
+      "Alcohol dehydrogenase",
+      "Monoamine oxidase type A",
+      "Acetylcholinesterase"
+    ],
+    "ans": 0,
+    "why": "Disulfiram inhibits aldehyde dehydrogenase, so acetaldehyde builds up after alcohol and causes flushing, headache, nausea, and tachycardia. Alcohol dehydrogenase is the earlier step, and blocking that enzyme is the mechanism of fomepizole in methanol poisoning, not of disulfiram. The reaction can occur for days after the last disulfiram dose because the enzyme inhibition outlasts the drug.",
+    "ref": "Disulfiram prescribing information, disulfiram-alcohol reaction"
+  },
+  {
+    "id": "grok-041",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Lamotrigine and serious rash",
+    "stem": "Ten days after lamotrigine is started at 100 mg daily, with no slow titration, a patient has fever, a painful rash, and sores on the lips and inside the mouth. Which action is required?",
+    "opts": [
+      "Continue lamotrigine and add diphenhydramine.",
+      "Halve the dose and recheck the skin in one week.",
+      "Stop lamotrigine and arrange urgent evaluation.",
+      "Add divalproex to treat the rash."
+    ],
+    "ans": 2,
+    "why": "Fever plus mucosal sores after a fast lamotrigine start is a possible Stevens-Johnson reaction. Stop the drug and get an urgent exam. Antihistamines and a short observation do not make it safe to continue. Adding divalproex raises the lamotrigine level and increases rash risk. If several days of doses are missed later, titration starts over rather than resuming the full dose.",
+    "ref": "Lamotrigine prescribing information, boxed warning on serious rash"
+  },
+  {
+    "id": "grok-042",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Naloxone wears off before methadone",
+    "stem": "A patient who takes methadone is found with a respiratory rate of 6 and pinpoint pupils. Naloxone wakes the patient. Forty minutes later the patient is unresponsive again, with slow breathing. Which explanation fits?",
+    "opts": [
+      "Naloxone is a partial agonist that turns into sedation as it wears off.",
+      "Methadone induces CYP3A4 and clears naloxone within the hour.",
+      "The second decline is serotonin syndrome from the naloxone.",
+      "Naloxone's effect ends while methadone is still active."
+    ],
+    "ans": 3,
+    "why": "Naloxone reverses opioid effects for a short time, often well under 90 minutes. Methadone remains active much longer, so breathing can fail again after a single dose. Repeat naloxone and a longer watch are required. Naloxone is an antagonist, not a partial agonist, and it does not cause serotonin syndrome. The same renarcotization happens with fentanyl.",
+    "ref": "Naloxone and methadone prescribing information, duration of action"
+  },
+  {
+    "id": "grok-043",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Antipsychotic mortality warning in dementia",
+    "stem": "An 84-year-old with Alzheimer disease paces and calls out each evening. There is no hitting, no fear of being harmed, and no hallucination. A daughter asks for haloperidol \"to quiet things down.\" What is the best response?",
+    "opts": [
+      "Start low-dose haloperidol, the first-line treatment for this behavior.",
+      "Use non-drug steps first, and explain the mortality risk of an antipsychotic.",
+      "Start clozapine, which avoids the dementia warning attached to other antipsychotics.",
+      "Start nightly benztropine for the calling out."
+    ],
+    "ans": 1,
+    "why": "Every antipsychotic carries a boxed warning of higher mortality in older adults with dementia-related psychosis, mostly from cardiovascular and infectious causes. Calling out and pacing, without danger or psychosis, are approached with a search for pain, illness, and environmental triggers, plus non-drug measures. Clozapine does not escape that class warning. An antipsychotic is not the first step for this presentation.",
+    "ref": "Antipsychotic prescribing information, boxed warning on dementia-related psychosis"
+  },
+  {
+    "id": "grok-044",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Estrogen lowers the lamotrigine level",
+    "stem": "A patient stable on lamotrigine 200 mg daily starts a combined oral contraceptive that contains estrogen. Three weeks later depressive symptoms return and the lamotrigine dose is unchanged. Which mechanism best explains the loss of effect?",
+    "opts": [
+      "The pill inhibits CYP2D6 and raises the lamotrigine level into toxicity.",
+      "Progestin blocks lamotrigine absorption in the gut.",
+      "Estrogen speeds lamotrigine glucuronidation and the level falls.",
+      "The pill displaces lamotrigine from protein and the effect fades."
+    ],
+    "ans": 2,
+    "why": "Estrogen-containing contraceptives increase glucuronidation of lamotrigine, and the level can fall by about half. Mood symptoms can return. This is the opposite of valproate, which slows glucuronidation and raises the lamotrigine level. During the hormone-free week the lamotrigine level can rise again, so stopping the pill without a dose plan can also cause toxicity or rash.",
+    "ref": "Lamotrigine prescribing information, estrogen-containing contraceptives"
+  },
+  {
+    "id": "grok-045",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Sodium bicarbonate for TCA overdose",
+    "stem": "A patient who took a large amount of amitriptyline is drowsy, has had a seizure, and has a QRS duration of 160 milliseconds. Which treatment best addresses the cardiac toxicity?",
+    "opts": [
+      "Sodium bicarbonate",
+      "Physostigmine",
+      "Flumazenil",
+      "Naloxone"
+    ],
+    "ans": 0,
+    "why": "Tricyclic overdose blocks cardiac sodium channels and widens the QRS. Sodium bicarbonate, by giving a sodium load and raising the blood pH, is the specific treatment when the QRS is wide. Physostigmine can cause severe bradycardia or asystole in this overdose and is not used. Flumazenil and naloxone do not reverse sodium-channel blockade. A seizure is part of the same toxicity.",
+    "ref": "Tricyclic antidepressant overdose: sodium bicarbonate for QRS widening"
+  },
+  {
+    "id": "grok-046",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Clozapine neutrophil schedule",
+    "stem": "A patient has taken clozapine for eight weeks. Every absolute neutrophil count has stayed well above 2,000. There is no fever. Which ANC check matches the schedule still recommended in the label?",
+    "opts": [
+      "Every day",
+      "Every week",
+      "Every 2 weeks",
+      "Every month"
+    ],
+    "ans": 1,
+    "why": "The clozapine label still recommends ANC checks every week for the first 6 months, every 2 weeks for the next 6 months, and then every month. At eight weeks the patient is still in the weekly period. Every 2 weeks is the schedule only after month 6, so moving there now is early. The REMS program no longer has to receive these results before a pharmacy can dispense the drug, but the monitoring schedule remains.",
+    "ref": "Clozapine prescribing information, ANC monitoring schedule"
+  },
+  {
+    "id": "grok-047",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Metoclopramide-induced parkinsonism",
+    "stem": "A 72-year-old with no psychiatric history develops a shuffling gait, soft speech, and a resting tremor over two months. The only long-term prescription for the stomach is one of the medicines below, taken four times a day for gastroparesis. Which medicine is the likely cause?",
+    "opts": [
+      "Ondansetron",
+      "Omeprazole",
+      "Docusate",
+      "Metoclopramide"
+    ],
+    "ans": 3,
+    "why": "Metoclopramide blocks dopamine D2 receptors and can cause drug-induced parkinsonism and, with longer use, tardive dyskinesia. That is why it is not meant for open-ended use. Ondansetron blocks 5-HT3 and does not cause this picture. Omeprazole and docusate have no dopamine blockade. Stopping the offending drug is the first treatment step.",
+    "ref": "Metoclopramide prescribing information, extrapyramidal reactions"
+  },
+  {
+    "id": "grok-048",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Muscarinic blockade from a tricyclic",
+    "stem": "A patient on amitriptyline has a dry mouth, constipation, blurred vision, and new trouble starting a urine stream. Which receptor blockade best explains this cluster?",
+    "opts": [
+      "Muscarinic M1 receptors",
+      "Alpha-1 adrenergic receptors",
+      "Histamine H1 receptors",
+      "Dopamine D2 receptors"
+    ],
+    "ans": 0,
+    "why": "Muscarinic M1 blockade causes dry mouth, constipation, blurred vision, and urinary retention. Alpha-1 blockade is the source of orthostatic drops in blood pressure, which is the effect most often confused with this cluster. Histamine H1 blockade causes sedation and weight gain. Amitriptyline has little dopamine D2 blockade, so this is not an extrapyramidal effect.",
+    "ref": "Tricyclic receptor profile: M1, H1, and alpha-1 effects"
+  },
+  {
+    "id": "grok-049",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Valproate hyperammonemic encephalopathy",
+    "stem": "A patient on divalproex becomes confused and vomits. Alanine aminotransferase and aspartate aminotransferase are normal, and there is no fever. Which lab is most likely to explain the confusion?",
+    "opts": [
+      "Fasting glucose",
+      "Serum prolactin",
+      "Serum ammonia",
+      "Serum lithium"
+    ],
+    "ans": 2,
+    "why": "Valproate can cause hyperammonemic encephalopathy even when liver enzymes are normal. A serum ammonia is the lab that fits confusion and vomiting in that setting. If the ammonia is high, valproate is stopped. A normal ALT and AST do not clear the drug. Glucose, prolactin, and a lithium level answer different problems.",
+    "ref": "Divalproex prescribing information, hyperammonemia"
+  },
+  {
+    "id": "grok-050",
+    "exam": 2,
+    "d": "sci",
+    "topic": "CYP2D6 poor metabolizer and aripiprazole",
+    "stem": "A known CYP2D6 poor metabolizer is starting oral aripiprazole for schizophrenia. No strong CYP3A4 inhibitor is in use. Which dose adjustment matches the US label?",
+    "opts": [
+      "Double the usual schizophrenia dose.",
+      "Use about half the usual schizophrenia dose.",
+      "No change, because the kidneys clear aripiprazole unchanged.",
+      "Use a higher dose, as for an ultrarapid metabolizer."
+    ],
+    "ans": 1,
+    "why": "For schizophrenia, the aripiprazole label says a known CYP2D6 poor metabolizer should receive about half the usual dose, because reduced metabolism raises exposure. The same cut applies with a strong CYP2D6 inhibitor such as fluoxetine, paroxetine, or bupropion. Doubling the dose is the direction used with a strong CYP3A4 inducer, not with poor metabolism. Aripiprazole is cleared by the liver, through CYP2D6 and CYP3A4.",
+    "ref": "Aripiprazole prescribing information, CYP2D6 poor metabolizers"
+  },
+  {
+    "id": "grok-051",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Drug treatment of severe NMS",
+    "stem": "Four days after a haloperidol increase, a patient has a temperature of 39.6 C, lead-pipe rigidity, sweating, confusion, a creatine kinase of 18,000, slow reflexes, and no clonus. The antipsychotic has been stopped. Which medicine is used for severe neuroleptic malignant syndrome?",
+    "opts": [
+      "Cyproheptadine",
+      "Physostigmine",
+      "Benztropine as the sole treatment",
+      "Bromocriptine or dantrolene"
+    ],
+    "ans": 3,
+    "why": "Severe NMS is treated by stopping the dopamine blocker, cooling, fluids, and intensive support. Bromocriptine, a dopamine agonist, or dantrolene, a direct muscle relaxant, is added in severe cases. Cyproheptadine is a serotonin blocker used for serotonin syndrome, which this slow course, lead-pipe rigidity, high creatine kinase, and absent clonus do not fit. Benztropine treats acute dystonia, not NMS.",
+    "ref": "Neuroleptic malignant syndrome: stop the antipsychotic; bromocriptine or dantrolene if severe"
+  },
+  {
+    "id": "grok-052",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Bupropion contraindicated in bulimia",
+    "stem": "A 26-year-old with bulimia nervosa purges several times a week and asks to replace sertraline with bupropion because of low sexual desire. There is no seizure history. Which decision is correct?",
+    "opts": [
+      "Switch to bupropion, because it avoids sexual side effects and is safe during purging.",
+      "Start bupropion immediate-release 450 mg daily as the first-line bulimia treatment.",
+      "Do not use bupropion. Current bulimia is a contraindication because of seizures.",
+      "Use bupropion only if the patient also stops eating for 24 hours before each dose."
+    ],
+    "ans": 2,
+    "why": "Bupropion lowers the seizure threshold and is contraindicated in current or past bulimia or anorexia nervosa, even when the patient has never had a seizure. Sexual side effects are less common with bupropion than with sertraline, which is why the request is understandable, but that advantage does not lift the contraindication. A high immediate-release starting dose would raise the seizure risk further. Fluoxetine, not bupropion, is the antidepressant with an indication in bulimia.",
+    "ref": "Bupropion prescribing information, contraindication in bulimia and anorexia"
+  },
+  {
+    "id": "grok-053",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Ziprasidone taken with food",
+    "stem": "A patient takes ziprasidone on an empty stomach and the psychotic symptoms have not improved. Which instruction corrects the most likely problem?",
+    "opts": [
+      "Take it with a meal of at least 500 calories.",
+      "Take it with water only, so the level stays steady.",
+      "Add carbamazepine so the ziprasidone level lasts longer.",
+      "Take it with grapefruit juice instead of food."
+    ],
+    "ans": 0,
+    "why": "Ziprasidone absorption about doubles when it is taken with a meal of at least 500 calories. A dose on an empty stomach may not reach a useful level. Carbamazepine induces drug-clearing enzymes and would lower, not extend, the level of many antipsychotics. Grapefruit juice is not a substitute for the meal. Ziprasidone also prolongs the QT interval, so stacking other QT-prolonging drugs is a separate risk.",
+    "ref": "Ziprasidone prescribing information, administration with food"
+  },
+  {
+    "id": "grok-054",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Lithium nephrogenic diabetes insipidus",
+    "stem": "After six years on lithium, a patient reports constant thirst and large amounts of urine day and night. Fingerstick glucose is 90 mg/dL, serum sodium is 146 mEq/L, and the urine is dilute. Which mechanism best fits?",
+    "opts": [
+      "Too much insulin release from the pancreas",
+      "Syndrome of inappropriate antidiuretic hormone",
+      "Osmotic diuresis from a high serum glucose",
+      "Kidneys that do not respond to antidiuretic hormone"
+    ],
+    "ans": 3,
+    "why": "Lithium commonly causes nephrogenic diabetes insipidus. The collecting duct stops responding to antidiuretic hormone, urine stays dilute, and the patient makes large volumes of urine and drinks to keep up. Glucose is normal here, so this is not osmotic diuresis from diabetes mellitus. SIADH does the opposite: urine is concentrated and serum sodium falls.",
+    "ref": "Lithium prescribing information, nephrogenic diabetes insipidus"
+  },
+  {
+    "id": "grok-055",
+    "exam": 2,
+    "d": "dx",
+    "topic": "Benzodiazepine choice in cirrhosis",
+    "stem": "A patient with cirrhosis is in moderate alcohol withdrawal, with tremor, sweating, and a rising withdrawal score. Which benzodiazepine is the best fit for the liver disease?",
+    "opts": [
+      "Diazepam",
+      "Lorazepam",
+      "Chlordiazepoxide",
+      "Clonazepam"
+    ],
+    "ans": 1,
+    "why": "Lorazepam, oxazepam, and temazepam are cleared by glucuronidation, which is relatively preserved in liver disease. Diazepam and chlordiazepoxide depend on oxidation and have long-acting metabolites that accumulate when the liver is failing. Clonazepam is also oxidized and is not a usual withdrawal treatment. Symptom-triggered dosing still follows the withdrawal score, and thiamine is given as well.",
+    "ref": "Alcohol-withdrawal benzodiazepines in hepatic impairment: lorazepam, oxazepam, temazepam"
+  },
+  {
+    "id": "grok-056",
+    "exam": 2,
+    "d": "sci",
+    "topic": "SSRI hyponatremia from SIADH",
+    "stem": "Three weeks after starting sertraline, a 79-year-old woman becomes confused. She is euvolemic. Sodium is 121 mEq/L, urine is concentrated, and there is no fever, clonus, or dry mouth. Which mechanism best fits?",
+    "opts": [
+      "Nephrogenic diabetes insipidus",
+      "Serotonin syndrome",
+      "Syndrome of inappropriate antidiuretic hormone",
+      "Anticholinergic toxicity"
+    ],
+    "ans": 2,
+    "why": "SSRIs can cause SIADH, especially in older women, usually in the first weeks. The picture is a low sodium, concentrated urine, and normal volume. Nephrogenic diabetes insipidus produces dilute urine and a high or high-normal sodium. There is no clonus or fever to support serotonin syndrome, and moist mucous membranes argue against anticholinergic toxicity. Hold the SSRI and correct the sodium carefully.",
+    "ref": "SSRI prescribing information, hyponatremia and SIADH"
+  },
+  {
+    "id": "grok-057",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Olanzapine long-acting injection observation",
+    "stem": "A patient is due for an olanzapine pamoate long-acting injection in clinic. Which post-injection plan matches the label?",
+    "opts": [
+      "Observe for at least 3 hours after every injection.",
+      "Skip observation if the first injection caused no problem.",
+      "Release the patient once a neutrophil count is checked.",
+      "Let the patient drive home if the injection site is not bleeding."
+    ],
+    "ans": 0,
+    "why": "Olanzapine pamoate can cause post-injection delirium/sedation syndrome, including heavy sedation, delirium, and coma, after any injection, not only the first. The label requires observation at the clinic for at least 3 hours, and the patient needs a ride home. A neutrophil count is the clozapine safety check, not this one. Looking only at the injection site misses the syndrome, which comes from intravascular entry of the drug.",
+    "ref": "Olanzapine pamoate prescribing information, post-injection observation"
+  },
+  {
+    "id": "grok-058",
+    "exam": 2,
+    "d": "sci",
+    "topic": "Tyramine reaction on an MAOI",
+    "stem": "A patient on phenelzine eats aged cheddar and salami. Within an hour there is a sudden occipital headache, sweating, and blood pressure of 220/124 mm Hg. There is no clonus. Which mechanism explains this crisis?",
+    "opts": [
+      "Aged cheese blocks serotonin reuptake.",
+      "Tyramine releases norepinephrine, and MAO cannot break it down.",
+      "Salami inhibits CYP3A4 and raises the phenelzine level.",
+      "The meal blocks aldehyde dehydrogenase."
+    ],
+    "ans": 1,
+    "why": "MAO in the gut and liver normally breaks down tyramine in aged cheese, cured meats, and some other foods. When an MAOI blocks that enzyme, tyramine releases stored norepinephrine and blood pressure can spike. This is a hypertensive crisis, not serotonin syndrome, which would bring clonus and a drug-drug serotonergic mix. Aldehyde dehydrogenase is the disulfiram enzyme, not this pathway.",
+    "ref": "Phenelzine prescribing information, tyramine and hypertensive crisis"
+  },
+  {
+    "id": "grok-059",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Antidepressant suicidality warning under age 25",
+    "stem": "A 22-year-old is starting fluoxetine for a first major depressive episode. Which counseling matches the boxed warning on antidepressants?",
+    "opts": [
+      "Fluoxetine is contraindicated at age 22, so it cannot be started.",
+      "The warning says completed suicides become more common after age 65.",
+      "Watch for new suicidal thoughts in the first weeks and after dose changes.",
+      "The warning applies only to monoamine oxidase inhibitors."
+    ],
+    "ans": 2,
+    "why": "The boxed warning covers children, adolescents, and young adults through age 24. It calls for close follow-up for worsening mood and suicidal thoughts, especially early and after dose changes. It is not a ban on treating depression at age 22. The same analyses did not show an increased risk over age 24, and they showed a reduced risk at 65 and older. The warning applies to antidepressants as a class, not only to MAOIs.",
+    "ref": "Antidepressant prescribing information, boxed warning on suicidal thoughts in young people"
+  },
+  {
+    "id": "grok-060",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Buprenorphine prescribing after the X-waiver",
+    "stem": "A PMHNP who holds a DEA registration wants to treat opioid use disorder in the office. Which plan fits current US rules?",
+    "opts": [
+      "Prescribe methadone for opioid use disorder to be filled at a retail pharmacy.",
+      "Prescribe buprenorphine only if an X-waiver number is written on the script.",
+      "Start buprenorphine only while the patient is admitted to a hospital.",
+      "Prescribe buprenorphine for opioid use disorder. An X-waiver is no longer required."
+    ],
+    "ans": 3,
+    "why": "The X-waiver was eliminated in 2023. A clinician whose DEA registration includes Schedule III may prescribe buprenorphine for opioid use disorder. A one-time training requirement is tied to DEA registration and is not the old waiver number. Methadone maintenance for opioid use disorder is still limited to certified opioid treatment programs and is not a retail prescription. Hospital admission is not a requirement to start buprenorphine.",
+    "ref": "Consolidated Appropriations Act of 2023, elimination of the DATA waiver; 42 CFR Part 8 for methadone"
   }
 ]);

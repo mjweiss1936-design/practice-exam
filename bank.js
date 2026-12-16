@@ -35,6 +35,7 @@ function addQuestions(author,list){
 }
 
 /* Each author writes two whole exams; a question's "exam" field (1 or 2) says which.
+   Claude's bank also holds the two mini exams, as exam 3 (Mini Exam 7) and exam 4 (Mini Exam 8).
    from: [author, that author's exam number]. The app fills q from the bank, in id order.
    To hand-pick instead, list question ids in q (that overrides from). */
 const EXAMS=[
@@ -44,5 +45,7 @@ const EXAMS=[
   {id:4, title:"Practice Exam 4: Psychotherapy, Psychosis & Older Adults", from:["claude",2], q:[]},
   {id:5, title:"Practice Exam 5", from:["chatgpt",2], q:[]},
   {id:6, title:"Practice Exam 6: Pharmacology", from:["grok",2], q:[]},
+  {id:7, title:"Mini Exam 7: Numbers, Ranges & Lab Values", from:["claude",3], q:[]},
+  {id:8, title:"Mini Exam 8: Professional Role", from:["claude",4], q:[]},
 ];
 function examIds(e){return e.q.length?e.q:e.from?BANK.filter(q=>q.by===e.from[0]&&q.exam===e.from[1]).map(q=>q.id):[]}
