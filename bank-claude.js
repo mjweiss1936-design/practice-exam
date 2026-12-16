@@ -1319,5 +1319,181 @@ addQuestions("claude", [
     "ans": 0,
     "why": "Guanfacine and clonidine are alpha-2 agonists that lower blood pressure and heart rate. Stopping them abruptly can cause rebound high blood pressure, a fast heart rate and anxiety, so they're tapered; for guanfacine extended-release, by no more than 1 mg every 3 to 7 days. Unlike a stimulant, an alpha-2 agonist shouldn't get a “drug holiday.” Common side effects are sleepiness, fatigue, dizziness and low blood pressure.\nWhy not the others: Not being a stimulant is exactly why a sudden stop is risky: the rebound comes from its effect on blood pressure. Doubling doses risks low blood pressure, fainting and heavy sedation. Clonidine is much more potent per milligram (doses are in tenths of a milligram), so a same-milligram switch would be dangerous.\nRemember: Alpha-2 agonists (guanfacine ER, clonidine ER): non-controlled ADHD medicines that also help tics. Check blood pressure and pulse, warn about sedation, and taper to stop. Stimulants, by contrast, can be paused for breaks.",
     "ref": "Guanfacine extended-release (Intuniv) US prescribing information · Clonidine extended-release (Kapvay) US prescribing information"
+  },
+  {
+    "id": "cl-121",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Major depressive episode symptoms",
+    "stem": "A 45-year-old man has felt down most of the day, nearly every day, for the past 3 weeks. Which of his other symptoms count toward the DSM-5-TR criteria for a major depressive episode? Select all that apply.",
+    "opts": ["He has been short-tempered and irritable with his coworkers", "He's eating more than usual and has gained weight", "He feels restless inside, though no one else has noticed it", "He sleeps 11 hours a night, far more than usual", "He worries constantly about money and his children's future", "His wife says he moves and speaks more slowly than before"],
+    "ans": [1, 3, 5],
+    "why": "A major depressive episode needs 5 or more of 9 symptoms during the same 2 weeks, nearly every day, and one must be depressed mood or loss of interest or pleasure. The other 7 are a change in appetite or weight, in either direction; insomnia or hypersomnia; psychomotor agitation or slowing that others can observe; fatigue; worthlessness or excessive guilt; poor concentration or indecisiveness; and recurrent thoughts of death or suicide. His bigger appetite, oversleeping and the slowing his wife has noticed all count.\nWhy not the others: Irritability can stand in for depressed mood only in children and teens; in adults it isn't one of the 9 symptoms. Worry isn't a criterion either, though the specifier “with anxious distress” captures it. Restlessness counts only when others can observe it, not when it's felt only inside.\nRemember: Major depressive episode: 5 of 9 symptoms for 2 weeks, including depressed mood or loss of interest (SIG E CAPS: sleep, interest, guilt, energy, concentration, appetite, psychomotor, suicide). Sleep, appetite and weight changes count in either direction.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Major Depressive Disorder"
+  },
+  {
+    "id": "cl-122",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Social anxiety disorder",
+    "stem": "A 19-year-old college student avoids class presentations, eating in the dining hall and parties because he fears he'll say something foolish and others will see him blush. Which statements about diagnosing social anxiety disorder are correct? Select all that apply.",
+    "opts": ["His fear that others will notice his blushing and judge him fits the criteria", "As an adult, he must recognize that his fear is excessive", "Fear of being trapped during a panic attack in a crowd would point to this diagnosis", "In a child, the anxiety must occur with peers, not just with adults", "If he feared only public speaking, the “performance only” specifier would apply", "Avoiding people because he has no interest in relationships would fit this diagnosis"],
+    "ans": [0, 3, 4],
+    "why": "Social anxiety disorder is marked fear of social situations in which the person might be scrutinized, such as conversations, eating in front of others or giving a talk. The core fear is acting in a way, or showing anxiety symptoms such as blushing, that others will judge negatively. The situations are avoided or endured with intense fear, the fear is out of proportion to the actual threat, and it typically lasts 6 months or more. In children, the anxiety must occur with peers, not just with adults. The “performance only” specifier applies when the fear is limited to speaking or performing in public.\nWhy not the others: Since DSM-5, adults no longer have to recognize that their fear is excessive; the clinician judges whether it's out of proportion. Fear of being trapped during a panic attack points to agoraphobia. People with social anxiety want relationships but fear rejection; avoiding people out of no interest in them suggests schizoid personality disorder.\nRemember: Social anxiety disorder: fear of negative evaluation, typically 6+ months, with peers in children. Treat with CBT or an SSRI or SNRI; a beta blocker such as propranolol before an event can help performance-only anxiety.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Social Anxiety Disorder · APA, Highlights of Changes from DSM-IV-TR to DSM-5 (2013)"
+  },
+  {
+    "id": "cl-123",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Schizophrenia: Criterion A",
+    "stem": "A PMHNP is checking whether a patient's symptoms meet Criterion A for schizophrenia. Each choice lists the only symptoms present for most of the past month. Which meet Criterion A? Select all that apply.",
+    "opts": ["Grossly disorganized behavior and avolition", "Auditory hallucinations and flat affect", "One bizarre delusion, such as believing aliens replaced his organs", "Catatonic behavior and avolition", "Persecutory delusions and disorganized speech", "Disorganized speech and catatonic behavior"],
+    "ans": [1, 4, 5],
+    "why": "Criterion A for schizophrenia requires 2 or more of 5 symptoms, each present for a significant part of 1 month (less if successfully treated): delusions, hallucinations, disorganized speech, grossly disorganized or catatonic behavior, and negative symptoms such as flat affect or avolition. At least 1 of the 2 must be delusions, hallucinations or disorganized speech. Hallucinations with flat affect, delusions with disorganized speech, and disorganized speech with catatonia all qualify.\nWhy not the others: Disorganized behavior with avolition, and catatonia with avolition, lack a delusion, hallucination or disorganized speech. A single bizarre delusion no longer qualifies on its own: DSM-5 dropped the DSM-IV rule that one bizarre delusion, or one voice keeping up a running commentary, was enough.\nRemember: Schizophrenia: 2 of 5 symptoms for 1 month, at least 1 of them delusions, hallucinations or disorganized speech, plus continuous signs for 6 months, counting prodromal and residual periods. Brief psychotic disorder lasts 1 day to under 1 month; schizophreniform disorder, 1 to under 6 months.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Schizophrenia · APA, Highlights of Changes from DSM-IV-TR to DSM-5 (2013)"
+  },
+  {
+    "id": "cl-124",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Somatic symptom disorder",
+    "stem": "A 38-year-old woman has had abdominal pain and fatigue for 9 months. A gastroenterologist diagnosed irritable bowel syndrome, but she's convinced she has an undiagnosed cancer, spends hours each day researching her symptoms and has seen six specialists this year. Which statements about diagnosing somatic symptom disorder are correct? Select all that apply.",
+    "opts": ["Her diagnosis of irritable bowel syndrome rules out the disorder", "Her symptoms would have to be produced on purpose to qualify", "The hours she spends on her symptoms support the diagnosis", "She would need at least four pain symptoms in different body sites", "Her symptoms would need to have lasted at least 2 years", "If she had no bodily symptoms, illness anxiety disorder would fit better"],
+    "ans": [2, 5],
+    "why": "Somatic symptom disorder is one or more distressing or disruptive bodily symptoms plus excessive thoughts, feelings or behaviors about them: persistent thoughts out of proportion to how serious the symptoms are, persistently high anxiety about health, or excessive time and energy devoted to the symptoms, as with her hours of research. Symptoms are persistent, typically more than 6 months. Since DSM-5, they don't have to be medically unexplained; the diagnosis rests on the excessive response. When bodily symptoms are absent or mild and the problem is fear of having a serious illness, illness anxiety disorder fits better.\nWhy not the others: A medical condition such as IBS doesn't rule it out; the two often coexist. Symptoms aren't produced on purpose; that would suggest factitious disorder or malingering. DSM-IV's somatization disorder needed a long list of symptoms, including 4 pain symptoms; DSM-5 replaced it. The usual duration is more than 6 months, not 2 years.\nRemember: Somatic symptom disorder = real symptoms + an excessive response. Illness anxiety disorder = fear of serious illness with no or mild symptoms. Schedule regular visits with one clinician, avoid unneeded tests and use CBT.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Somatic Symptom Disorder; Illness Anxiety Disorder · APA, Highlights of Changes from DSM-IV-TR to DSM-5 (2013)"
+  },
+  {
+    "id": "cl-125",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Borderline personality disorder",
+    "stem": "A 23-year-old woman has a long pattern of intense, stormy relationships. Which of these are among the DSM-5-TR criteria for borderline personality disorder? Select all that apply.",
+    "opts": ["Desperate efforts to avoid real or imagined abandonment", "Needing others to make everyday decisions and take charge of her life", "A markedly unstable self-image or sense of self", "Chronic feelings of emptiness", "Odd beliefs, such as magical thinking, with eccentric behavior", "Brief, stress-related paranoid thoughts or severe dissociation"],
+    "ans": [0, 2, 3, 5],
+    "why": "Borderline personality disorder is a pervasive pattern of unstable relationships, self-image and emotions, with marked impulsivity, beginning by early adulthood. It requires 5 or more of 9 criteria: desperate efforts to avoid real or imagined abandonment; intense, unstable relationships that swing between idealizing and devaluing; identity disturbance; impulsivity in at least 2 self-damaging areas; recurrent suicidal behavior or self-harm; marked mood reactivity; chronic emptiness; intense, hard-to-control anger; and brief, stress-related paranoid thoughts or severe dissociation.\nWhy not the others: Needing others to make everyday decisions and take responsibility for one's life is dependent personality disorder, in Cluster C; its fear of separation brings clinging and submissiveness rather than rage and instability. Persistent odd beliefs, such as magical thinking, with eccentric behavior point to schizotypal personality disorder; paranoia in borderline personality disorder is brief and tied to stress.\nRemember: Borderline personality disorder: 5 of 9 criteria, beginning by early adulthood. Psychotherapy such as DBT or mentalization-based treatment is first-line. No medication is FDA-approved for it, so medications target specific symptoms.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Borderline Personality Disorder · APA, Practice Guideline for the Treatment of Patients With Borderline Personality Disorder, 2nd ed. (2024)"
+  },
+  {
+    "id": "cl-126",
+    "exam": 6,
+    "d": "dx",
+    "topic": "PTSD: what counts as trauma exposure",
+    "stem": "Which of these experiences count as exposure to a traumatic event under Criterion A for posttraumatic stress disorder? Select all that apply.",
+    "opts": ["A woman watches hours of TV coverage of a mass shooting in another state", "A cashier is held up at gunpoint during a robbery", "A paramedic repeatedly recovers human remains at crash scenes", "A teen learns that her grandmother died peacefully in hospice", "A man learns that his brother was killed in a car crash", "A construction worker sees a coworker fall to his death"],
+    "ans": [1, 2, 4, 5],
+    "why": "Criterion A requires exposure to actual or threatened death, serious injury or sexual violence in at least one of four ways: directly experiencing it (the robbery); witnessing it in person as it happens to others (the coworker's fall); learning that it happened to a close family member or friend, where a death must have been violent or accidental (the brother's crash); or repeated or extreme exposure to disturbing details, usually through work (the paramedic recovering remains, or police officers repeatedly hearing details of child abuse).\nWhy not the others: Exposure through TV, movies, pictures or other media doesn't count unless it's part of the person's job. A loved one's death from natural causes, such as a peaceful death in hospice, doesn't qualify, though it can still lead to a grief disorder.\nRemember: PTSD: a Criterion A event plus symptoms in 4 clusters (intrusion, avoidance, negative changes in thinking and mood, and changes in arousal and reactivity) lasting more than 1 month. Acute stress disorder covers 3 days to 1 month after the trauma.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Posttraumatic Stress Disorder; Acute Stress Disorder"
+  },
+  {
+    "id": "cl-127",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Body dysmorphic disorder",
+    "stem": "A 24-year-old man spends 4 hours a day checking his nose in mirrors and comparing it with other people's. He's completely convinced it's deformed, though others see nothing wrong. Which statements about his diagnosis are correct? Select all that apply.",
+    "opts": ["Because he's fully convinced, the diagnosis is delusional disorder instead", "Body dysmorphic disorder “with absent insight/delusional beliefs” fits", "The flaw must be visible to others for the diagnosis to apply", "Mirror checking and comparing himself with others count toward the criteria", "Concern limited to body fat in someone with an eating disorder would also count", "Fear that his body is too small and not muscular enough has its own specifier"],
+    "ans": [1, 3, 5],
+    "why": "Body dysmorphic disorder is preoccupation with one or more perceived flaws in appearance that others can't see or that look slight to them. At some point, the person performs repetitive behaviors (mirror checking, excessive grooming, skin picking, seeking reassurance) or mental acts (comparing their looks with others'). Insight is specified as good or fair, poor, or absent/delusional: someone fully convinced of the flaw still has body dysmorphic disorder. The “with muscle dysmorphia” specifier applies when the person believes their build is too small or not muscular enough.\nWhy not the others: Delusional conviction about appearance doesn't change the diagnosis to delusional disorder; the insight specifier captures it. The flaw is, by definition, not observable or only slight. Concern limited to body fat or weight in someone who meets criteria for an eating disorder is diagnosed as the eating disorder.\nRemember: Body dysmorphic disorder belongs with OCD, hoarding, trichotillomania and excoriation disorder in the obsessive-compulsive and related disorders. Treat with CBT, including exposure and response prevention, and an SSRI, often at high doses. Cosmetic procedures rarely help. Screen for suicide risk, which is high.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Body Dysmorphic Disorder · Phillips & Hollander, Treating body dysmorphic disorder with medication: evidence, misconceptions, and a suggested approach, Body Image (2008)"
+  },
+  {
+    "id": "cl-128",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Factitious disorder vs malingering",
+    "stem": "A 29-year-old nurse has been admitted four times this year for low blood sugar. Her insulin level is high, her C-peptide is low and a syringe is found in her bag. She isn't seeking money or drugs. Which statements about factitious disorder and malingering are correct? Select all that apply.",
+    "opts": ["Factitious disorder is deliberate deception, even without outside rewards", "In factitious disorder, the person isn't aware she causes the symptoms", "In malingering, symptoms are faked mainly for outside rewards", "High insulin with low C-peptide points to an insulin-secreting tumor", "A parent who makes a child ill is the one diagnosed with the disorder", "Malingering is classified as a mental disorder in DSM-5-TR"],
+    "ans": [0, 2, 4],
+    "why": "Factitious disorder imposed on self is falsifying or inducing signs of illness or injury through identified deception and presenting oneself as ill, with the behavior continuing even without obvious external rewards. Her labs reveal the deception: a high insulin level with a low C-peptide means the insulin was injected, because the pancreas releases C-peptide along with its own insulin. In malingering, the deception is driven by outside rewards, such as money, drugs, or avoiding work or jail. When a caregiver, usually a parent, induces illness in someone else, the caregiver is diagnosed with factitious disorder imposed on another.\nWhy not the others: The deception in factitious disorder is deliberate. That separates it from functional neurological symptom disorder and somatic symptom disorder, where symptoms aren't produced on purpose. An insulin-secreting tumor raises both insulin and C-peptide. Malingering isn't a mental disorder in DSM-5-TR; it's coded as a condition that may be a focus of clinical attention.\nRemember: Factitious disorder: deliberate deception, internal motive (the sick role). Malingering: deliberate deception, external reward. Somatic symptom and functional neurological symptom disorders: not deliberate. When a parent harms a child this way, protect the child and report it to child protective services.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Factitious Disorder; Malingering · Cryer et al., Evaluation and management of adult hypoglycemic disorders: an Endocrine Society clinical practice guideline, Journal of Clinical Endocrinology & Metabolism (2009)"
+  },
+  {
+    "id": "cl-129",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Autism: restricted, repetitive behaviors",
+    "stem": "A 4-year-old boy rarely makes eye contact, lines up toy cars for hours and screams when his routine changes. Which findings count toward the restricted, repetitive behaviors domain (Criterion B) of autism spectrum disorder? Select all that apply.",
+    "opts": ["Lining up toys and other repetitive use of objects", "Distress at small changes and insistence on the same routine", "Not pointing to show his parents things that interest him", "Covering his ears at ordinary sounds, like the vacuum cleaner", "Speaking his first words later than other children", "An intense, narrow interest, such as memorizing train schedules"],
+    "ans": [0, 1, 3, 5],
+    "why": "Autism spectrum disorder requires persistent deficits in all 3 areas of social communication (Criterion A: social-emotional reciprocity, nonverbal communication, and relationships) plus at least 2 of 4 restricted, repetitive patterns (Criterion B): repetitive movements, use of objects or speech, such as lining up toys or echolalia; insistence on sameness and rigid routines; highly restricted, intense interests; and over- or under-reactivity to sensory input, which DSM-5 added. Symptoms start in early development and cause impairment.\nWhy not the others: Not pointing to share interest, a joint-attention problem, and poor eye contact are nonverbal communication deficits under Criterion A, not B. Language delay isn't a criterion at all; it's recorded with the specifier “with or without accompanying language impairment.”\nRemember: Autism: all 3 social-communication deficits + 2 of 4 restricted, repetitive behaviors. Severity is rated separately for each domain, from level 1 (requiring support) to level 3 (requiring very substantial support). Screen all toddlers with the M-CHAT-R/F at 18 and 24 months.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Autism Spectrum Disorder · Hyman, Levy & Myers, Identification, evaluation, and management of children with autism spectrum disorder, AAP clinical report, Pediatrics (2020)"
+  },
+  {
+    "id": "cl-130",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Panic disorder",
+    "stem": "A 28-year-old woman has had four sudden episodes of pounding heart, shaking, shortness of breath and fear of dying. Each peaked within minutes and came on “out of the blue.” Which statements about diagnosing panic disorder are correct? Select all that apply.",
+    "opts": ["Agoraphobia must also be present for her to receive the diagnosis", "Attacks must be recurrent, and at least some must be unexpected", "At least one attack must be followed by a month or more of worry or behavior change", "Attacks that occur only when she has to fly would support the diagnosis", "A full attack has at least 4 of 13 listed symptoms"],
+    "ans": [1, 2, 4],
+    "why": "Panic disorder requires recurrent unexpected panic attacks: abrupt surges of intense fear or discomfort that peak within minutes, with 4 or more of 13 symptoms, such as palpitations, sweating, trembling, shortness of breath, chest pain, dizziness, numbness or tingling, derealization and fear of dying. At least one attack must be followed by a month or more of persistent worry about more attacks or their consequences, or a harmful change in behavior, such as avoiding exercise. Episodes with fewer than 4 symptoms are limited-symptom attacks.\nWhy not the others: Since DSM-5, panic disorder and agoraphobia are separate diagnoses: neither needs the other, and both are diagnosed when both are present. Attacks that happen only in a specific feared situation, such as flying, are expected attacks, which point to a specific phobia.\nRemember: Panic disorder: recurrent unexpected attacks + 1 month of worry or behavior change. Agoraphobia: fear or avoidance of 2 or more of 5 situations (public transportation, open spaces, enclosed spaces, lines or crowds, being outside the home alone), typically for 6+ months. Treat panic disorder with CBT or an SSRI or SNRI.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Panic Disorder; Agoraphobia · APA, Highlights of Changes from DSM-IV-TR to DSM-5 (2013)"
+  },
+  {
+    "id": "cl-131",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Functional neurological symptom disorder",
+    "stem": "A 32-year-old woman can't move her right leg after a minor car accident. When asked to press her right heel down into the examiner's hand, she can't; but when she lifts her left leg against resistance, her right heel presses down firmly. Her MRI and nerve studies are normal. Which statements about functional neurological symptom disorder (conversion disorder) are correct? Select all that apply.",
+    "opts": ["This positive Hoover sign supports the diagnosis", "Normal test results are enough on their own to make the diagnosis", "A psychological stressor must be identified before diagnosing it", "Seizures with eyes shut tight and a normal EEG during the event can be functional", "An unconcerned attitude about the symptom (la belle indifférence) is a reliable sign"],
+    "ans": [0, 3],
+    "why": "Functional neurological symptom disorder is one or more symptoms of altered voluntary movement or sensation, with clinical findings showing the symptom doesn't fit recognized neurological disease. The diagnosis rests on positive signs, such as a Hoover sign (hip extension that's weak on request returns when the other hip flexes against resistance) or functional seizures with eyes shut tight, side-to-side head movements and a normal EEG during the event. Specifiers record the symptom type, whether it's an acute episode (under 6 months) or persistent, and whether there's a psychological stressor.\nWhy not the others: Normal tests alone aren't enough; the diagnosis needs positive findings that don't fit neurological disease. DSM-5 dropped the requirement for a psychological stressor, which is now only a specifier. La belle indifférence isn't specific to this disorder and shouldn't be used to make the diagnosis.\nRemember: Functional neurological symptom disorder: positive exam signs, not just normal tests. Explain the diagnosis as real and treatable, then use physical therapy and CBT. Clear evidence of faking points to factitious disorder or malingering instead.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Functional Neurological Symptom Disorder (Conversion Disorder) · Espay et al., Current concepts in diagnosis and treatment of functional neurological disorders, JAMA Neurology (2018)"
+  },
+  {
+    "id": "cl-132",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Personality disorder clusters",
+    "stem": "A PMHNP is reviewing the DSM-5-TR personality disorder clusters with a student. Which statements are correct? Select all that apply.",
+    "opts": ["Avoidant personality disorder is in Cluster A", "Paranoid personality disorder is in Cluster B", "Schizotypal personality disorder is in Cluster A", "Dependent personality disorder is in Cluster B", "Obsessive-compulsive personality disorder is in Cluster C", "Histrionic personality disorder is in Cluster C"],
+    "ans": [2, 4],
+    "why": "DSM-5-TR groups the 10 personality disorders into 3 clusters. Cluster A, odd or eccentric: paranoid, schizoid and schizotypal. Cluster B, dramatic, emotional or erratic: antisocial, borderline, histrionic and narcissistic. Cluster C, anxious or fearful: avoidant, dependent and obsessive-compulsive.\nWhy not the others: Avoidant personality disorder is in Cluster C: people with it want relationships but avoid them for fear of rejection, unlike the indifference to relationships in schizoid personality disorder, in Cluster A. Paranoid personality disorder is in Cluster A, dependent in Cluster C, and histrionic in Cluster B.\nRemember: Clusters: A is weird (paranoid, schizoid, schizotypal), B is wild (antisocial, borderline, histrionic, narcissistic), C is worried (avoidant, dependent, obsessive-compulsive). Obsessive-compulsive personality disorder (perfectionism and rigidity that feel right to the person) differs from OCD, whose unwanted obsessions and compulsions cause distress.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Personality Disorders"
+  },
+  {
+    "id": "cl-133",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Anorexia nervosa criteria",
+    "stem": "A 17-year-old girl has lost a lot of weight through strict dieting and now has a BMI of 16.2 kg/m². She denies any fear of gaining weight, but she exercises 3 hours a day and refuses to eat more despite her parents' pleading. Which statements about diagnosing anorexia nervosa are correct? Select all that apply.",
+    "opts": ["Behavior that blocks weight gain can count even if she denies fear", "Not grasping how serious her low weight is can meet a criterion", "Her subtype depends on her behaviors over the last 3 months", "She must have missed at least 3 menstrual periods in a row to qualify", "With a normal weight despite major loss, it would be atypical anorexia nervosa", "Any binge eating or purging in the past year would rule the diagnosis out"],
+    "ans": [0, 1, 2, 4],
+    "why": "Anorexia nervosa has three criteria: restricted intake leading to significantly low body weight for age, sex, development and health; intense fear of gaining weight or persistent behavior that interferes with weight gain; and a disturbance in how weight or shape is experienced, undue influence of weight on self-worth, or a persistent failure to recognize how serious the low weight is. Her exercise and refusal to eat more meet the second criterion even though she denies fear. The subtype (restricting or binge-eating/purging) depends on the last 3 months. Someone who has lost a lot of weight and meets every other criterion, but whose weight is still in the normal range, has atypical anorexia nervosa, an other specified feeding or eating disorder.\nWhy not the others: DSM-5 dropped amenorrhea as a requirement, so the diagnosis covers males, girls before their first period and women on hormonal birth control. Binge eating or purging changes the subtype, not the diagnosis.\nRemember: Anorexia nervosa: restriction + fear (or behavior that blocks weight gain) + body-image disturbance. It has one of the highest death rates of any psychiatric disorder; watch for bradycardia, orthostasis and low phosphate during refeeding. Family-based treatment is first-line for teens.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Anorexia Nervosa; Other Specified Feeding or Eating Disorder · APA, Practice Guideline for the Treatment of Patients With Eating Disorders, 4th ed. (2023)"
+  },
+  {
+    "id": "cl-134",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Dissociative identity disorder",
+    "stem": "A 30-year-old woman finds clothes in her closet she doesn't remember buying, and coworkers say she sometimes acts like a different person, with a different name and voice. Which statements about dissociative identity disorder are correct? Select all that apply.",
+    "opts": ["It requires two or more distinct personality states, which others may observe or she may report", "In a young child, an imaginary friend can count as a separate personality state", "Possession experiences that are part of an accepted religious practice count toward it", "Its memory gaps can involve everyday events, not just traumatic ones", "Memory gaps that happen only during alcohol blackouts count toward it"],
+    "ans": [0, 3],
+    "why": "Dissociative identity disorder is a disruption of identity marked by two or more distinct personality states, with breaks in sense of self and agency, which others may observe or the patient may report. It also requires recurrent gaps in memory that are inconsistent with ordinary forgetting. Since DSM-5, these gaps can involve everyday events, such as finding clothes she doesn't remember buying, not just trauma. Most people with it report severe abuse or neglect in childhood.\nWhy not the others: Imaginary playmates and fantasy play in children are excluded, as are possession experiences that are a normal part of a broadly accepted cultural or religious practice. Gaps caused by a substance, such as alcohol blackouts, or by a medical condition, such as complex partial seizures, don't count.\nRemember: Dissociative disorders: dissociative identity disorder (2+ personality states + memory gaps), dissociative amnesia (with or without fugue) and depersonalization/derealization disorder (feeling detached or unreal, with intact reality testing). Dissociative identity disorder is treated with phased psychotherapy: safety and stabilization first, then trauma processing.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Dissociative Identity Disorder · International Society for the Study of Trauma and Dissociation, Guidelines for treating dissociative identity disorder in adults, third revision, Journal of Trauma & Dissociation (2011)"
+  },
+  {
+    "id": "cl-135",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Hoarding disorder",
+    "stem": "A 67-year-old woman's apartment is so full of newspapers, bags and boxes that she can't use her kitchen or bathtub. She becomes very upset whenever her daughter tries to throw anything away. Which statements about hoarding disorder are correct? Select all that apply.",
+    "opts": ["Clutter that began after a stroke damaged her frontal lobes would fit the diagnosis", "Her lasting trouble discarding things, whatever their value, is a core feature", "Saving things only because of OCD obsessions would fit the diagnosis", "If her daughter cleared the apartment last week, the diagnosis would no longer apply", "Also buying things she has no room for adds an “excessive acquisition” specifier"],
+    "ans": [1, 4],
+    "why": "Hoarding disorder is persistent difficulty discarding possessions, regardless of their actual value, because of a perceived need to save them and distress at getting rid of them. The result is clutter that fills living areas and blocks their intended use; if living areas are clear, it's only because family members, cleaners or authorities intervened. The “with excessive acquisition” specifier applies when the person also buys, collects or takes things they don't need or have room for. Most people with hoarding disorder have it.\nWhy not the others: Hoarding caused by a brain injury or other medical condition, such as frontal lobe damage from a stroke, isn't diagnosed as hoarding disorder, and neither is saving driven only by OCD obsessions. A home that's clear only because someone else cleaned it still meets the clutter criterion.\nRemember: Hoarding disorder: trouble discarding + distress + clutter that blocks use of living space; insight is often poor. CBT designed for hoarding is the best-studied treatment. Forced clean-outs alone rarely last and can damage trust.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Hoarding Disorder · Tolin et al., Cognitive behavioral therapy for hoarding disorder: a meta-analysis, Depression and Anxiety (2015)"
+  },
+  {
+    "id": "cl-136",
+    "exam": 6,
+    "d": "dx",
+    "topic": "Gender dysphoria in teens and adults",
+    "stem": "A 16-year-old assigned female at birth has identified as male for 2 years, binds his chest and is very distressed by his developing body. Which statements about diagnosing gender dysphoria in teens and adults are correct? Select all that apply.",
+    "opts": ["Incongruence between experienced and assigned gender must last 6+ months", "Gender incongruence alone, without distress or impairment, is enough", "It requires a wish for gender-affirming hormones or surgery", "A strong wish to be rid of one's sex characteristics is a possible criterion", "A “posttransition” specifier exists for people who have transitioned", "In DSM-5-TR, it's grouped with the sexual dysfunctions and paraphilic disorders"],
+    "ans": [0, 3, 4],
+    "why": "Gender dysphoria in adolescents and adults requires a marked incongruence between one's experienced or expressed gender and assigned gender, lasting at least 6 months and shown by 2 or more of 6 indicators, such as a strong desire to be rid of one's sex characteristics, to have those of another gender, or to be treated as another gender. It also requires clinically significant distress or impairment. The “posttransition” specifier applies when someone lives full time in their experienced gender and has had, or is preparing for, at least one gender-affirming medical procedure or treatment.\nWhy not the others: Gender incongruence by itself isn't a mental disorder; the diagnosis rests on distress or impairment. No particular treatment, including hormones or surgery, has to be wanted. Gender dysphoria has its own chapter in DSM-5-TR, separate from sexual dysfunctions and paraphilic disorders.\nRemember: Gender dysphoria: 6+ months and 2 of 6 indicators in teens and adults (6 of 8 in children, including a strong desire to be another gender), plus distress or impairment. Use the patient's chosen name and pronouns, and screen for depression, anxiety, suicide risk and minority stress.",
+    "ref": "American Psychiatric Association, DSM-5-TR (2022): Gender Dysphoria · Coleman et al., Standards of Care for the Health of Transgender and Gender Diverse People, Version 8, International Journal of Transgender Health (2022)"
   }
 ]);

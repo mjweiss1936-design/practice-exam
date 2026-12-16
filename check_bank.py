@@ -39,12 +39,13 @@ for author, pre in AUTHORS.items():
     except json.JSONDecodeError as e:
         bad(f"not valid JSON: {e.msg} at line {text[:m.start(2)].count(chr(10)) + e.lineno}, column {e.colno}"); continue
     print(f"  {len(qs)} questions")
-    doms, pos, multi = Counter(), Counter(), 0
+    doms, pos, multi, pending = Counter(), Counter(), 0, set()
     for k, q in enumerate(qs):
         qid = q.get("id", f"#{k+1}")
-        # Most authors write exams 1 and 2; any other number must belong to an exam set up in bank.js.
+        # Most authors write exams 1 and 2. A new exam number is fine, but it shows on the site only once Claude adds it to bank.js.
         if q.get("exam") not in (1, 2) and (author, str(q.get("exam"))) not in {(a, n) for _, _, a, n, _ in exam_defs}:
-            bad(f"{qid}: exam must be 1 or 2, or an exam number set up for {author} in bank.js")
+            if isinstance(q.get("exam"), int) and 2 < q["exam"] < 10: pending.add(q["exam"])
+            else: bad(f"{qid}: exam must be a whole number from 1 to 9")
         for field in ("id", "exam", "d", "topic", "stem", "opts", "ans", "why", "ref"):
             if field not in q: bad(f"{qid}: missing {field}")
         if not str(q.get("id", "")).startswith(pre): bad(f"{qid}: id must start with {pre}")
@@ -73,6 +74,7 @@ for author, pre in AUTHORS.items():
     print("  by domain: " + " · ".join(f"{k} {doms[k]}" for k in domains))
     print("  answer position: " + " · ".join(f"{'ABCDE'[i]} {pos[i]}" for i in range(5 if pos[4] else 4)) + (f" · select-all {multi}" if multi else ""))
     if pos and max(pos.values()) > 0.4 * sum(pos.values()): print("  ⚠ answer positions are lopsided")
+    for n in sorted(pending): print(f"  ⚠ exam {n} isn't in bank.js yet, so it won't show on the site. That's expected: don't edit bank.js; Claude adds new exams when publishing.")
 
 # near-duplicates across all authors (shared-word overlap of stems)
 def words(s): return set(w for w in re.findall(r"[a-z]{4,}", s.lower()))
@@ -101,7 +103,8 @@ for i, title, ids in exams:
     line = f"  {title}: {len(ids)} questions"
     if ids: line += " · " + " · ".join(f"{k} {dc[k]}/{n}" for k, (_, n) in domains.items())
     if ids:
-        line += " · answers " + " ".join(f"{'ABCDE'[k]}{pc[k]}" for k in range(5 if pc[4] else 4)) + (f" · select-all {nm}" if nm else "")
+        if pc: line += " · answers " + " ".join(f"{'ABCDE'[k]}{pc[k]}" for k in range(5 if pc[4] else 4))
+        if nm: line += f" · select-all {nm}"
         if len(ids) >= 30 and any(dc[k] != n for k, (_, n) in domains.items()): line += "  ⚠ domain mix off"
     print(line)
     for q in missing: bad(f"{title}: {q} is not in the bank")
