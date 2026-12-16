@@ -1044,5 +1044,245 @@ addQuestions("chatgpt", [
     "ans": 3,
     "why": "Persistent symptoms throughout the cycle with worsening of the same symptoms before menses indicate premenstrual exacerbation of depression. PMDD requires a distinct cyclic pattern with symptoms becoming minimal or absent in the postmenstrual week. A premenstrual increase in symptom intensity alone does not establish a second disorder.",
     "ref": "DSM-5-TR, Premenstrual Dysphoric Disorder, criteria A, E and F"
+  },
+  {
+    "id": "gpt-071",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Suicide risk and voluntary admission",
+    "stem": "An adult with severe depression reports suicidal intent and says, “I can’t keep myself safe at home.” The patient understands the proposed hospital care, requests admission and agrees to supervised transfer. An inpatient unit will accept the patient voluntarily. Family members insist on an involuntary hold. Which disposition is most appropriate?",
+    "opts": [
+      "Initiate an involuntary hold because suicidal intent precludes valid consent.",
+      "Arrange a partial hospital program because the patient is actively seeking help.",
+      "Maintain observation and arrange supervised transfer for voluntary admission.",
+      "Obtain the family’s agreement to voluntary status before arranging transfer."
+    ],
+    "ans": 2,
+    "why": "Current intent and inability to stay safe support hospitalization with continuous observation pending transfer. Voluntary admission meets that need because the patient can consent and accepts care. Suicidal intent alone does not establish incapacity, and the family’s preference does not determine admission status.",
+    "ref": "VA/DoD Suicide Risk Guideline, 2024, sidebar 3a · SAMHSA, Civil Commitment and the Mental Health Care Continuum"
+  },
+  {
+    "id": "gpt-072",
+    "exam": 2,
+    "d": "adv",
+    "topic": "Danger to others and collateral evidence",
+    "stem": "An adult with persecutory delusions declines voluntary admission and calmly denies intending to hurt anyone. Local law permits emergency involuntary hospitalization when mental illness creates a substantial near-term risk of serious physical harm to others. Which additional finding most strongly supports invoking that process?",
+    "opts": [
+      "Two witnesses saw the patient attack a neighbor today over the delusion and try to resume the assault.",
+      "The patient’s family reports that a similar delusion led to an involuntary admission three years ago.",
+      "The patient has stopped antipsychotic treatment and says the outpatient team is part of the conspiracy.",
+      "The landlord reports that the patient has repeatedly filed complaints accusing neighbors of surveillance."
+    ],
+    "ans": 0,
+    "why": "Witnessed violence driven by the delusion and an effort to continue it support a current risk of serious harm despite the patient’s denial. A prior admission and medication discontinuation inform risk assessment but provide less evidence of immediate danger. Document the specific behavior, its source and its connection to the illness.",
+    "ref": "Massachusetts General Laws, ch. 123, §§ 1 and 12, example of a danger-to-others standard"
+  },
+  {
+    "id": "gpt-073",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Grave disability and available support",
+    "stem": "During a freeze, an adult with psychosis refuses to enter an apartment, believing its wiring transmits thoughts. The patient declines admission. Under local law, grave disability requires serious physical risk from inability to meet basic needs due to mental illness, with no adequate community protection available. Which finding most directly weighs against admission on this ground?",
+    "opts": [
+      "The patient denies wanting to die and accurately describes the symptoms of hypothermia.",
+      "The patient can pay for a hotel but believes that every hotel has the same wiring.",
+      "A relative offers a heated room, but the patient refuses to enter the relative’s home.",
+      "The patient accepts a heated cabin, and staff confirm immediate access, transport and follow-up."
+    ],
+    "ans": 3,
+    "why": "The accepted, verified shelter plan addresses the specific risk of exposure through a less restrictive alternative. Money or an offer of housing provides little protection if delusions prevent the patient from using it. Grave disability can endanger a person even when there is no intent to die.",
+    "ref": "SAMHSA, Civil Commitment and the Mental Health Care Continuum · Massachusetts General Laws, ch. 123, § 1"
+  },
+  {
+    "id": "gpt-074",
+    "exam": 2,
+    "d": "eth",
+    "topic": "Withdrawal of voluntary consent and current danger",
+    "stem": "A voluntary inpatient with major depression requests discharge. On reassessment, the patient discloses an intention to die by suicide immediately after leaving and refuses further hospitalization. No safe community plan is available. Local law permits emergency detention for an imminent risk of serious self-harm due to mental illness. What should the PMHNP do next?",
+    "opts": [
+      "Use the original voluntary consent to continue hospitalization until the risk resolves.",
+      "Maintain direct observation and initiate the state’s emergency detention process.",
+      "Honor the discharge request once the patient signs an acknowledgment of the risks.",
+      "Obtain a finding of decisional incapacity before starting emergency proceedings."
+    ],
+    "ans": 1,
+    "why": "The patient’s current intent, immediate time frame and inability to remain safe outside the hospital support emergency detention under the stated standard. Maintain direct observation and follow local procedures for authorization, documentation and review. The original consent does not authorize indefinite retention, and a separate incapacity finding is not a prerequisite under this danger standard.",
+    "ref": "VA/DoD Suicide Risk Guideline, 2024, high acute risk · SAMHSA, Civil Commitment and the Mental Health Care Continuum"
+  },
+  {
+    "id": "gpt-075",
+    "exam": 1,
+    "d": "eth",
+    "topic": "Progress notes after a medication error",
+    "stem": "An inpatient received a duplicate dose of a bedtime medication and reported dizziness. The PMHNP assessed the patient, initiated monitoring and discussed the error with the patient. A nurse filed a safety report. Which information should the PMHNP include in the clinical progress note?",
+    "opts": [
+      "The assessment and monitoring plan, leaving the duplicate dose in the safety report alone",
+      "The doses and administration times, with the safety report number in place of the assessment",
+      "The doses given, symptoms, examination findings, disclosure, interventions and follow-up plan",
+      "The patient’s symptoms and treatment, with the completed safety report attached to the note"
+    ],
+    "ans": 2,
+    "why": "The progress note should give the next clinician a factual account of what happened, how the patient responded and what care is still needed. The duplicate dose belongs in that account because it explains the dizziness assessment and monitoring plan. The incident report stays in the separate safety reporting system and cannot substitute for clinical documentation.",
+    "ref": "AHRQ, Patient and Family Engagement, adverse event documentation · NSO, Incident Reports: A Safety Tool"
+  },
+  {
+    "id": "gpt-076",
+    "exam": 3,
+    "d": "eth",
+    "topic": "Safe contact after disclosure of partner violence",
+    "stem": "During a private visit, a parent says, “My partner reads my texts and signs in to my patient portal. I want help, but a message from an advocate could put us in danger.” The PMHNP has assessed immediate safety. Before arranging follow-up, what should the PMHNP do first?",
+    "opts": [
+      "Send a portal message with a neutral subject line and the advocate’s number inside.",
+      "Ask which contact methods, if any, are safe and review automatic notifications together.",
+      "Ask the advocate to leave a voicemail that identifies only the clinic and callback number.",
+      "Turn off portal access and text a password reset link to the phone listed in the chart."
+    ],
+    "ans": 1,
+    "why": "Agree on a safe way and time to communicate before initiating contact, including whether any outgoing message is safe. An automatic appointment alert can expose a referral even when the clinician avoids sensitive wording. A neutral subject line offers little protection if the partner can open the message.",
+    "ref": "Futures Without Violence, A Practical Guide on Intimate Partner Violence, Human Trafficking, and Exploitation and Technology Tools"
+  },
+  {
+    "id": "gpt-077",
+    "exam": 3,
+    "d": "adv",
+    "topic": "A medical cause of sudden agitation",
+    "stem": "On a psychiatric unit, a patient with panic disorder suddenly becomes irritable, sweaty and unable to follow a familiar conversation. The patient received rapid-acting insulin, but the breakfast tray was delayed. The patient is awake, breathing normally and seated with a nurse. A glucose meter is at hand. What should the team do first?",
+    "opts": [
+      "Coach paced breathing and assess whether the symptoms resolve.",
+      "Review the most recent insulin dose against the prescription.",
+      "Ask about the trigger and compare this episode with previous panic attacks.",
+      "Check capillary glucose immediately and treat a low result per protocol."
+    ],
+    "ans": 3,
+    "why": "Check blood glucose immediately because the patient received insulin without the expected meal. Sweating can accompany panic, but an abrupt change in attention raises concern about inadequate glucose reaching the brain. Reviewing the dose can help prevent another episode once the patient is stable.",
+    "ref": "American Diabetes Association, Signs, Symptoms, and Treatment for Hypoglycemia"
+  },
+  {
+    "id": "gpt-078",
+    "exam": 3,
+    "d": "dx",
+    "topic": "Complex sleep behaviors and hypnotic safety",
+    "stem": "After a first prescribed dose of zolpidem, a patient prepared a meal while apparently asleep and left a burner on. The patient remembers nothing, took no other sedatives and is now alert and uninjured. Which instruction takes priority before tonight’s dose?",
+    "opts": [
+      "Stop zolpidem and avoid future use of eszopiclone and zaleplon as well.",
+      "Reduce the zolpidem dose and ask a family member to monitor sleep.",
+      "Switch to a shorter-acting hypnotic such as zaleplon to limit overnight exposure.",
+      "Continue zolpidem only on nights when a full eight hours of sleep are possible."
+    ],
+    "ans": 0,
+    "why": "Cooking while incompletely awake with no later recall is a complex sleep behavior. The FDA advises stopping the drug and contraindicates all three listed hypnotics after such an episode with any one of them. Switching to shorter-acting zaleplon still exposes the patient to this risk.",
+    "ref": "FDA Drug Safety Communication, boxed warning for complex sleep behaviors, 2019"
+  },
+  {
+    "id": "gpt-079",
+    "exam": 3,
+    "d": "adv",
+    "topic": "Loss of contact during a telehealth emergency",
+    "stem": "A patient attending a video visit from a hotel reports having just taken an overdose and becomes drowsy. The connection drops and an immediate callback goes unanswered. The PMHNP confirmed the hotel address and room number at the start of the visit. Which action takes priority?",
+    "opts": [
+      "Call the emergency contact to confirm the patient is still at the hotel.",
+      "Ask hotel staff to check the room and report the patient’s level of alertness.",
+      "Call emergency medical services for the hotel while staff retry contact.",
+      "Review the medication record to estimate toxicity before requesting transport."
+    ],
+    "ans": 2,
+    "why": "A reported overdose with declining alertness warrants immediate medical response at the patient’s location. Use the local emergency contact information in the telehealth plan and provide the room number. A support person or hotel employee can help responders reach the patient, but waiting for another assessment delays care.",
+    "ref": "HHS, Creating an Emergency Plan for Telebehavioral Health · Poison Control, First Aid for Poisonings"
+  },
+  {
+    "id": "gpt-080",
+    "exam": 3,
+    "d": "adv",
+    "topic": "Postpartum triage beyond mood symptoms",
+    "stem": "The PMHNP reviews four messages from patients who gave birth in the past two weeks. Which patient needs an immediate emergency medical referral?",
+    "opts": [
+      "A patient who cries most evenings but feels better after rest and family support",
+      "A patient who feels anxious during feeds and asks for help with breastfeeding",
+      "A patient with a positive depression screen who denies self-harm thoughts and has reliable support",
+      "A patient with a severe headache, flashing lights and blood pressure of 164/112 mm Hg"
+    ],
+    "ans": 3,
+    "why": "Severe hypertension with headache and visual changes after delivery raises concern for postpartum preeclampsia and risk of seizure or stroke. Arrange emergency medical care even if blood pressure was normal during pregnancy. A positive depression screen also warrants prompt assessment, but the neurologic and blood pressure findings take priority here.",
+    "ref": "CDC Hear Her, Urgent Maternal Warning Signs · ACOG, Emergent Therapy for Acute-Onset Severe Hypertension"
+  },
+  {
+    "id": "gpt-081",
+    "exam": 3,
+    "d": "adv",
+    "topic": "Overdose prevention after loss of opioid tolerance",
+    "stem": "An adult with opioid use disorder has just spent three months in jail without using opioids. The patient reports cravings, accepts a same-day treatment referral and asks to include a sibling in discharge teaching. Which additional action most directly reduces the risk of a fatal overdose if use recurs?",
+    "opts": [
+      "Schedule weekly toxicology testing and review each result with the patient.",
+      "Provide take-home naloxone and teach both people how to respond to an overdose.",
+      "Arrange daily check-ins with a recovery coach during the first week home.",
+      "Have the patient identify triggers and rehearse ways to decline offers of opioids."
+    ],
+    "ans": 1,
+    "why": "Tolerance falls during abstinence, so an amount previously tolerated can now cause fatal respiratory depression. Provide naloxone and teach the patient and sibling to recognize an overdose, call emergency services and administer naloxone. Relapse prevention and ongoing treatment are important, but they cannot reverse respiratory depression once an overdose occurs.",
+    "ref": "CDC, Offer Naloxone to Reduce Overdose Risk · SAMHSA, Overdose Prevention and Response Toolkit"
+  },
+  {
+    "id": "gpt-082",
+    "exam": 3,
+    "d": "dx",
+    "topic": "Time-sensitive care after sexual assault",
+    "stem": "An adult discloses a sexual assault 60 hours ago. Immediate safety and urgent injuries have been addressed. The exposure carries substantial HIV transmission risk, the assailant’s HIV status is unknown and the patient wants preventive treatment. A rapid HIV test is negative. What should the PMHNP prioritize?",
+    "opts": [
+      "Arrange immediate access to the first dose of HIV postexposure prophylaxis.",
+      "Obtain the assailant’s HIV status before deciding whether to offer prophylaxis.",
+      "Wait for all baseline laboratory results before starting preventive medication.",
+      "Schedule repeat HIV testing because the initial test was negative."
+    ],
+    "ans": 0,
+    "why": "HIV postexposure prophylaxis should begin as soon as possible, ideally within 24 hours and no later than 72 hours after exposure. At 60 hours, waiting for the source’s status or pending laboratory results could close that window. The negative baseline test cannot exclude infection from this recent exposure, so follow-up testing is still needed.",
+    "ref": "CDC, Nonoccupational HIV Postexposure Prophylaxis Recommendations, 2025"
+  },
+  {
+    "id": "gpt-083",
+    "exam": 3,
+    "d": "adv",
+    "topic": "Driving risk despite a stable cognitive score",
+    "stem": "A patient with early Alzheimer disease has an unchanged cognitive screening score. A spouse reports two recent near collisions and an episode of confusing the brake and accelerator. The patient drove to the clinic and plans to drive home. A formal driving evaluation is available in three weeks. What is the priority today?",
+    "opts": [
+      "Repeat the cognitive screen with a second instrument before advising restrictions.",
+      "Recommend driving only on familiar roads in daylight until the evaluation.",
+      "Advise stopping driving now and arrange another way home pending evaluation.",
+      "Ask the spouse to ride along and give directions until the evaluation."
+    ],
+    "ans": 2,
+    "why": "Pedal confusion and repeated near collisions are direct evidence of unsafe driving. Arrange transportation now and address future driving through evaluation and applicable local requirements. Familiar routes or a passenger giving directions cannot reliably prevent another pedal error, even when a screening score is unchanged.",
+    "ref": "National Institute on Aging, Driving Safety and Alzheimer’s Disease"
+  },
+  {
+    "id": "gpt-084",
+    "exam": 3,
+    "d": "adv",
+    "topic": "Closing the gap after psychiatric discharge",
+    "stem": "A patient hospitalized for a suicidal crisis is ready for discharge after reassessment and collaborative safety planning. The clinic has offered a two-day follow-up, but the patient has no transportation and missed the last intake for that reason. Which action best reduces the risk of losing contact during this transition?",
+    "opts": [
+      "Send the discharge summary today and ask the clinic to call if the patient misses intake.",
+      "Resolve the travel barrier with the clinic and plan a call within 24 hours of discharge.",
+      "Provide a list of closer practices and ask the patient to call once an appointment is booked.",
+      "Keep the two-day appointment and review the clinic’s cancellation and rescheduling procedures."
+    ],
+    "ans": 1,
+    "why": "A direct handoff should result in an appointment the patient can actually attend. Resolve the transportation barrier or confirm a suitable remote visit, then arrange early outreach to check safety and connection to care. Sending records is useful, but waiting for a missed visit leaves a predictable gap during a high-risk period.",
+    "ref": "National Action Alliance for Suicide Prevention, Best Practices in Care Transitions for Individuals with Suicide Risk"
+  },
+  {
+    "id": "gpt-085",
+    "exam": 3,
+    "d": "adv",
+    "topic": "Occult injury after neck compression",
+    "stem": "At a crisis clinic, an adult reports that a partner compressed the patient’s neck several hours ago. The patient is now away from the partner and attributes a new hoarse voice to crying. Swallowing has become difficult. Oxygen saturation is 98% and there is no visible bruising. What should the PMHNP do first?",
+    "opts": [
+      "Complete a structured assessment of the risk of repeat partner violence.",
+      "Document the injury history and arrange a forensic examination the next morning.",
+      "Repeat the oxygen saturation after a brief period of observation in the clinic.",
+      "Arrange immediate transfer by EMS for evaluation of possible airway injury."
+    ],
+    "ans": 3,
+    "why": "New hoarseness and difficulty swallowing after neck compression are warning signs of possible airway injury. Normal oxygen saturation and an unmarked neck do not rule out serious internal damage. Arrange emergency evaluation first, then continue advocacy, documentation and safety planning without delaying transfer.",
+    "ref": "Stellpflug et al., Approach Considerations for the Management of Strangulation in the Emergency Department, 2022"
   }
 ]);

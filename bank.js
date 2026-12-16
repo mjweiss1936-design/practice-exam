@@ -38,8 +38,7 @@ function addQuestions(author,list){
   }
 }
 
-/* Each author writes two whole exams; a question's "exam" field (1 or 2) says which.
-   Claude's bank also holds the five mini exams, as exams 3–7 (Mini Exams 7–11).
+/* Each author's first two exams are full practice exams. Later numbers are mini exams.
    from: [author, that author's exam number]. The app fills q from the bank, in id order.
    To hand-pick instead, list question ids in q (that overrides from). */
 const EXAMS=[
@@ -54,5 +53,6 @@ const EXAMS=[
   {id:9, title:"Mini Exam 9: Children & Teens", from:["claude",5], q:[]},
   {id:10, title:"Mini Exam 10: DSM-5-TR Criteria (Select All)", from:["claude",6], q:[]},
   {id:11, title:"Mini Exam 11: Group Therapy & Yalom", from:["claude",7], q:[]},
+  {id:12, title:"Mini Exam 12: Safety Prioritization", from:["chatgpt",3], q:[]},
 ];
 function examIds(e){return e.q.length?e.q:e.from?BANK.filter(q=>q.by===e.from[0]&&q.exam===e.from[1]).map(q=>q.id):[]}
