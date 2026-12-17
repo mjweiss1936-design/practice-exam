@@ -236,14 +236,53 @@ const today=()=>{const t=new Date(),z=n=>String(n).padStart(2,"0");return `${t.g
 /* Latest result per exam: "examId:right/total:YYYY-MM-DD:seconds", comma-separated. Seconds was added later, so it's optional. */
 const RK="pexam_results", RLS="pexam-results-v1", RUN="pexam-run-v1", REP="pexam-reports-v1";
 function loadResults(){const r={};for(const part of (getCookie(RK)||lsGet(RLS)||"").split(",")){const m=part.match(/^(\d+):(\d+)\/(\d+):([\d-]*)(?::(\d+))?$/);if(m)r[m[1]]={right:+m[2],total:+m[3],day:m[4],secs:m[5]==null?null:+m[5]}}return r}
-function saveResult(id,right,total,secs){const r=loadResults();r[id]={right,total,day:today(),secs};
-  const v=Object.entries(r).map(([k,x])=>`${k}:${x.right}/${x.total}:${x.day}${x.secs==null?"":":"+x.secs}`).join(",");setCookie(RK,v);lsSet(RLS,v)}
+function writeResults(r){const v=Object.entries(r).map(([k,x])=>`${k}:${x.right}/${x.total}:${x.day}${x.secs==null?"":":"+x.secs}`).join(",");setCookie(RK,v);lsSet(RLS,v)}
+function saveResult(id,right,total,secs){const r=loadResults();r[id]={right,total,day:today(),secs};writeResults(r)}
 /* Your answers from the latest finished try at each exam, so its report can be opened again. */
 function loadReports(){try{return JSON.parse(lsGet(REP)||"{}")||{}}catch(e){return {}}}
 function saveReport(id,picks,ms){const r=loadReports();r[id]={picks,ms:Math.round(ms),day:today()};lsSet(REP,JSON.stringify(r))}
 /* The exam you're partway through, so a reload doesn't lose it. ms = time spent on it so far. */
 function saveRun(){if(run)lsSet(RUN,JSON.stringify({exam:run.exam.id,i:run.i,picks:run.picks,sub:run.submitted,ms:Math.round(elapsed())}));}
 function loadRun(){try{const o=JSON.parse(lsGet(RUN)||"null");const ex=o&&EXAMS.find(e=>e.id===o.exam);if(!ex||!ex.q.length)return null;return {exam:ex,qs:ex.q.map(i=>byId.get(i)).filter(Boolean),i:o.i|0,picks:o.picks||{},submitted:!!o.sub,ms:Math.max(0,+o.ms||0),t0:0}}catch(e){return null}}
+/* Switching computers: save your progress to a file here, then load that file on the other computer. */
+const FILE_APP="pmhnp-practice-exam";
+const isObj=x=>!!x&&typeof x==="object"&&!Array.isArray(x);
+function progressData(){let r=null;try{r=JSON.parse(lsGet(RUN)||"null")}catch(e){}
+  return {app:FILE_APP,version:1,saved:new Date().toISOString(),results:loadResults(),reports:loadReports(),run:isObj(r)?r:null}}
+function saveProgressFile(){
+  const d=progressData();
+  if(!Object.keys(d.results).length&&!d.run){alert("There’s no progress to save yet. Take an exam first.");return}
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(d,null,1)],{type:"application/json"}));
+  a.download=`pmhnp-exam-progress-${today()}.json`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
+}
+function pickProgressFile(){
+  const inp=document.createElement("input");inp.type="file";inp.accept=".json,application/json";inp.style.display="none";
+  inp.addEventListener("change",async()=>{const f=inp.files&&inp.files[0];inp.remove();if(f)loadProgressFile(await f.text())});
+  document.body.appendChild(inp);inp.click();
+}
+function loadProgressFile(text){
+  let d=null;try{d=JSON.parse(text)}catch(e){}
+  if(!isObj(d)||d.app!==FILE_APP||!isObj(d.results)){alert("That file isn’t a progress file from this app. Pick the .json file you made with “Save your progress to a file.”");return}
+  const fr={},frep={};
+  for(const [k,x] of Object.entries(d.results))if(/^\d+$/.test(k)&&isObj(x)&&Number.isInteger(x.right)&&Number.isInteger(x.total)&&/^[\d-]*$/.test(x.day||""))
+    fr[k]={right:x.right,total:x.total,day:x.day||"",secs:Number.isInteger(x.secs)?x.secs:null};
+  if(isObj(d.reports))for(const [k,x] of Object.entries(d.reports))if(isObj(x)&&isObj(x.picks))frep[k]={picks:x.picks,ms:+x.ms||0,day:typeof x.day==="string"?x.day:""};
+  const r0=d.run, ex=isObj(r0)&&EXAMS.find(e=>e.id===r0.exam&&e.q.length);
+  const frun=ex?{exam:ex.id,i:Math.min(Math.max(0,r0.i|0),ex.q.length-1),picks:isObj(r0.picks)?r0.picks:{},sub:!!r0.sub,ms:Math.max(0,+r0.ms||0)}:null;
+  const n=Object.keys(fr).length;
+  if(!n&&!frun){alert("That file has no saved progress in it.");return}
+  const when=new Date(d.saved), on=isNaN(when)?"":" on "+when.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"});
+  const lines=[`Load the progress saved${on}?`,""];
+  if(n)lines.push(`• ${n} exam score${n===1?"":"s"}. If an exam has a score here too, the newer one is kept.`);
+  if(frun)lines.push(`• ${ex.title}, in progress at question ${frun.i+1} of ${ex.q.length}. It replaces any exam in progress here.`);
+  if(!confirm(lines.join("\n")))return;
+  const r=loadResults(), reps=loadReports();
+  for(const [k,x] of Object.entries(fr))if(!r[k]||x.day>=(r[k].day||"")){r[k]=x;if(frep[k])reps[k]=frep[k];else delete reps[k]}
+  writeResults(r);lsSet(REP,JSON.stringify(reps));
+  if(frun)lsSet(RUN,JSON.stringify(frun));
+  renderHome();
+  alert("Your progress is loaded.");
+}
 const pct=(a,b)=>b?Math.round(100*a/b)+"%":"–";
 const fmtDay=d=>{const t=new Date(d+"T12:00:00");return isNaN(t)?"":t.toLocaleDateString(undefined,{month:"short",day:"numeric",year:"numeric"})};
 
@@ -273,6 +312,7 @@ function renderHome(){
     return `<div class="tile"><h3>${esc(e.title)}</h3><p>${n} question${n===1?"":"s"} · no time limit</p>
       <p class="score">${mid?`⏸ In progress · question ${saved.i+1} of ${n} · ${fmtClock(saved.ms)}`:r?`Last score: ${r.right} of ${r.total} (${pct(r.right,r.total)})${r.secs!=null?" in "+fmtClock(r.secs*1000):""}${r.day?" · "+fmtDay(r.day):""}`:"Not taken yet"}</p>
       <div class="row">${mid?`<button type="button" data-resume="${e.id}">Resume</button><button type="button" class="sec" data-start="${e.id}">Start over</button>`:`<button type="button" data-start="${e.id}">${r?"Retake":"Start"}</button>${r&&reps[e.id]?`<button type="button" class="sec" data-report="${e.id}">Report</button>`:""}`}</div></div>`}).join("")}</div>
+  <p class="note">💾 Switching computers? <button type="button" class="linkbtn" id="saveFile">Save your progress to a file</button>. Then open this site on the other computer and <button type="button" class="linkbtn" id="loadFile">load that file</button>.</p>
   <p class="note">Exams without a subject in the title follow the ANCC PMHNP-BC test content outline: ${Object.values(DOMAINS).map(d=>`${esc(d.name)} ${d.n}`).join(" · ")}. Exams with a subject in the title, like Pharmacology, focus on that area instead. You'll see right or wrong and a rationale after each answer. Some questions ask you to select all that apply, as on the real exam; you need every right choice and no wrong ones to get credit. At the end, a report shows your score in each domain and what you missed, so you know what to practice. This exam screen is built for a computer or tablet. <button type="button" class="linkbtn" id="clear">Clear saved progress</button></p></div>`;
   scrollTo(0,0);
 }
@@ -407,6 +447,8 @@ app.addEventListener("click",e=>{
   if(t.id==="exit"){if(confirm("Exit this exam? Your place and your time so far are saved, and you can resume it from the exam list.")){clockStop();saveRun();renderHome()}return}
   if(t.id==="home")return renderHome();
   if(t.id==="terms")return renderTerms();
+  if(t.id==="saveFile")return saveProgressFile();
+  if(t.id==="loadFile")return pickProgressFile();
   if(t.id==="clear"){if(confirm("Clear your saved scores, reports and any exam in progress on this device? Your agreement to the terms of use is kept.")){delCookie(RK);lsDel(RLS);lsDel(RUN);lsDel(REP);renderHome()}return}
 });
 document.addEventListener("keydown",e=>{
