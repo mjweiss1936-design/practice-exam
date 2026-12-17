@@ -110,6 +110,30 @@ td.sc{white-space:nowrap}
 .rv .lab{font-weight:700}
 .rv .stemtxt{color:#222}
 .rv .reftxt{color:#777;font-size:13px}
+/* full report: the request box an AI reads first, and how to use it */
+.ask{margin:18px 0 0;padding:12px 16px;border:1px solid #b9d3e6;border-radius:6px;background:var(--soft);font-size:15px;line-height:1.45}
+.howto{margin:14px 0 0;font-size:15px;color:var(--muted)}
+.copying .bar{display:none}
+.sep{display:none}.copying .sep{display:inline}
+/* Printing or saving a report as a PDF: black on white, no buttons, no question split across pages */
+@media print{
+  @page{margin:14mm}
+  html,body{height:auto}
+  body{min-width:0;font-size:11pt}
+  .noprint,.btnrow,.tgate{display:none!important}
+  .band{background:none;color:#000;padding:0 0 8px;border-bottom:2px solid #000}
+  .band h1,.band .sub{color:#000}
+  .band .links{display:none}
+  .page{max-width:none;padding:0 0 10px}
+  .page h1{font-size:20pt}
+  .big{font-size:34pt}
+  .rv{break-inside:avoid;page-break-inside:avoid}
+  .page h2,.dh{break-after:avoid;page-break-after:avoid}
+  tr{break-inside:avoid;page-break-inside:avoid}
+  .bar,.bar i,.focus,.ask,th{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .chip{border-color:#999;background:none;color:#000}
+  a{color:#000;text-decoration:none}
+}
 details.all{margin-top:30px}
 details.all summary{cursor:pointer;font-weight:700;font-size:18px;color:var(--accent)}
 .terms h3:first-child{margin-top:0}
@@ -312,6 +336,7 @@ function renderHome(){
     return `<div class="tile"><h3>${esc(e.title)}</h3><p>${n} question${n===1?"":"s"} · no time limit</p>
       <p class="score">${mid?`⏸ In progress · question ${saved.i+1} of ${n} · ${fmtClock(saved.ms)}`:r?`Last score: ${r.right} of ${r.total} (${pct(r.right,r.total)})${r.secs!=null?" in "+fmtClock(r.secs*1000):""}${r.day?" · "+fmtDay(r.day):""}`:"Not taken yet"}</p>
       <div class="row">${mid?`<button type="button" data-resume="${e.id}">Resume</button><button type="button" class="sec" data-start="${e.id}">Start over</button>`:`<button type="button" data-start="${e.id}">${r?"Retake":"Start"}</button>${r&&reps[e.id]?`<button type="button" class="sec" data-report="${e.id}">Report</button>`:""}`}</div></div>`}).join("")}</div>
+  <p class="note">📄 <button type="button" class="linkbtn" id="fullReport">Open your full report</button>: every finished exam, your weakest areas and each question you missed. Save it as a PDF and give it to an AI to write a remediation exam.</p>
   <p class="note">💾 Switching computers? <button type="button" class="linkbtn" id="saveFile">Save your progress to a file</button>. Then open this site on the other computer and <button type="button" class="linkbtn" id="loadFile">load that file</button>.</p>
   <p class="note">Exams without a subject in the title follow the ANCC PMHNP-BC test content outline: ${Object.values(DOMAINS).map(d=>`${esc(d.name)} ${d.n}`).join(" · ")}. Exams with a subject in the title, like Pharmacology, focus on that area instead. You'll see right or wrong and a rationale after each answer. Some questions ask you to select all that apply, as on the real exam; you need every right choice and no wrong ones to get credit. At the end, a report shows your score in each domain and what you missed, so you know what to practice. This exam screen is built for a computer or tablet. <button type="button" class="linkbtn" id="clear">Clear saved progress</button></p></div>`;
   scrollTo(0,0);
@@ -357,6 +382,66 @@ function next(){
   renderReport(exam,picks,ms,today());
 }
 
+/* ---------- full report: every finished exam on one page, to save as a PDF or paste into an AI ---------- */
+const AI_ASK="I am studying for the ANCC PMHNP-BC (psychiatric–mental health nurse practitioner) board exam. This report has my practice exam results: my score in each exam domain, the topics I missed, and every question I got wrong, with the right answer and the rationale. Please write a remediation exam of 30 new questions that targets my weak areas. Put most of the questions on my lowest-scoring domains and the topics I missed. Test the same concepts with new patient scenarios, and don’t reuse the questions in this report. Use the ANCC style: one best answer out of 4 choices, plus a few select-all-that-apply questions. List all the questions first. Then give an answer key, with a short rationale for each answer that explains why the other choices are wrong.";
+function renderFullReport(){
+  clockStop();run=null;
+  const reps=loadReports();
+  const tries=EXAMS.map(ex=>{const rep=reps[ex.id];if(!rep||!isObj(rep.picks))return null;
+    const ids=ex.q.filter(k=>Object.hasOwn(rep.picks,k)), qs=ids.map(k=>byId.get(k)).filter(Boolean);
+    if(!qs.length)return null;
+    return {ex,qs,picks:rep.picks,day:rep.day||"",num:new Map(ids.map((id,k)=>[id,k+1])),right:qs.filter(q=>isRight(q,rep.picks[q.id])).length}}).filter(Boolean);
+  document.title=`PMHNP practice exam report ${today()}`;
+  const head=sub=>`<div class="band"><div class="page"><h1>📄 Full report: all practice exams</h1><p class="sub">${sub}</p></div></div>`;
+  if(!tries.length){app.innerHTML=head("Made "+esc(fmtDay(today()))+".")+`<div class="page"><p class="focus">There’s nothing to report yet. Finish an exam, then come back here.</p><div class="btnrow"><button type="button" id="home">Back to all exams</button></div></div>`;scrollTo(0,0);return}
+  const all=tries.flatMap(t=>t.qs.map(q=>({q,t,ok:isRight(q,t.picks[q.id])})));
+  const N=all.length, R=all.filter(x=>x.ok).length, M=N-R, order=Object.keys(DOMAINS), groups=new Map();
+  for(const x of all){const k=DOMAINS[x.q.d]?x.q.d:"";if(!groups.has(k))groups.set(k,[]);groups.get(k).push(x)}
+  const doms=[...groups].map(([k,xs])=>{const miss=xs.filter(x=>!x.ok);return {o:k?order.indexOf(k):99,name:k?DOMAINS[k].name:"Other",n:xs.length,r:xs.length-miss.length,miss}})
+    .sort((a,b)=>a.r/a.n-b.r/b.n||a.o-b.o);
+  const band=p=>p>=.8?"hi":p>=.6?"mid":"lo", bar=(r,n)=>`<span class="bar"><i class="${band(r/n)}" style="width:${Math.round(100*r/n)}%"></i></span>${pct(r,n)}`;
+  const weak=doms.filter(d=>d.miss.length).slice(0,2);
+  const aid=x=>`fr-${x.t.ex.id}-${x.q.id}`;
+  const topics=d=>{const m=new Map();for(const x of d.miss){const t=x.q.topic||"Question "+x.t.num.get(x.q.id);if(!m.has(t))m.set(t,{t,c:0,x});m.get(t).c++}return [...m.values()]};
+  const answer=(q,p)=>Array.isArray(p)?(p.length?p.map(k=>esc(q.opts[k]||"")).join("; "):"No answer"):p==null||q.opts[p]==null?"No answer":esc(q.opts[p]);
+  const key=q=>multi(q)?q.ans.map(k=>esc(q.opts[k])).join("; "):esc(q.opts[q.ans]);
+  const card=x=>{const q=x.q;return `<div class="rv" id="${esc(aid(x))}"><h4>${esc(x.t.ex.title)} · Question ${x.t.num.get(q.id)}${q.topic?" · "+esc(q.topic):""}</h4>
+    <p class="stemtxt">${txt(q.stem)}</p>
+    <p><span class="no lab">✕ Your answer:</span> ${answer(q,x.t.picks[q.id])}</p>
+    <p><span class="ok lab">✓ ${multi(q)?"Correct answers":"Correct answer"}:</span> ${key(q)}</p>
+    ${paras(q.why)}${q.ref?`<p class="reftxt">${esc(q.ref)}</p>`:""}</div>`};
+  app.innerHTML=head(`Made ${esc(fmtDay(today()))}. It covers your latest finished try at ${tries.length===1?"1 exam":`each of ${tries.length} exams`}: ${N} questions. Exams you haven’t finished aren’t included.`)+`
+  <div class="page">
+  <div class="btnrow noprint"><button type="button" id="printRep">🖨️ Save as PDF or print</button><button type="button" class="sec" id="copyRep">📋 Copy as text</button><button type="button" class="sec" id="home">Back to all exams</button></div>
+  <p class="howto noprint">To get a remediation exam, click <b>Save as PDF or print</b> and choose <b>Save as PDF</b> as the printer. Then upload the PDF to ChatGPT, Claude or Grok and type: <i>Follow the request at the top of this report.</i></p>
+  <div id="fullrep">
+  <p class="ask"><b>Request for the AI:</b> ${esc(AI_ASK)}</p>
+  <div class="sumrow"><p class="big">${pct(R,N)}</p><div><p><b>${R} of ${N} correct</b>${M?` · ${M} missed`:""}</p><p>Across ${tries.length} finished exam${tries.length===1?"":"s"}</p></div></div>
+  ${weak.length?`<p class="focus">Weakest areas: ${weak.map(d=>`<b>${esc(d.name)}</b> (${d.r} of ${d.n} correct)`).join(" and ")}.</p>`:`<p class="focus good">No missed questions. Nothing to review.</p>`}
+  <h2>Score on each exam</h2>
+  <table><thead><tr><th>Exam</th><th class="n">Correct</th><th>Score</th><th>Finished</th></tr></thead><tbody>
+  ${tries.map(t=>`<tr><td>${esc(t.ex.title)}</td><td class="n">${t.right} of ${t.qs.length}</td><td class="sc">${bar(t.right,t.qs.length)}</td><td>${t.day?esc(fmtDay(t.day)):""}</td></tr>`).join("")}
+  </tbody></table>
+  <h2>Score in each domain</h2>
+  <p class="sub">Weakest domain first. Click a missed topic to jump to that question.</p>
+  <table><thead><tr><th>Domain</th><th class="n">Correct</th><th>Score</th><th>Missed topics</th></tr></thead><tbody>
+  ${doms.map(d=>`<tr><td>${esc(d.name)}</td><td class="n">${d.r} of ${d.n}</td><td class="sc">${bar(d.r,d.n)}</td>
+    <td>${d.miss.length?topics(d).map(o=>`<button type="button" class="chip" data-jump="${esc(aid(o.x))}">${esc(o.t)}${o.c>1?" ×"+o.c:""}</button>`).join('<span class="sep">; </span>'):`<span class="none">✓ Nothing missed</span>`}</td></tr>`).join("")}
+  </tbody></table>
+  ${M?`<h2>Every question you missed (${M})</h2>${doms.filter(d=>d.miss.length).map(d=>`<h3 class="dh">${esc(d.name)} <span>· ${d.miss.length} missed of ${d.n}</span></h3>${d.miss.map(card).join("")}`).join("")}`:""}
+  </div>
+  </div>`;
+  scrollTo(0,0);
+}
+async function copyFullReport(btn){
+  /* The score bars are hidden while copying, so each table row stays on one line of text. */
+  const el=$("fullrep");el.classList.add("copying");
+  const text=`PMHNP practice exam report, made ${fmtDay(today())}\n\n`+el.innerText;
+  el.classList.remove("copying");
+  try{await navigator.clipboard.writeText(text);btn.textContent="✓ Copied";setTimeout(()=>{btn.textContent="📋 Copy as text"},2500)}
+  catch(e){alert("Copying didn’t work in this browser. Use “Save as PDF or print” instead.")}
+}
+
 /* ---------- report: score by domain (weakest first) and every question you missed ---------- */
 const PACE=72; /* seconds per question on the real ANCC exam: 175 questions in 3.5 hours */
 function showReport(id){
@@ -383,7 +468,7 @@ function renderReport(ex,picks,ms,day){
     <p><span class="no lab">✕ Your answer:</span> ${answer(q,picks[q.id])}</p>
     <p><span class="ok lab">✓ ${keyLab(q)}:</span> ${key(q)}</p>
     ${paras(q.why)}${q.ref?`<p class="reftxt">${esc(q.ref)}</p>`:""}</div>`;
-  const buttons=`<div class="btnrow"><button type="button" data-start="${ex.id}">Retake this exam</button><button type="button" class="sec" id="home">Back to all exams</button></div>`;
+  const buttons=`<div class="btnrow"><button type="button" data-start="${ex.id}">Retake this exam</button><button type="button" class="sec" id="fullReport">Report on all exams</button><button type="button" class="sec" id="home">Back to all exams</button></div>`;
   document.title=`${ex.title} · Report`;
   app.innerHTML=`<div class="band"><div class="page"><h1>${esc(ex.title)} · Report</h1><p class="sub">${day?`Taken ${esc(fmtDay(day))}. `:""}Your latest score and this report are saved on this device.</p></div></div>
   <div class="page">
@@ -447,6 +532,9 @@ app.addEventListener("click",e=>{
   if(t.id==="exit"){if(confirm("Exit this exam? Your place and your time so far are saved, and you can resume it from the exam list.")){clockStop();saveRun();renderHome()}return}
   if(t.id==="home")return renderHome();
   if(t.id==="terms")return renderTerms();
+  if(t.id==="fullReport")return renderFullReport();
+  if(t.id==="printRep")return window.print();
+  if(t.id==="copyRep")return copyFullReport(t);
   if(t.id==="saveFile")return saveProgressFile();
   if(t.id==="loadFile")return pickProgressFile();
   if(t.id==="clear"){if(confirm("Clear your saved scores, reports and any exam in progress on this device? Your agreement to the terms of use is kept.")){delCookie(RK);lsDel(RLS);lsDel(RUN);lsDel(REP);renderHome()}return}
